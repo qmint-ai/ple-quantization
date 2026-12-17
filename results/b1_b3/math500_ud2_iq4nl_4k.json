@@ -1,0 +1,20 @@
+{
+  "tag": "ud2_iq4nl_4k",
+  "thinking": false,
+  "math": {
+    "n": 500,
+    "correct": 437,
+    "acc_pct": 87.4,
+    "truncated": 17,
+    "thinking": false,
+    "max_tokens": 4096,
+    "by_level": {
+      "1": "42/43",
+      "2": "85/90",
+      "3": "100/105",
+      "4": "109/128",
+      "5": "101/134"
+    },
+    "sec": 867.8
+  }
+}

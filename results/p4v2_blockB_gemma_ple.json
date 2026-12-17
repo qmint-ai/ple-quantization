@@ -1,0 +1,335 @@
+{
+  "models": {
+    "gemma4_e4b": {
+      "model": "gemma-4-E4B-it-Q8_0.gguf",
+      "ple_shape": [
+        10752,
+        262144
+      ],
+      "ple_q8_gb": 2.995,
+      "total_q8_gb": 8.193,
+      "variants": {
+        "IQ4_NL": {
+          "mode": "IQ4_NL",
+          "ple_gb": 1.585,
+          "total_gb": 6.784,
+          "build_s": 65.3,
+          "kld": {
+            "wiki": {
+              "kld": 0.00671,
+              "ppl": 48.1006,
+              "base_ppl": 44.1012,
+              "same_top_p": 97.475,
+              "rc": 0
+            },
+            "code": {
+              "kld": 0.00134,
+              "ppl": 3.2566,
+              "base_ppl": 3.1952,
+              "same_top_p": 99.283,
+              "rc": 0
+            }
+          }
+        },
+        "Q2_K": {
+          "mode": "Q2_K",
+          "ple_gb": 0.925,
+          "total_gb": 6.123,
+          "build_s": 103.4,
+          "kld": {
+            "wiki": {
+              "kld": 0.04042,
+              "ppl": 51.4662,
+              "base_ppl": 44.1012,
+              "same_top_p": 93.027,
+              "rc": 0
+            },
+            "code": {
+              "kld": 0.01183,
+              "ppl": 3.2795,
+              "base_ppl": 3.1952,
+              "same_top_p": 97.735,
+              "rc": 0
+            }
+          }
+        },
+        "IQ2_XXS": {
+          "mode": "IQ2_XXS",
+          "ple_gb": 0.727,
+          "total_gb": 5.925,
+          "build_s": 291.1,
+          "kld": {
+            "wiki": {
+              "kld": 0.05595,
+              "ppl": 48.5764,
+              "base_ppl": 44.1012,
+              "same_top_p": 91.854,
+              "rc": 0
+            },
+            "code": {
+              "kld": 0.01711,
+              "ppl": 3.2813,
+              "base_ppl": 3.1952,
+              "same_top_p": 97.572,
+              "rc": 0
+            }
+          }
+        },
+        "q2_0_opt": {
+          "mode": "q2_0_opt",
+          "ple_gb": 0.793,
+          "total_gb": 5.991,
+          "build_s": 15.4,
+          "kld": {
+            "wiki": {
+              "kld": 0.07567,
+              "ppl": 49.7394,
+              "base_ppl": 44.1012,
+              "same_top_p": 89.997,
+              "rc": 0
+            },
+            "code": {
+              "kld": 0.01769,
+              "ppl": 3.3184,
+              "base_ppl": 3.1952,
+              "same_top_p": 97.491,
+              "rc": 0
+            }
+          }
+        },
+        "q2_0_stk": {
+          "mode": "q2_0_stk",
+          "ple_gb": 0.793,
+          "total_gb": 5.991,
+          "build_s": 11.3,
+          "kld": {
+            "wiki": {
+              "kld": 0.35817,
+              "ppl": 78.1895,
+              "base_ppl": 44.1012,
+              "same_top_p": 79.651,
+              "rc": 0
+            },
+            "code": {
+              "kld": 0.09912,
+              "ppl": 3.456,
+              "base_ppl": 3.1952,
+              "same_top_p": 93.939,
+              "rc": 0
+            }
+          }
+        },
+        "q1_0": {
+          "mode": "q1_0",
+          "ple_gb": 0.396,
+          "total_gb": 5.595,
+          "build_s": 11.5,
+          "kld": {
+            "wiki": {
+              "kld": 0.24136,
+              "ppl": 51.9963,
+              "base_ppl": 44.1012,
+              "same_top_p": 82.959,
+              "rc": 0
+            },
+            "code": {
+              "kld": 0.06155,
+              "ppl": 3.4499,
+              "base_ppl": 3.1952,
+              "same_top_p": 95.08,
+              "rc": 0
+            }
+          }
+        },
+        "zero": {
+          "mode": "zero",
+          "ple_gb": 0.396,
+          "total_gb": 5.595,
+          "build_s": 10.3,
+          "kld": {
+            "wiki": {
+              "kld": 2.21943,
+              "ppl": 347.7841,
+              "base_ppl": 44.1012,
+              "same_top_p": 49.886,
+              "rc": 0
+            },
+            "code": {
+              "kld": 1.09109,
+              "ppl": 7.5255,
+              "base_ppl": 3.1952,
+              "same_top_p": 75.79,
+              "rc": 0
+            }
+          }
+        }
+      }
+    },
+    "gemma3n_e4b": {
+      "model": "gemma-3n-E4B-it-Q8_0.gguf",
+      "ple_shape": [
+        8960,
+        262144
+      ],
+      "ple_q8_gb": 2.496,
+      "total_q8_gb": 7.353,
+      "variants": {
+        "IQ4_NL": {
+          "mode": "IQ4_NL",
+          "ple_gb": 1.321,
+          "total_gb": 6.179,
+          "build_s": 50.3,
+          "kld": {
+            "wiki": {
+              "kld": 0.00592,
+              "ppl": 27.4718,
+              "base_ppl": 25.9211,
+              "same_top_p": 97.67,
+              "rc": 0
+            },
+            "code": {
+              "kld": 0.00086,
+              "ppl": 3.1759,
+              "base_ppl": 3.1186,
+              "same_top_p": 99.413,
+              "rc": 0
+            }
+          }
+        },
+        "Q2_K": {
+          "mode": "Q2_K",
+          "ple_gb": 0.771,
+          "total_gb": 5.628,
+          "build_s": 82.2,
+          "kld": {
+            "wiki": {
+              "kld": 0.04019,
+              "ppl": 27.6955,
+              "base_ppl": 25.9211,
+              "same_top_p": 94.558,
+              "rc": 0
+            },
+            "code": {
+              "kld": 0.0048,
+              "ppl": 3.1745,
+              "base_ppl": 3.1186,
+              "same_top_p": 98.843,
+              "rc": 0
+            }
+          }
+        },
+        "IQ2_XXS": {
+          "mode": "IQ2_XXS",
+          "ple_gb": 0.606,
+          "total_gb": 5.463,
+          "build_s": 240.2,
+          "kld": {
+            "wiki": {
+              "kld": 0.05007,
+              "ppl": 27.7667,
+              "base_ppl": 25.9211,
+              "same_top_p": 93.5,
+              "rc": 0
+            },
+            "code": {
+              "kld": 0.00954,
+              "ppl": 3.1802,
+              "base_ppl": 3.1186,
+              "same_top_p": 98.452,
+              "rc": 0
+            }
+          }
+        },
+        "q2_0_opt": {
+          "mode": "q2_0_opt",
+          "ple_gb": 0.661,
+          "total_gb": 5.518,
+          "build_s": 9.7,
+          "kld": {
+            "wiki": {
+              "kld": 0.29381,
+              "ppl": 42.1282,
+              "base_ppl": 25.9211,
+              "same_top_p": 86.054,
+              "rc": 0
+            },
+            "code": {
+              "kld": 0.0394,
+              "ppl": 3.4173,
+              "base_ppl": 3.1186,
+              "same_top_p": 97.067,
+              "rc": 0
+            }
+          }
+        },
+        "q2_0_stk": {
+          "mode": "q2_0_stk",
+          "ple_gb": 0.661,
+          "total_gb": 5.518,
+          "build_s": 6.8,
+          "kld": {
+            "wiki": {
+              "kld": 0.22655,
+              "ppl": 28.0687,
+              "base_ppl": 25.9211,
+              "same_top_p": 86.575,
+              "rc": 0
+            },
+            "code": {
+              "kld": 0.05136,
+              "ppl": 3.3586,
+              "base_ppl": 3.1186,
+              "same_top_p": 96.595,
+              "rc": 0
+            }
+          }
+        },
+        "q1_0": {
+          "mode": "q1_0",
+          "ple_gb": 0.33,
+          "total_gb": 5.188,
+          "build_s": 6.9,
+          "kld": {
+            "wiki": {
+              "kld": 2.14147,
+              "ppl": 192.1445,
+              "base_ppl": 25.9211,
+              "same_top_p": 61.616,
+              "rc": 0
+            },
+            "code": {
+              "kld": 0.75879,
+              "ppl": 6.9563,
+              "base_ppl": 3.1186,
+              "same_top_p": 86.461,
+              "rc": 0
+            }
+          }
+        },
+        "zero": {
+          "mode": "zero",
+          "ple_gb": 0.33,
+          "total_gb": 5.188,
+          "build_s": 5.4,
+          "kld": {
+            "wiki": {
+              "kld": 4.67068,
+              "ppl": 534.2878,
+              "base_ppl": 25.9211,
+              "same_top_p": 29.554,
+              "rc": 0
+            },
+            "code": {
+              "kld": 2.11781,
+              "ppl": 15.5914,
+              "base_ppl": 3.1186,
+              "same_top_p": 68.589,
+              "rc": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "elapsed_s": 1032.2
+}

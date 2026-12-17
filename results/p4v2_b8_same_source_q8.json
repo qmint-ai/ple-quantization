@@ -1,0 +1,136 @@
+{
+  "source": "Qwen4-35B-A3B-Q8_0.gguf",
+  "n_rows": 160003584,
+  "dim": 128,
+  "results": {
+    "native_q1_0_fromQ8": {
+      "logical_gb": 2.88,
+      "codebook_kb": 0.0,
+      "kld": {
+        "wiki": {
+          "kld": 0.25312,
+          "ppl": 5.8181,
+          "same_top_p": 80.613,
+          "rc": 0
+        },
+        "code": {
+          "kld": 0.1184,
+          "ppl": 1.8027,
+          "same_top_p": 93.06,
+          "rc": 0
+        }
+      }
+    },
+    "native_q2_0_opt_fromQ8": {
+      "logical_gb": 5.76,
+      "codebook_kb": 0.0,
+      "kld": {
+        "wiki": {
+          "kld": 0.22217,
+          "ppl": 5.6928,
+          "same_top_p": 81.851,
+          "rc": 0
+        },
+        "code": {
+          "kld": 0.10964,
+          "ppl": 1.7976,
+          "same_top_p": 93.614,
+          "rc": 0
+        }
+      }
+    },
+    "pq1b_m16_k256_fromQ8": {
+      "source": "Q8_0",
+      "M": 16,
+      "K": 256,
+      "d_sub": 8,
+      "logical_gb": 2.56,
+      "codebook_kb": 128.0,
+      "cos": 0.82152,
+      "rel_mse_pct": 32.805,
+      "build_s": 49.5,
+      "kld": {
+        "wiki": {
+          "kld": 0.24938,
+          "ppl": 5.7796,
+          "same_top_p": 81.052,
+          "rc": 0
+        },
+        "code": {
+          "kld": 0.11763,
+          "ppl": 1.8051,
+          "same_top_p": 93.157,
+          "rc": 0
+        }
+      }
+    },
+    "pq2b_m32_k256_fromQ8": {
+      "source": "Q8_0",
+      "M": 32,
+      "K": 256,
+      "d_sub": 4,
+      "logical_gb": 5.12,
+      "codebook_kb": 128.0,
+      "cos": 0.94938,
+      "rel_mse_pct": 9.977,
+      "build_s": 60.5,
+      "kld": {
+        "wiki": {
+          "kld": 0.21565,
+          "ppl": 5.6752,
+          "same_top_p": 82.128,
+          "rc": 0
+        },
+        "code": {
+          "kld": 0.10436,
+          "ppl": 1.8004,
+          "same_top_p": 93.728,
+          "rc": 0
+        }
+      }
+    },
+    "hot1pct_iq4_cold99_q1_fromQ8": {
+      "source": "Q8_0",
+      "hot_mode": "iq4_nl",
+      "hot_rows": 1600000,
+      "logical_gb": 2.991,
+      "build_s": 27.6,
+      "kld": {
+        "wiki": {
+          "kld": 0.25146,
+          "ppl": 5.808,
+          "same_top_p": 80.89,
+          "rc": 0
+        },
+        "code": {
+          "kld": 0.1167,
+          "ppl": 1.7997,
+          "same_top_p": 93.043,
+          "rc": 0
+        }
+      }
+    },
+    "hot1pct_q8_cold99_q1_fromQ8": {
+      "source": "Q8_0",
+      "hot_mode": "q8_0",
+      "hot_rows": 1600000,
+      "logical_gb": 3.098,
+      "build_s": 22.3,
+      "kld": {
+        "wiki": {
+          "kld": 0.25107,
+          "ppl": 5.782,
+          "same_top_p": 81.362,
+          "rc": 0
+        },
+        "code": {
+          "kld": 0.11735,
+          "ppl": 1.804,
+          "same_top_p": 93.239,
+          "rc": 0
+        }
+      }
+    }
+  },
+  "elapsed_s": 174.8
+}

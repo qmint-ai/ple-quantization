@@ -1,0 +1,20 @@
+{
+  "tag": "ud2_iq4nl_stock_23gb",
+  "thinking": false,
+  "math": {
+    "n": 500,
+    "correct": 430,
+    "acc_pct": 86.0,
+    "truncated": 30,
+    "thinking": false,
+    "max_tokens": 2048,
+    "by_level": {
+      "1": "42/43",
+      "2": "88/90",
+      "3": "98/105",
+      "4": "102/128",
+      "5": "100/134"
+    },
+    "sec": 672.1
+  }
+}

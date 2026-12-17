@@ -1,0 +1,128 @@
+{
+  "_provenance": "Verified supplemental ablation results bundled for local reproducibility under results/.",
+  "exp3_gemma3n_non_rmsnorm_fix": {
+    "source": "supplemental_ple_pilot_runs",
+    "data": {
+      "normmatch": {
+        "build_s": 15.6,
+        "kld": {
+          "wiki": {
+            "kld": 0.07626,
+            "ppl": 28.4473,
+            "same_top_p": 92.669,
+            "rc": 0
+          },
+          "code": {
+            "kld": 0.01013,
+            "ppl": 3.1995,
+            "same_top_p": 98.257,
+            "rc": 0
+          }
+        }
+      },
+      "zeromean": {
+        "build_s": 12.6,
+        "kld": {
+          "wiki": {
+            "kld": 0.29634,
+            "ppl": 41.6506,
+            "same_top_p": 85.973,
+            "rc": 0
+          },
+          "code": {
+            "kld": 0.03631,
+            "ppl": 3.4212,
+            "same_top_p": 97.149,
+            "rc": 0
+          }
+        }
+      },
+      "q1_normmatch": {
+        "build_s": 8.9,
+        "kld": {
+          "wiki": {
+            "kld": 0.87381,
+            "ppl": 77.5787,
+            "same_top_p": 75.448,
+            "rc": 0
+          },
+          "code": {
+            "kld": 0.12551,
+            "ppl": 3.8205,
+            "same_top_p": 95.031,
+            "rc": 0
+          }
+        }
+      }
+    }
+  },
+  "exp4_q1_jointrec_factual": {
+    "source": "supplemental_ple_pilot_runs",
+    "data": {
+      "model": "Qwen4-joint_q1_14gb-g100.gguf",
+      "load_s": 6.52,
+      "popqa_600": {
+        "n": 600,
+        "correct": 163,
+        "acc_pct": 27.17,
+        "sec": 63.4,
+        "by_tier": {
+          "head": {
+            "correct": 96,
+            "n": 200,
+            "acc_pct": 48.0
+          },
+          "mid": {
+            "correct": 38,
+            "n": 200,
+            "acc_pct": 19.0
+          },
+          "tail": {
+            "correct": 29,
+            "n": 200,
+            "acc_pct": 14.5
+          }
+        }
+      },
+      "triviaqa_300": {
+        "n": 300,
+        "correct": 207,
+        "acc_pct": 69.0,
+        "sec": 25.1
+      }
+    }
+  },
+  "E5_ple_q1_0_skip_scale": {
+    "source": "supplemental_cross_model_runs",
+    "data": {
+      "raw_q1_0": {
+        "wiki": {
+          "kld": 0.16891,
+          "ppl": 5.7494,
+          "same_top_p": 84.881,
+          "rc": 0
+        },
+        "code": {
+          "kld": 0.08522,
+          "ppl": 1.8178,
+          "same_top_p": 94.558,
+          "rc": 0
+        }
+      },
+      "scaled_12533": {
+        "wiki": {
+          "kld": 0.16675,
+          "ppl": 5.7359,
+          "same_top_p": 84.865,
+          "rc": 0
+        },
+        "code": {
+          "kld": 0.08701,
+          "ppl": 1.82,
+          "same_top_p": 94.282,
+          "rc": 0
+        }
+      }
+    }
+  }
+}

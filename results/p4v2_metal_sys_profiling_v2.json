@@ -1,0 +1,301 @@
+{
+  "hardware": "Apple M5 Pro (24 GB Unified Memory)",
+  "ar_n0_4k": {
+    "iq4nl_cpu_mmap_n0": {
+      "tag": "iq4nl_cpu_mmap_n0",
+      "ctx": 4096,
+      "load_s": 1.05,
+      "buffers": {
+        "model_mib": {
+          "CPU_Mapped": 10986.6,
+          "MTL0_Mapped": 333.4
+        },
+        "kv_mib": {
+          "MTL0": 10.6
+        }
+      },
+      "proc_mem_loaded": {
+        "mem": "311M",
+        "purg": "0B",
+        "cmprs": "0B",
+        "faults": "801576",
+        "pageins": "145"
+      },
+      "proc_mem_after": {
+        "mem": "1787M",
+        "purg": "64K",
+        "cmprs": "0B",
+        "faults": "902002",
+        "pageins": "3271"
+      },
+      "cold_ttft_ms": 222.14,
+      "cold_tok_s": 65.91,
+      "warm_ttft_p50_ms": 150.15,
+      "warm_ttft_p95_ms": 152.3,
+      "warm_tok_s_mean": 66.92,
+      "itl_p50_ms": 14.81,
+      "itl_p95_ms": 15.44,
+      "itl_p99_ms": 17.16,
+      "sys_pageins_run": 4128,
+      "sys_pageouts_total": 0,
+      "wired_after_gb": 13.856,
+      "compressed_after_gb": 1.048,
+      "swap_after_mb": 6115.0,
+      "swap_delta_mb": 0.0
+    },
+    "q2opt_mtl0_n0": {
+      "tag": "q2opt_mtl0_n0",
+      "ctx": 4096,
+      "load_s": 1.03,
+      "buffers": {
+        "model_mib": {
+          "CPU_Mapped": 5493.3,
+          "MTL0_Mapped": 333.4
+        },
+        "kv_mib": {
+          "MTL0": 10.6
+        }
+      },
+      "proc_mem_loaded": {
+        "mem": "312M",
+        "purg": "0B",
+        "cmprs": "0B",
+        "faults": "801613",
+        "pageins": "123"
+      },
+      "proc_mem_after": {
+        "mem": "1784M",
+        "purg": "0B",
+        "cmprs": "0B",
+        "faults": "901497",
+        "pageins": "2963"
+      },
+      "cold_ttft_ms": 220.95,
+      "cold_tok_s": 64.11,
+      "warm_ttft_p50_ms": 166.84,
+      "warm_ttft_p95_ms": 175.89,
+      "warm_tok_s_mean": 66.01,
+      "itl_p50_ms": 14.94,
+      "itl_p95_ms": 15.87,
+      "itl_p99_ms": 18.21,
+      "sys_pageins_run": 6732,
+      "sys_pageouts_total": 2,
+      "wired_after_gb": 13.892,
+      "compressed_after_gb": 1.046,
+      "swap_after_mb": 6107.0,
+      "swap_delta_mb": 0.0
+    },
+    "q1_mtl0_n0": {
+      "tag": "q1_mtl0_n0",
+      "ctx": 4096,
+      "load_s": 2.06,
+      "buffers": {
+        "model_mib": {
+          "CPU_Mapped": 272.8,
+          "MTL0_Mapped": 2746.6
+        },
+        "kv_mib": {
+          "MTL0": 10.6
+        }
+      },
+      "proc_mem_loaded": {
+        "mem": "312M",
+        "purg": "0B",
+        "cmprs": "0B",
+        "faults": "977366",
+        "pageins": "173252"
+      },
+      "proc_mem_after": {
+        "mem": "1804M",
+        "purg": "0B",
+        "cmprs": "1123M",
+        "faults": "1071546",
+        "pageins": "173252"
+      },
+      "cold_ttft_ms": 213.19,
+      "cold_tok_s": 66.65,
+      "warm_ttft_p50_ms": 158.43,
+      "warm_ttft_p95_ms": 168.07,
+      "warm_tok_s_mean": 66.66,
+      "itl_p50_ms": 14.96,
+      "itl_p95_ms": 15.11,
+      "itl_p99_ms": 16.62,
+      "sys_pageins_run": 1028,
+      "sys_pageouts_total": 3,
+      "wired_after_gb": 16.832,
+      "compressed_after_gb": 2.898,
+      "swap_after_mb": 6099.0,
+      "swap_delta_mb": -8.0
+    },
+    "q1_cpu_mmap_n0": {
+      "tag": "q1_cpu_mmap_n0",
+      "ctx": 4096,
+      "load_s": 1.3,
+      "buffers": {
+        "model_mib": {
+          "CPU_Mapped": 2746.6,
+          "MTL0_Mapped": 333.4
+        },
+        "kv_mib": {
+          "MTL0": 10.6
+        }
+      },
+      "proc_mem_loaded": {
+        "mem": "312M",
+        "purg": "0B",
+        "cmprs": "0B",
+        "faults": "977355",
+        "pageins": "29128"
+      },
+      "proc_mem_after": {
+        "mem": "1783M",
+        "purg": "64K",
+        "cmprs": "0B",
+        "faults": "1071566",
+        "pageins": "29147"
+      },
+      "cold_ttft_ms": 207.34,
+      "cold_tok_s": 67.7,
+      "warm_ttft_p50_ms": 147.3,
+      "warm_ttft_p95_ms": 154.83,
+      "warm_tok_s_mean": 67.65,
+      "itl_p50_ms": 14.74,
+      "itl_p95_ms": 14.86,
+      "itl_p99_ms": 16.54,
+      "sys_pageins_run": 139,
+      "sys_pageouts_total": 0,
+      "wired_after_gb": 13.665,
+      "compressed_after_gb": 1.742,
+      "swap_after_mb": 6091.0,
+      "swap_delta_mb": 0.0
+    }
+  },
+  "longctx_16k_n2": {
+    "iq4nl_cpu_mmap_16k": {
+      "tag": "iq4nl_cpu_mmap_16k",
+      "ctx": 16384,
+      "load_s": 1.03,
+      "buffers": {
+        "model_mib": {
+          "CPU_Mapped": 10986.6,
+          "MTL0_Mapped": 11856.3
+        },
+        "kv_mib": {
+          "MTL0": 8.0
+        }
+      },
+      "proc_mem_loaded": {
+        "mem": "503M",
+        "purg": "0B",
+        "cmprs": "0B",
+        "faults": "818166",
+        "pageins": "76"
+      },
+      "proc_mem_after": {
+        "mem": "1305M",
+        "purg": "1872K",
+        "cmprs": "0B",
+        "faults": "912115",
+        "pageins": "18110"
+      },
+      "cold_ttft_ms": 13739.93,
+      "cold_tok_s": 72.17,
+      "warm_ttft_p50_ms": 14278.39,
+      "warm_ttft_p95_ms": 14278.39,
+      "warm_tok_s_mean": 73.27,
+      "itl_p50_ms": 0.05,
+      "itl_p95_ms": 30.47,
+      "itl_p99_ms": 32.29,
+      "sys_pageins_run": 19633,
+      "sys_pageouts_total": 0,
+      "wired_after_gb": 14.822,
+      "compressed_after_gb": 1.439,
+      "swap_after_mb": 6091.0,
+      "swap_delta_mb": 0.0
+    },
+    "q2opt_mtl0_16k": {
+      "tag": "q2opt_mtl0_16k",
+      "ctx": 16384,
+      "load_s": 1.55,
+      "buffers": {
+        "model_mib": {
+          "CPU_Mapped": 5493.3,
+          "MTL0_Mapped": 11856.3
+        },
+        "kv_mib": {
+          "MTL0": 8.0
+        }
+      },
+      "proc_mem_loaded": {
+        "mem": "503M",
+        "purg": "0B",
+        "cmprs": "0B",
+        "faults": "818130",
+        "pageins": "76"
+      },
+      "proc_mem_after": {
+        "mem": "1299M",
+        "purg": "2096K",
+        "cmprs": "0B",
+        "faults": "911710",
+        "pageins": "17707"
+      },
+      "cold_ttft_ms": 13864.19,
+      "cold_tok_s": 75.83,
+      "warm_ttft_p50_ms": 14570.89,
+      "warm_ttft_p95_ms": 14570.89,
+      "warm_tok_s_mean": 72.7,
+      "itl_p50_ms": 0.05,
+      "itl_p95_ms": 30.15,
+      "itl_p99_ms": 32.16,
+      "sys_pageins_run": 21405,
+      "sys_pageouts_total": 0,
+      "wired_after_gb": 14.724,
+      "compressed_after_gb": 1.235,
+      "swap_after_mb": 6027.0,
+      "swap_delta_mb": -64.0
+    },
+    "q1_mtl0_16k": {
+      "tag": "q1_mtl0_16k",
+      "ctx": 16384,
+      "load_s": 2.06,
+      "buffers": {
+        "model_mib": {
+          "CPU_Mapped": 272.8,
+          "MTL0_Mapped": 2746.6
+        },
+        "kv_mib": {
+          "MTL0": 8.0
+        }
+      },
+      "proc_mem_loaded": {
+        "mem": "544M",
+        "purg": "0B",
+        "cmprs": "98M",
+        "faults": "994851",
+        "pageins": "122081"
+      },
+      "proc_mem_after": {
+        "mem": "1330M",
+        "purg": "0B",
+        "cmprs": "775M",
+        "faults": "1051981",
+        "pageins": "122235"
+      },
+      "cold_ttft_ms": 14068.04,
+      "cold_tok_s": 76.57,
+      "warm_ttft_p50_ms": 14848.85,
+      "warm_ttft_p95_ms": 14848.85,
+      "warm_tok_s_mean": 77.79,
+      "itl_p50_ms": 0.06,
+      "itl_p95_ms": 32.66,
+      "itl_p99_ms": 33.64,
+      "sys_pageins_run": 3134,
+      "sys_pageouts_total": 0,
+      "wired_after_gb": 17.58,
+      "compressed_after_gb": 2.59,
+      "swap_after_mb": 6019.0,
+      "swap_delta_mb": -8.0
+    }
+  }
+}

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, patch, or result archive, please cite the paper below."
+title: "Quantizing Per-Layer Embeddings to 1 and 2 Bits: Geometry, Signed Scaling, and Factual Recall"
+type: software
+authors:
+  - family-names: Nguyen
+    given-names: Thuat
+    email: thuat@qmint.ai
+date-released: "2026-12-17"
+doi: 10.5281/zenodo.25284115
+url: "https://doi.org/10.5281/zenodo.25284115"
+repository-code: "https://github.com/qmint-ai/ple-quantization"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Quantizing Per-Layer Embeddings to 1 and 2 Bits: Geometry, Signed Scaling, and Factual Recall"
+  authors:
+    - family-names: Nguyen
+      given-names: Thuat
+      email: thuat@qmint.ai
+  year: 2026
+  doi: 10.5281/zenodo.25284115
+  url: "https://doi.org/10.5281/zenodo.25284115"

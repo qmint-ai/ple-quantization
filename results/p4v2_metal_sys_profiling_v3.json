@@ -1,0 +1,454 @@
+{
+  "hardware": "Apple M5 Pro (24 GB Unified Memory)",
+  "server_bin": "llama-server",
+  "longctx_16k_n2_multi": {
+    "iq4nl_cpu_mmap_16k": {
+      "tag": "iq4nl_cpu_mmap_16k",
+      "ctx": 16384,
+      "n_warm_prompts": 10,
+      "load_s": 10.47,
+      "buffers": {
+        "model_mib": {
+          "CPU_Mapped": 10986.6,
+          "MTL0_Mapped": 11856.3
+        },
+        "kv_mib": {
+          "MTL0": 8.0
+        },
+        "compute_mib": {
+          "MTL0": 155.2,
+          "CPU": 24.4
+        },
+        "fit_notes": [
+          "0.00.417.068 I common_fit_params: successfully fit params to free device memory",
+          "0.00.417.070 I common_fit_params: fitting params to free memory took 0.24 seconds",
+          "0.10.216.380 I load_tensors: offloading output layer to GPU",
+          "0.10.216.385 I load_tensors: offloading 40 repeating layers to GPU",
+          "0.10.216.385 I load_tensors: offloaded 42/42 layers to GPU"
+        ],
+        "model_mib_sum": {
+          "CPU_Mapped": 11259.38,
+          "MTL0_Mapped": 11856.28
+        },
+        "model_mib_entries": [
+          [
+            "CPU_Mapped",
+            272.81
+          ],
+          [
+            "MTL0_Mapped",
+            11856.28
+          ],
+          [
+            "CPU_Mapped",
+            10986.57
+          ]
+        ]
+      },
+      "proc_mem_loaded": {
+        "mem": "527M",
+        "purg": "0B",
+        "cmprs": "92M",
+        "faults": "820930",
+        "pageins": "779021"
+      },
+      "proc_mem_after": {
+        "mem": "5401M",
+        "purg": "0B",
+        "cmprs": "4770M",
+        "faults": "1305572",
+        "pageins": "824269"
+      },
+      "cold_ttft_ms": 12466.25,
+      "cold_tok_s": 77.7,
+      "warm_ttft_p50_ms": 14106.06,
+      "warm_ttft_p95_ms": 14438.07,
+      "warm_tok_s_mean": 80.48,
+      "warm_tok_s_std": 5.35,
+      "warm_tok_s_median": 81.58,
+      "warm_tok_s_per_prompt": [
+        69.88,
+        78.58,
+        83.32,
+        73.43,
+        81.66,
+        87.25,
+        81.78,
+        86.22,
+        81.18,
+        81.5
+      ],
+      "itl_p50_ms": 0.05,
+      "itl_p95_ms": 30.99,
+      "itl_p99_ms": 32.37,
+      "sys_pageins_run": 253304,
+      "sys_pageouts_total": 832,
+      "wired_after_gb": 15.582,
+      "compressed_after_gb": 4.644,
+      "swap_after_mb": 11658.88,
+      "swap_delta_mb": 7699.3,
+      "mtp_warm_draft_acc_mean": 0.7329,
+      "mtp_warm_mean_len": 2.454,
+      "warm_steps_s_mean": 32.8,
+      "warm_steps_s_std": 0.22
+    },
+    "q2opt_fiton_16k": {
+      "tag": "q2opt_fiton_16k",
+      "ctx": 16384,
+      "n_warm_prompts": 10,
+      "load_s": 1.56,
+      "buffers": {
+        "model_mib": {
+          "CPU_Mapped": 5493.3,
+          "MTL0_Mapped": 11856.3
+        },
+        "kv_mib": {
+          "MTL0": 8.0
+        },
+        "compute_mib": {
+          "MTL0": 155.2,
+          "CPU": 24.4
+        },
+        "fit_notes": [
+          "0.00.362.953 I common_fit_params: successfully fit params to free device memory",
+          "0.00.362.955 I common_fit_params: fitting params to free memory took 0.23 seconds",
+          "0.01.191.929 I load_tensors: offloading output layer to GPU",
+          "0.01.191.931 I load_tensors: offloading 40 repeating layers to GPU",
+          "0.01.191.931 I load_tensors: offloaded 42/42 layers to GPU"
+        ],
+        "model_mib_sum": {
+          "CPU_Mapped": 5766.1,
+          "MTL0_Mapped": 11856.28
+        },
+        "model_mib_entries": [
+          [
+            "CPU_Mapped",
+            272.81
+          ],
+          [
+            "MTL0_Mapped",
+            11856.28
+          ],
+          [
+            "CPU_Mapped",
+            5493.29
+          ]
+        ]
+      },
+      "proc_mem_loaded": {
+        "mem": "503M",
+        "purg": "0B",
+        "cmprs": "0B",
+        "faults": "818446",
+        "pageins": "20121"
+      },
+      "proc_mem_after": {
+        "mem": "5409M",
+        "purg": "0B",
+        "cmprs": "4836M",
+        "faults": "1260228",
+        "pageins": "54853"
+      },
+      "cold_ttft_ms": 12469.5,
+      "cold_tok_s": 84.55,
+      "warm_ttft_p50_ms": 14182.19,
+      "warm_ttft_p95_ms": 14505.29,
+      "warm_tok_s_mean": 80.81,
+      "warm_tok_s_std": 4.51,
+      "warm_tok_s_median": 80.38,
+      "warm_tok_s_per_prompt": [
+        77.86,
+        86.17,
+        76.8,
+        72.8,
+        80.2,
+        81.11,
+        86.86,
+        86.04,
+        80.55,
+        79.74
+      ],
+      "itl_p50_ms": 0.05,
+      "itl_p95_ms": 30.87,
+      "itl_p99_ms": 33.22,
+      "sys_pageins_run": 118892,
+      "sys_pageouts_total": 106,
+      "wired_after_gb": 15.512,
+      "compressed_after_gb": 4.702,
+      "swap_after_mb": 12858.12,
+      "swap_delta_mb": 1271.2,
+      "mtp_warm_draft_acc_mean": 0.739,
+      "mtp_warm_mean_len": 2.466,
+      "warm_steps_s_mean": 32.78,
+      "warm_steps_s_std": 0.4
+    },
+    "q1_mtl0_fiton_16k": {
+      "tag": "q1_mtl0_fiton_16k",
+      "ctx": 16384,
+      "n_warm_prompts": 10,
+      "load_s": 2.6,
+      "buffers": {
+        "model_mib": {
+          "CPU_Mapped": 272.8,
+          "MTL0_Mapped": 2746.6
+        },
+        "kv_mib": {
+          "MTL0": 8.0
+        },
+        "compute_mib": {
+          "MTL0": 155.2,
+          "CPU": 20.4
+        },
+        "fit_notes": [
+          "0.00.422.497 I common_fit_params: successfully fit params to free device memory",
+          "0.00.422.499 I common_fit_params: fitting params to free memory took 0.23 seconds",
+          "0.02.203.574 I load_tensors: offloading output layer to GPU",
+          "0.02.203.577 I load_tensors: offloading 40 repeating layers to GPU",
+          "0.02.203.577 I load_tensors: offloaded 42/42 layers to GPU"
+        ],
+        "model_mib_sum": {
+          "CPU_Mapped": 272.81,
+          "MTL0_Mapped": 14602.92
+        },
+        "model_mib_entries": [
+          [
+            "CPU_Mapped",
+            272.81
+          ],
+          [
+            "MTL0_Mapped",
+            11856.28
+          ],
+          [
+            "MTL0_Mapped",
+            2746.64
+          ]
+        ]
+      },
+      "proc_mem_loaded": {
+        "mem": "505M",
+        "purg": "0B",
+        "cmprs": "3056K",
+        "faults": "994324",
+        "pageins": "193177"
+      },
+      "proc_mem_after": {
+        "mem": "5399M",
+        "purg": "0B",
+        "cmprs": "4916M",
+        "faults": "1409361",
+        "pageins": "194569"
+      },
+      "cold_ttft_ms": 12704.21,
+      "cold_tok_s": 85.08,
+      "warm_ttft_p50_ms": 14623.36,
+      "warm_ttft_p95_ms": 14930.27,
+      "warm_tok_s_mean": 76.84,
+      "warm_tok_s_std": 5.66,
+      "warm_tok_s_median": 77.06,
+      "warm_tok_s_per_prompt": [
+        76.11,
+        76.58,
+        63.67,
+        76.97,
+        77.47,
+        77.16,
+        79.65,
+        74.93,
+        79.17,
+        86.67
+      ],
+      "itl_p50_ms": 0.05,
+      "itl_p95_ms": 31.41,
+      "itl_p99_ms": 33.26,
+      "sys_pageins_run": 261880,
+      "sys_pageouts_total": 997,
+      "wired_after_gb": 17.989,
+      "compressed_after_gb": 3.194,
+      "swap_after_mb": 12772.69,
+      "swap_delta_mb": 3297.4,
+      "mtp_warm_draft_acc_mean": 0.6755,
+      "mtp_warm_mean_len": 2.347,
+      "warm_steps_s_mean": 32.74,
+      "warm_steps_s_std": 0.44
+    },
+    "q1_cpu_mmap_16k": {
+      "tag": "q1_cpu_mmap_16k",
+      "ctx": 16384,
+      "n_warm_prompts": 10,
+      "load_s": 1.56,
+      "buffers": {
+        "model_mib": {
+          "CPU_Mapped": 2746.6,
+          "MTL0_Mapped": 11856.3
+        },
+        "kv_mib": {
+          "MTL0": 8.0
+        },
+        "compute_mib": {
+          "MTL0": 155.2,
+          "CPU": 24.4
+        },
+        "fit_notes": [
+          "0.00.371.322 I common_fit_params: successfully fit params to free device memory",
+          "0.00.371.324 I common_fit_params: fitting params to free memory took 0.23 seconds",
+          "0.01.255.950 I load_tensors: offloading output layer to GPU",
+          "0.01.255.953 I load_tensors: offloading 40 repeating layers to GPU",
+          "0.01.255.953 I load_tensors: offloaded 42/42 layers to GPU"
+        ],
+        "model_mib_sum": {
+          "CPU_Mapped": 3019.45,
+          "MTL0_Mapped": 11856.28
+        },
+        "model_mib_entries": [
+          [
+            "CPU_Mapped",
+            272.81
+          ],
+          [
+            "CPU_Mapped",
+            2746.64
+          ],
+          [
+            "MTL0_Mapped",
+            11856.28
+          ]
+        ]
+      },
+      "proc_mem_loaded": {
+        "mem": "505M",
+        "purg": "0B",
+        "cmprs": "0B",
+        "faults": "994346",
+        "pageins": "20137"
+      },
+      "proc_mem_after": {
+        "mem": "5407M",
+        "purg": "0B",
+        "cmprs": "4780M",
+        "faults": "1382984",
+        "pageins": "39382"
+      },
+      "cold_ttft_ms": 12402.53,
+      "cold_tok_s": 85.93,
+      "warm_ttft_p50_ms": 14220.27,
+      "warm_ttft_p95_ms": 14520.9,
+      "warm_tok_s_mean": 72.71,
+      "warm_tok_s_std": 5.99,
+      "warm_tok_s_median": 73.48,
+      "warm_tok_s_per_prompt": [
+        78.35,
+        73.81,
+        59.42,
+        73.56,
+        72.83,
+        71.41,
+        74.38,
+        67.97,
+        73.41,
+        81.93
+      ],
+      "itl_p50_ms": 0.05,
+      "itl_p95_ms": 34.36,
+      "itl_p99_ms": 35.57,
+      "sys_pageins_run": 140722,
+      "sys_pageouts_total": 183,
+      "wired_after_gb": 15.351,
+      "compressed_after_gb": 4.779,
+      "swap_after_mb": 13439.31,
+      "swap_delta_mb": 866.8,
+      "mtp_warm_draft_acc_mean": 0.6755,
+      "mtp_warm_mean_len": 2.347,
+      "warm_steps_s_mean": 30.97,
+      "warm_steps_s_std": 0.78
+    },
+    "q1_mtl0_fitoff_16k": {
+      "tag": "q1_mtl0_fitoff_16k",
+      "ctx": 16384,
+      "n_warm_prompts": 10,
+      "load_s": 3.39,
+      "buffers": {
+        "model_mib": {
+          "CPU_Mapped": 272.8,
+          "MTL0_Mapped": 2746.6
+        },
+        "kv_mib": {
+          "MTL0": 8.0
+        },
+        "compute_mib": {
+          "MTL0": 155.2,
+          "CPU": 20.4
+        },
+        "fit_notes": [
+          "0.03.198.487 I load_tensors: offloading output layer to GPU",
+          "0.03.198.488 I load_tensors: offloading 40 repeating layers to GPU",
+          "0.03.198.489 I load_tensors: offloaded 42/42 layers to GPU"
+        ],
+        "model_mib_sum": {
+          "CPU_Mapped": 272.81,
+          "MTL0_Mapped": 14602.92
+        },
+        "model_mib_entries": [
+          [
+            "CPU_Mapped",
+            272.81
+          ],
+          [
+            "MTL0_Mapped",
+            11856.28
+          ],
+          [
+            "MTL0_Mapped",
+            2746.64
+          ]
+        ]
+      },
+      "proc_mem_loaded": {
+        "mem": "551M",
+        "purg": "0B",
+        "cmprs": "0B",
+        "faults": "989242",
+        "pageins": "164064"
+      },
+      "proc_mem_after": {
+        "mem": "5389M",
+        "purg": "0B",
+        "cmprs": "4908M",
+        "faults": "1398970",
+        "pageins": "165864"
+      },
+      "cold_ttft_ms": 12614.7,
+      "cold_tok_s": 85.45,
+      "warm_ttft_p50_ms": 14582.26,
+      "warm_ttft_p95_ms": 15143.01,
+      "warm_tok_s_mean": 77.81,
+      "warm_tok_s_std": 5.91,
+      "warm_tok_s_median": 78.22,
+      "warm_tok_s_per_prompt": [
+        79.51,
+        77.59,
+        63.98,
+        77.56,
+        78.17,
+        78.27,
+        81.85,
+        74.73,
+        78.99,
+        87.43
+      ],
+      "itl_p50_ms": 0.05,
+      "itl_p95_ms": 30.94,
+      "itl_p99_ms": 32.45,
+      "sys_pageins_run": 390966,
+      "sys_pageouts_total": 1180,
+      "wired_after_gb": 18.231,
+      "compressed_after_gb": 3.067,
+      "swap_after_mb": 12833.75,
+      "swap_delta_mb": 3255.4,
+      "mtp_warm_draft_acc_mean": 0.6755,
+      "mtp_warm_mean_len": 2.347,
+      "warm_steps_s_mean": 33.15,
+      "warm_steps_s_std": 0.35
+    }
+  }
+}

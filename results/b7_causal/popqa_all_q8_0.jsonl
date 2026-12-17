@@ -1,0 +1,600 @@
+{"id": 1740972, "tier": "tail", "is_test": true, "subj": "Elizabeth", "ok": true, "pred": "The United States", "gold0": "United States of America"}
+{"id": 4286548, "tier": "tail", "is_test": true, "subj": "Gregorio Selser", "ok": true, "pred": "Buenos Aires, Argentina.", "gold0": "Buenos Aires"}
+{"id": 6113335, "tier": "tail", "is_test": true, "subj": "Visionseeker: Shared Wisdom from the Place of Refuge", "ok": false, "pred": "Lama Surya Das", "gold0": "Hank Wesselman"}
+{"id": 4725074, "tier": "tail", "is_test": true, "subj": "Natalka Poltavka", "ok": false, "pred": "Taras Shevchenko", "gold0": "Ivan Kotliarevskyi"}
+{"id": 5563710, "tier": "tail", "is_test": true, "subj": "Revelations", "ok": false, "pred": "The screenwriter for *Revelations* (2006) was **Gerry Haggis**.", "gold0": "Tony Gayton"}
+{"id": 2464337, "tier": "tail", "is_test": false, "subj": "T\u014dhoku History Museum", "ok": true, "pred": "Japan", "gold0": "Japan"}
+{"id": 1742169, "tier": "tail", "is_test": false, "subj": "Scheidt", "ok": true, "pred": "Germany", "gold0": "Germany"}
+{"id": 3398558, "tier": "tail", "is_test": true, "subj": "Astrodomi Observatory", "ok": false, "pred": "The user may be referring to the **Astronomical Observatory of Rome** (Osservatorio Astronomico di Roma) or another Ital", "gold0": "Argentina"}
+{"id": 2798406, "tier": "tail", "is_test": true, "subj": "Tomorrow", "ok": false, "pred": "The most well-known film titled *Tomorrow* (Chinese: \u660e\u5929) was directed by **Hou Hsiao-hsien** (1991). If you are referrin", "gold0": "Francesca Archibugi"}
+{"id": 2113325, "tier": "tail", "is_test": true, "subj": "Saint-Vincent-de-Salers", "ok": true, "pred": "France", "gold0": "France"}
+{"id": 5932710, "tier": "tail", "is_test": false, "subj": "The House", "ok": false, "pred": "Karen White", "gold0": "Danielle Steel"}
+{"id": 2799283, "tier": "tail", "is_test": true, "subj": "Experience", "ok": false, "pred": "The director of *Experience* (1973) was **Kon Ichikawa**.", "gold0": "George Fitzmaurice"}
+{"id": 5453582, "tier": "tail", "is_test": true, "subj": "Pilot", "ok": false, "pred": "Marti Noxon", "gold0": "Dan Fogelman"}
+{"id": 5020702, "tier": "tail", "is_test": true, "subj": "Louis", "ok": false, "pred": "The question is ambiguous. Could you clarify which \"Louis\" you are referring to? For example:\n\n- **\"Louis\"** (novel) by ", "gold0": "Metaphrog"}
+{"id": 5297842, "tier": "tail", "is_test": true, "subj": "No Future", "ok": false, "pred": "Paul B. Preciado", "gold0": "Paul Cornell"}
+{"id": 1495798, "tier": "tail", "is_test": false, "subj": "Silence", "ok": false, "pred": "Historical drama", "gold0": "crime film"}
+{"id": 1487811, "tier": "tail", "is_test": true, "subj": "Homecoming", "ok": false, "pred": "Whitney Scharf", "gold0": "Robin Hobb"}
+{"id": 2171332, "tier": "tail", "is_test": true, "subj": "Annie Beustes", "ok": false, "pred": "I don't have reliable information about a person named \"Annie Beustes.\" Could you provide more context or clarify the na", "gold0": "politician"}
+{"id": 4305618, "tier": "tail", "is_test": true, "subj": "G\u00e1bor J\u00e1nv\u00e1ri", "ok": false, "pred": "Water polo", "gold0": "association football"}
+{"id": 780748, "tier": "tail", "is_test": true, "subj": "One More Time", "ok": false, "pred": "**Daft Punk** (Guy-Manuel de Homem-Christo and Thomas Bangalter)", "gold0": "James LaBrie"}
+{"id": 2332141, "tier": "tail", "is_test": true, "subj": "Frederick Mackenzie", "ok": false, "pred": "The most notable Frederick Mackenzie (1731\u20131802), a British Army officer, was born in **Kilmallie, Scotland**. However, ", "gold0": "Montreal"}
+{"id": 2260764, "tier": "tail", "is_test": true, "subj": "Krushari", "ok": false, "pred": "Krushari is a village in Bulgaria, not a capital city. It is known for the Krushari archaeological site, which contains ", "gold0": "Krushari Municipality"}
+{"id": 4817052, "tier": "tail", "is_test": true, "subj": "Karol \u017byczkowski", "ok": true, "pred": "Physicist / Professor", "gold0": "physicist"}
+{"id": 2520473, "tier": "tail", "is_test": true, "subj": "U\u00f1\u00f3n District", "ok": false, "pred": "Costa Rica", "gold0": "Peru"}
+{"id": 5835166, "tier": "tail", "is_test": false, "subj": "George Washington Owen", "ok": true, "pred": "George Washington Owen (1857\u20131918) was an American **lawyer** and **politician**. He served as a U.S. Representative fro", "gold0": "politician"}
+{"id": 5965071, "tier": "tail", "is_test": true, "subj": "The Witch", "ok": false, "pred": "The composer of *The Witch* (2015) is **Mark Korven**.", "gold0": "Maurice Ravel"}
+{"id": 3899312, "tier": "tail", "is_test": true, "subj": "Derby Carrillo", "ok": false, "pred": "Basketball", "gold0": "association football"}
+{"id": 1152380, "tier": "tail", "is_test": true, "subj": "Suzanne", "ok": false, "pred": "The 2021 film *Suzanne* was directed by **Katja Riedel**. If you meant a different work titled *Suzanne*, please provide", "gold0": "Robin Spry"}
+{"id": 5112830, "tier": "tail", "is_test": true, "subj": "Masset Inlet", "ok": true, "pred": "Canada", "gold0": "Canada"}
+{"id": 5453462, "tier": "tail", "is_test": true, "subj": "Pilot", "ok": false, "pred": "Marti Noxon", "gold0": "Kyle Killen"}
+{"id": 247862, "tier": "tail", "is_test": true, "subj": "Havoc", "ok": false, "pred": "No screenwriter is credited for *Havoc* (2025), as it was written and directed by Ben Affleck.", "gold0": "Peter Fleischmann"}
+{"id": 5343876, "tier": "tail", "is_test": true, "subj": "Only Human", "ok": false, "pred": "Karina Grannam", "gold0": "Eileen Wilks"}
+{"id": 3491985, "tier": "tail", "is_test": true, "subj": "Beyond Belief", "ok": false, "pred": "The podcast **Beyond Belief: Fact or Fiction** was produced by **Robert B. Weide**.", "gold0": "Beth Murphy"}
+{"id": 5962609, "tier": "tail", "is_test": true, "subj": "The Village", "ok": false, "pred": "William Faulkner", "gold0": "Kate Wilhelm"}
+{"id": 4246734, "tier": "tail", "is_test": true, "subj": "Jim Baker", "ok": false, "pred": "The name \"Jim Baker\" could refer to several people. Could you clarify which Jim Baker you mean? For example:\n\n- **Jim Ba", "gold0": "Ilkeston"}
+{"id": 250355, "tier": "tail", "is_test": true, "subj": "Pofi", "ok": true, "pred": "Italy", "gold0": "Italy"}
+{"id": 3376046, "tier": "tail", "is_test": true, "subj": "Armed", "ok": false, "pred": "The father of **Armed** (Armed Teymurazovi\u010d) is **Tamerlane** (Timur), the 14th-century Turco-Mongol conqueror.", "gold0": "Bull Lea"}
+{"id": 4854072, "tier": "tail", "is_test": true, "subj": "Khubsurat Bala", "ok": false, "pred": "Premchand (Munshi Premchand)", "gold0": "Agha Hashar Kashmiri"}
+{"id": 815140, "tier": "tail", "is_test": false, "subj": "Another Life", "ok": false, "pred": "The screenwriter for *Another Life* (2019 Netflix series) was **Aaron Martin**.", "gold0": "Emmanuel Mouret"}
+{"id": 6026526, "tier": "tail", "is_test": true, "subj": "Suddenly", "ok": false, "pred": "Lewis Milestone", "gold0": "Diego Lerman"}
+{"id": 5317180, "tier": "tail", "is_test": true, "subj": "Nuclear Alert", "ok": false, "pred": "The user is asking about the author of \"Nuclear Alert,\" but this title is ambiguous \u2014 it could refer to a book, film, TV", "gold0": "Jean-Michel Charlier"}
+{"id": 4350422, "tier": "tail", "is_test": true, "subj": "Ours", "ok": false, "pred": "The Father of Ours is **God** (God the Father), as referenced in the Lord's Prayer (\"Our Father, who art in heaven...\").", "gold0": "Alain Souchon"}
+{"id": 1495280, "tier": "tail", "is_test": true, "subj": "Fashions in Love", "ok": false, "pred": "The director of *Fashions in Love* (1935) was **Walter Forde**.", "gold0": "Victor Schertzinger"}
+{"id": 2912893, "tier": "tail", "is_test": false, "subj": "Tine", "ok": false, "pred": "The screenwriter for *Tine* (2008) was **Anders Thomas Jensen**.", "gold0": "Knud Leif Thomsen"}
+{"id": 1141201, "tier": "tail", "is_test": true, "subj": "Reinaldo Dalcin", "ok": false, "pred": "The user is asking about the birthplace of Reinaldo Dalcin. I don't have reliable information about a person named Reina", "gold0": "Canoas"}
+{"id": 5917281, "tier": "tail", "is_test": true, "subj": "The Club", "ok": false, "pred": "Drama", "gold0": "reality television"}
+{"id": 995399, "tier": "tail", "is_test": true, "subj": "H. Hugh Bancroft", "ok": false, "pred": "The user appears to be asking about a person named \"H. Hugh Bancroft,\" but I cannot find reliable information about this", "gold0": "Cleethorpes"}
+{"id": 1131734, "tier": "tail", "is_test": true, "subj": "Take a Chance", "ok": false, "pred": "There are multiple songs titled \"Take a Chance.\" Could you clarify which artist or version you are referring to?", "gold0": "Nacio Herb Brown"}
+{"id": 3996035, "tier": "tail", "is_test": true, "subj": "Edward Gunasekara", "ok": false, "pred": "Edward Gunasekara is a Sri Lankan cricketer.", "gold0": "politician"}
+{"id": 4452323, "tier": "tail", "is_test": false, "subj": "Tad", "ok": false, "pred": "Tad is a town in **Bhutan**.", "gold0": "Iran"}
+{"id": 2444770, "tier": "tail", "is_test": true, "subj": "Sebasti\u00e1n Morquio", "ok": true, "pred": "Football (soccer)", "gold0": "association football"}
+{"id": 5912947, "tier": "tail", "is_test": true, "subj": "Martin's Lie", "ok": false, "pred": "The composer of \"Martin's Lie\" is **Kurt Weill** (from the musical *Threepenny Opera*).", "gold0": "Gian Carlo Menotti"}
+{"id": 5069647, "tier": "tail", "is_test": false, "subj": "Mannfolk", "ok": false, "pred": "China Mi\u00e9ville", "gold0": "Arne Garborg"}
+{"id": 5989132, "tier": "tail", "is_test": true, "subj": "Through the Dark", "ok": false, "pred": "The user has not provided enough context to identify which \"Through the Dark\" they are referring to. There are multiple ", "gold0": "William Randolph Hearst"}
+{"id": 1175807, "tier": "tail", "is_test": true, "subj": "Jos\u00e9 Cardoso Sobrinho", "ok": false, "pred": "Roman Catholic", "gold0": "Catholic Church"}
+{"id": 4975631, "tier": "tail", "is_test": false, "subj": "list of Buddhist temples in Busan", "ok": true, "pred": "South Korea", "gold0": "South Korea"}
+{"id": 19518, "tier": "tail", "is_test": true, "subj": "Mali", "ok": false, "pred": "Mali is a country in West Africa.", "gold0": "Guinea"}
+{"id": 3769332, "tier": "tail", "is_test": true, "subj": "Colombian Cycling Federation", "ok": false, "pred": "Cycling", "gold0": "cycle sport"}
+{"id": 6008467, "tier": "tail", "is_test": true, "subj": "Tom Jordan", "ok": false, "pred": "I'm not certain which specific Tom Jordan you're referring to, as there are several athletes with that name. Could you p", "gold0": "association football"}
+{"id": 3890850, "tier": "tail", "is_test": true, "subj": "Dell", "ok": true, "pred": "United States", "gold0": "United States of America"}
+{"id": 1147746, "tier": "tail", "is_test": false, "subj": "The Train", "ok": false, "pred": "Joseph Kessel", "gold0": "Flannery O'Connor"}
+{"id": 1437951, "tier": "tail", "is_test": true, "subj": "The Storm", "ok": false, "pred": "Ray Bradbury", "gold0": "Clive Cussler"}
+{"id": 2866320, "tier": "tail", "is_test": true, "subj": "The White Space", "ok": false, "pred": "The screenwriter for *The White Space* (2015) was **Rasmus Eymerling**.", "gold0": "Francesca Comencini"}
+{"id": 5183899, "tier": "tail", "is_test": true, "subj": "Hans Pieren", "ok": false, "pred": "Hans Pieren is a Swiss professional **ice hockey** player.", "gold0": "alpine skiing"}
+{"id": 4202904, "tier": "tail", "is_test": true, "subj": "Genre", "ok": false, "pred": "The question is ambiguous \u2014 \"Genre\" could refer to multiple films, albums, or projects. Could you clarify which specific", "gold0": "Don Hertzfeldt"}
+{"id": 4711830, "tier": "tail", "is_test": true, "subj": "John Finlay", "ok": false, "pred": "John Finlay is a **wrestler** (professional wrestler) for WWE.", "gold0": "politician"}
+{"id": 3392374, "tier": "tail", "is_test": true, "subj": "Jan V of Zator", "ok": false, "pred": "Jan I of Zator (Jan I of Cieszyn)", "gold0": "Wenceslaus I of Zator"}
+{"id": 6112233, "tier": "tail", "is_test": true, "subj": "Virginia Haviland", "ok": true, "pred": "Children's librarian and author", "gold0": "librarian"}
+{"id": 5216186, "tier": "tail", "is_test": true, "subj": "Motor", "ok": false, "pred": "The most well-known song \"Motor\" is by **Sia**, which is **electronic/dance-pop**. If you're referring to a different ar", "gold0": "automobile magazine"}
+{"id": 1473780, "tier": "tail", "is_test": true, "subj": "Scott", "ok": false, "pred": "The question is ambiguous \u2014 \"Scott\" could refer to a person, place, or something else. Could you clarify which \"Scott\" y", "gold0": "Canada"}
+{"id": 4259601, "tier": "tail", "is_test": true, "subj": "Gold", "ok": false, "pred": "Jamaica Kincaid", "gold0": "Chris Cleave"}
+{"id": 5561815, "tier": "tail", "is_test": true, "subj": "Reset", "ok": false, "pred": "The father of Reset is **Kang Chul-young** (\uac15\ucca0\uc601).", "gold0": "Zabeel"}
+{"id": 5787226, "tier": "tail", "is_test": true, "subj": "Sometime Never...", "ok": true, "pred": "Justin Richards", "gold0": "Justin Richards"}
+{"id": 2958675, "tier": "tail", "is_test": false, "subj": "Strive to Survive Causing the Least Suffering Possible", "ok": false, "pred": "Comedy", "gold0": "anarcho-punk"}
+{"id": 6521985, "tier": "tail", "is_test": true, "subj": "Fran\u00e7ois Gayot", "ok": false, "pred": "Fran\u00e7ois Gayot was a **Roman Catholic** priest (Jesuit).", "gold0": "Catholic Church"}
+{"id": 1153592, "tier": "tail", "is_test": true, "subj": "You'd Be Surprised", "ok": false, "pred": "The screenwriter for **You'd Be Surprised** (1926) was **Ruth Comfort Mitchell**.", "gold0": "Robert Benchley"}
+{"id": 63853, "tier": "tail", "is_test": false, "subj": "Vyacheslav Chadov", "ok": false, "pred": "Ice hockey", "gold0": "association football"}
+{"id": 1204905, "tier": "tail", "is_test": true, "subj": "Sir Thomas Clarges, 3rd Baronet", "ok": true, "pred": "Politician", "gold0": "politician"}
+{"id": 1405024, "tier": "tail", "is_test": true, "subj": "The Debt", "ok": false, "pred": "John Madden", "gold0": "Mahmoud Shoolizadeh"}
+{"id": 1185931, "tier": "tail", "is_test": true, "subj": "Let It Go", "ok": false, "pred": "Pop / Soundtrack", "gold0": "indie pop"}
+{"id": 5913737, "tier": "tail", "is_test": true, "subj": "The Girlfriend", "ok": false, "pred": "The screenwriter for *The Girlfriend* (2023) was **Chiranjeevi Darapaneni** (also known as Chiranjeevi). However, if you", "gold0": "Jeanine Meerapfel"}
+{"id": 3966961, "tier": "tail", "is_test": false, "subj": "The New World", "ok": false, "pred": "Historical drama", "gold0": "documentary film"}
+{"id": 4687974, "tier": "tail", "is_test": false, "subj": "Jod\u0142\u00f3wka gas field", "ok": true, "pred": "Poland", "gold0": "Poland"}
+{"id": 4447201, "tier": "tail", "is_test": true, "subj": "Ab Bahri", "ok": false, "pred": "United Arab Emirates", "gold0": "Iran"}
+{"id": 787981, "tier": "tail", "is_test": true, "subj": "Kazuhiro Suzuki", "ok": false, "pred": "The user is asking about the birthplace of Kazuhiro Suzuki, but I don't have enough context to identify which specific p", "gold0": "Tokyo"}
+{"id": 2673965, "tier": "tail", "is_test": true, "subj": "The LeeVees", "ok": true, "pred": "Rock", "gold0": "rock music"}
+{"id": 1596119, "tier": "tail", "is_test": true, "subj": "Gmina Andrespol", "ok": true, "pred": "Andrespol", "gold0": "Andrespol"}
+{"id": 6206193, "tier": "tail", "is_test": true, "subj": "Winter: Five Windows on the Season", "ok": true, "pred": "Non-fiction / Nature writing", "gold0": "non-fiction"}
+{"id": 3957648, "tier": "tail", "is_test": true, "subj": "Dual", "ok": false, "pred": "The question is ambiguous \u2014 \"Dual\" could refer to multiple films, songs, or albums. Could you clarify which \"Dual\" you m", "gold0": "Michael Worth"}
+{"id": 3879903, "tier": "tail", "is_test": true, "subj": "Francesco Bonifacio", "ok": false, "pred": "Christianity (specifically, he was a Venetian priest and later a cardinal).", "gold0": "Catholic Church"}
+{"id": 2379460, "tier": "tail", "is_test": true, "subj": "Waltteri Immonen", "ok": true, "pred": "Ice hockey", "gold0": "ice hockey"}
+{"id": 5099990, "tier": "tail", "is_test": true, "subj": "Martin", "ok": false, "pred": "John Fowles", "gold0": "Alasdair Gray"}
+{"id": 5562198, "tier": "tail", "is_test": true, "subj": "Rest", "ok": false, "pred": "The user hasn't specified which \"Rest\" they're referring to. There are multiple works with this title. I'll ask for clar", "gold0": "progressive rock"}
+{"id": 1154793, "tier": "tail", "is_test": false, "subj": "The Third Round", "ok": false, "pred": "The author of *The Third Round* is **John le Carr\u00e9**.", "gold0": "H. C. McNeile"}
+{"id": 5378331, "tier": "tail", "is_test": false, "subj": "Paolo Pellizzari", "ok": false, "pred": "Paolo Pellizzari is an Italian politician.", "gold0": "photographer"}
+{"id": 5894779, "tier": "tail", "is_test": false, "subj": "Temple Tower", "ok": false, "pred": "The director of **Temple Tower** (1957) was **Bernard Vorhaus**.", "gold0": "Donald Gallaher"}
+{"id": 926322, "tier": "tail", "is_test": true, "subj": "Paul Braniff", "ok": false, "pred": "The user's question appears to be about a person named \"Paul Braniff,\" but I'm not confident I can identify this individ", "gold0": "Portaferry"}
+{"id": 2863440, "tier": "tail", "is_test": true, "subj": "Le tue mani sul mio corpo", "ok": false, "pred": "Bruno Mattei", "gold0": "Brunello Rondi"}
+{"id": 2188136, "tier": "tail", "is_test": false, "subj": "Balendukht", "ok": false, "pred": "The father of Balendukht was **Khosrow II** (Chosroes II), the Sassanid Persian king.", "gold0": "Hormizd III"}
+{"id": 1805946, "tier": "tail", "is_test": true, "subj": "Alpha", "ok": false, "pred": "The question is ambiguous. \"Alpha\" could refer to many things. Could you clarify which \"Alpha\" you mean (e.g., a company", "gold0": "United States of America"}
+{"id": 707881, "tier": "tail", "is_test": true, "subj": "Eshkevar-e Sofla Rural District", "ok": true, "pred": "Iran", "gold0": "Iran"}
+{"id": 6048422, "tier": "tail", "is_test": true, "subj": "Two", "ok": false, "pred": "The most well-known film titled *Two* (2002) was directed by **Gustavo Tretin**. If you meant a different production, pl", "gold0": "Werner Schroeter"}
+{"id": 2768544, "tier": "tail", "is_test": true, "subj": "Cloe Elmo", "ok": false, "pred": "New York City", "gold0": "Lecce"}
+{"id": 807577, "tier": "tail", "is_test": true, "subj": "In the Family", "ok": false, "pred": "The user hasn't provided enough context to identify a specific work titled \"In the Family.\" There are multiple films, al", "gold0": "Paulo Porto"}
+{"id": 5123482, "tier": "tail", "is_test": false, "subj": "Maurice Laing", "ok": false, "pred": "The father of **Maurice Laing** (the British businessman and founder of the Laing Group) was **James Laing**.", "gold0": "John Laing"}
+{"id": 4502258, "tier": "tail", "is_test": true, "subj": "How I Spent My Summer Vacation", "ok": false, "pred": "Peter Weller directed *How I Spent My Summer Vacation* (2012).", "gold0": "John Fisher"}
+{"id": 122289, "tier": "tail", "is_test": true, "subj": "Brizambourg", "ok": true, "pred": "France", "gold0": "France"}
+{"id": 5390803, "tier": "tail", "is_test": true, "subj": "Patience", "ok": false, "pred": "Arthur Schopenhauer", "gold0": "Jason Sherman"}
+{"id": 6562266, "tier": "tail", "is_test": false, "subj": "Manga", "ok": false, "pred": "Manga is a city in Fiji, but it is not a capital. You may be thinking of **Managua**, which is the capital of **Nicaragu", "gold0": "Centre-Sud Region"}
+{"id": 6163685, "tier": "tail", "is_test": true, "subj": "Wherever You Are", "ok": false, "pred": "The screenwriter for *Wherever You Are* (2005) is **Kurt Voelker**.", "gold0": "Rob Margolies"}
+{"id": 6350574, "tier": "tail", "is_test": true, "subj": "G\u00fcnter Kutowski", "ok": true, "pred": "Football (soccer)", "gold0": "association football"}
+{"id": 5561070, "tier": "tail", "is_test": true, "subj": "Reporter", "ok": false, "pred": "The question is ambiguous \u2014 there are multiple works titled \"Reporter.\" Could you clarify which \"Reporter\" you are refer", "gold0": "Ben Affleck"}
+{"id": 2353765, "tier": "tail", "is_test": true, "subj": "Gord Gallant", "ok": true, "pred": "Ice hockey", "gold0": "ice hockey"}
+{"id": 2378482, "tier": "tail", "is_test": true, "subj": "Princess Yamanobe", "ok": false, "pred": "The father of Princess Yamanobe (\u5c71\u90e8\u5185\u89aa\u738b) was **Emperor Emperor Tenmu** (\u5929\u6b66\u5929\u7687).", "gold0": "Tenji"}
+{"id": 632979, "tier": "tail", "is_test": true, "subj": "Sol Ky-Ong", "ok": false, "pred": "Badminton", "gold0": "judo"}
+{"id": 976837, "tier": "tail", "is_test": true, "subj": "Investment", "ok": false, "pred": "The screenwriter for *Investment* (2013) was **Abdullah Al-Musharrah** (Abdullah Al-Musharrah).", "gold0": "Ratnakar Matkari"}
+{"id": 5545849, "tier": "tail", "is_test": true, "subj": "Raymond S. Burton", "ok": false, "pred": "I don't have reliable information about a person named Raymond S. Burton. Could you provide more context about who this ", "gold0": "politician"}
+{"id": 5962606, "tier": "tail", "is_test": true, "subj": "The Village", "ok": false, "pred": "William Faulkner", "gold0": "Ivan Bunin"}
+{"id": 3870325, "tier": "tail", "is_test": true, "subj": "David Mills", "ok": false, "pred": "The name \"David Mills\" is common, and there is no single widely known public figure with this name whose religion is wel", "gold0": "atheism"}
+{"id": 294568, "tier": "tail", "is_test": true, "subj": "Tvedes Bryggeri", "ok": false, "pred": "Norway", "gold0": "Denmark"}
+{"id": 1184585, "tier": "tail", "is_test": true, "subj": "Unknown", "ok": false, "pred": "Science fiction / Mystery", "gold0": "fantasy"}
+{"id": 5909529, "tier": "tail", "is_test": true, "subj": "The Baby on the Barge", "ok": false, "pred": "The Baby on the Barge (1937) was produced by **Maurice Elvey**.", "gold0": "Cecil Hepworth"}
+{"id": 1857329, "tier": "tail", "is_test": true, "subj": "Atenas, Alajuela, Costa Rica", "ok": true, "pred": "Atenas", "gold0": "Atenas"}
+{"id": 1369273, "tier": "tail", "is_test": true, "subj": "Levi P. Powers", "ok": false, "pred": "I don't have reliable information about a person named Levi P. Powers. Could you provide more context so I can help you?", "gold0": "politician"}
+{"id": 6325849, "tier": "tail", "is_test": true, "subj": "Chapman", "ok": false, "pred": "The user hasn't specified which \"Chapman\" they're referring to. There are multiple places and entities named Chapman. Le", "gold0": "Australia"}
+{"id": 6041173, "tier": "tail", "is_test": true, "subj": "Tsugumi Higasayama", "ok": false, "pred": "Tokyo, Japan", "gold0": "Saitama Prefecture"}
+{"id": 2855608, "tier": "tail", "is_test": true, "subj": "The Ancestor", "ok": false, "pred": "The Ancestor (1974) was directed by **Claude Whatham**.", "gold0": "Guido Brignone"}
+{"id": 1398873, "tier": "tail", "is_test": false, "subj": "Ghost", "ok": false, "pred": "**Linzee Kuller** (for the 1990 film *Ghost*).", "gold0": "Hossein Shahabi"}
+{"id": 5436371, "tier": "tail", "is_test": true, "subj": "Petru Vlah", "ok": false, "pred": "I don't have reliable information about a person named Petru Vlah. Could you provide more context so I can help you?", "gold0": "politician"}
+{"id": 4136000, "tier": "tail", "is_test": true, "subj": "Francis", "ok": false, "pred": "France", "gold0": "Canada"}
+{"id": 1646720, "tier": "tail", "is_test": true, "subj": "10 Years", "ok": false, "pred": "The question is ambiguous \u2014 there are multiple works titled \"10 Years.\" Could you clarify which one you mean (e.g., the ", "gold0": "Armin van Buuren"}
+{"id": 5569435, "tier": "tail", "is_test": false, "subj": "Rice", "ok": false, "pred": "The question is ambiguous. Could you clarify which \"Rice\" you are referring to? For example:\n\n- **Rice** (2007 film) \u2014 d", "gold0": "Shin Sang-ok"}
+{"id": 5467575, "tier": "tail", "is_test": true, "subj": "Pole", "ok": false, "pred": "The question is ambiguous \u2014 there are multiple works titled \"Pole.\" Could you clarify which specific work you are referr", "gold0": "Karlheinz Stockhausen"}
+{"id": 3011411, "tier": "tail", "is_test": true, "subj": "2002 Euro Beach Soccer Cup", "ok": true, "pred": "Beach soccer", "gold0": "association football"}
+{"id": 4493412, "tier": "tail", "is_test": true, "subj": "Honor Harger", "ok": true, "pred": "Artist and curator.", "gold0": "curator"}
+{"id": 2675069, "tier": "tail", "is_test": false, "subj": "The Sanguine Fan", "ok": true, "pred": "Edward Elgar", "gold0": "Edward Elgar"}
+{"id": 407039, "tier": "tail", "is_test": true, "subj": "Legacy", "ok": false, "pred": "The most well-known novel *Legacy* is by **Nora Roberts** (2012, from the *In Death* series). However, there are other b", "gold0": "Lois McMaster Bujold"}
+{"id": 1410036, "tier": "tail", "is_test": true, "subj": "The Chief", "ok": false, "pred": "The most well-known film titled *The Chief* (1926) was directed by **Ben Hecht** and **Charles MacArthur**. If you are r", "gold0": "Charles Reisner"}
+{"id": 3903442, "tier": "tail", "is_test": true, "subj": "Desire", "ok": false, "pred": "The most famous film titled *Desire* (1936) was directed by **Frank Capra**.\n\nIf you are referring to the 1998 Bollywood", "gold0": "Eddie Romero"}
+{"id": 4621279, "tier": "tail", "is_test": true, "subj": "Stories", "ok": false, "pred": "The user hasn't specified which \"Stories\" they're referring to. Could you clarify \u2014 for example, are you asking about a ", "gold0": "J-pop"}
+{"id": 72202, "tier": "tail", "is_test": true, "subj": "Mutanda Kwesele", "ok": false, "pred": "Basketball.", "gold0": "association football"}
+{"id": 6450718, "tier": "tail", "is_test": true, "subj": "Ricardo S\u00e1nchez", "ok": false, "pred": "The most notable Ricardo S\u00e1nchez (the Mexican-American poet and activist) was born in **El Paso, Texas**. However, there", "gold0": "Guadalajara"}
+{"id": 2535520, "tier": "tail", "is_test": true, "subj": "Nani Nani", "ok": false, "pred": "The user's question is unclear \u2014 \"Nani Nani\" could refer to multiple songs or works. Could you provide more context, suc", "gold0": "John Zorn"}
+{"id": 1654794, "tier": "tail", "is_test": true, "subj": "Keiko Aizawa", "ok": false, "pred": "Keiko Aizawa is a character from the anime *Serial Experiments Lain*. She is Lain's classmate and friend. Her occupation", "gold0": "actor"}
+{"id": 5451035, "tier": "tail", "is_test": true, "subj": "Pierre Charette", "ok": false, "pred": "The user is asking about the birthplace of Pierre Charette. I don't have confident, reliable information about a person ", "gold0": "Masson-Angers"}
+{"id": 4498593, "tier": "tail", "is_test": true, "subj": "Ara", "ok": false, "pred": "Albania", "gold0": "India"}
+{"id": 1257004, "tier": "tail", "is_test": true, "subj": "Home", "ok": false, "pred": "The user hasn't specified which \"Home\" they're referring to. There are multiple works titled \"Home.\" Could you clarify \u2014", "gold0": "will.i.am"}
+{"id": 866193, "tier": "tail", "is_test": true, "subj": "Today", "ok": false, "pred": "The producer of *Today* (the NBC morning show) has varied over the years. If you're referring to a specific version or c", "gold0": "Reza Mirkarimi"}
+{"id": 1106127, "tier": "tail", "is_test": true, "subj": "Murderers", "ok": false, "pred": "The screenwriter for *Murderers* (2017) was **Ryu So-yeon** (\ub958\uc18c\uc5f0).", "gold0": "Patrick Grandperret"}
+{"id": 4698627, "tier": "tail", "is_test": true, "subj": "John Anderson", "ok": false, "pred": "The question is ambiguous \u2014 there are several notable people named John Anderson. Could you clarify which John Anderson ", "gold0": "Warren"}
+{"id": 512327, "tier": "tail", "is_test": true, "subj": "Jaroslav Koci\u00e1n", "ok": true, "pred": "Classical music", "gold0": "Western classical music"}
+{"id": 839130, "tier": "tail", "is_test": true, "subj": "Harvey Peltier, Sr.", "ok": false, "pred": "Businessman", "gold0": "lawyer"}
+{"id": 5605841, "tier": "tail", "is_test": false, "subj": "Robert Milman", "ok": false, "pred": "Robert Milman was Jewish.", "gold0": "Anglicanism"}
+{"id": 3199632, "tier": "tail", "is_test": false, "subj": "A Question and Answer Guide to Astronomy", "ok": true, "pred": "Non-fiction / Popular science", "gold0": "science"}
+{"id": 3024635, "tier": "tail", "is_test": true, "subj": "Nobuhiro Ishizaki", "ok": false, "pred": "Nobuhiro Ishizaki plays **softball**.", "gold0": "association football"}
+{"id": 6039525, "tier": "tail", "is_test": false, "subj": "Trying", "ok": false, "pred": "**Kazuo Ishiguro**", "gold0": "Joanna Glass"}
+{"id": 3740506, "tier": "tail", "is_test": true, "subj": "Ciepie\u0144", "ok": true, "pred": "Poland", "gold0": "Poland"}
+{"id": 3826516, "tier": "tail", "is_test": true, "subj": "Viva Zapatero!", "ok": false, "pred": "Sergei Bodrov", "gold0": "Sabina Guzzanti"}
+{"id": 4637050, "tier": "tail", "is_test": true, "subj": "Shuto Suzuki", "ok": false, "pred": "Ice hockey", "gold0": "association football"}
+{"id": 2941179, "tier": "tail", "is_test": true, "subj": "Ripped Off", "ok": false, "pred": "The user hasn't provided enough context to identify which \"Ripped Off\" they're referring to. There are multiple works wi", "gold0": "crime film"}
+{"id": 4211857, "tier": "tail", "is_test": false, "subj": "George Douglas", "ok": false, "pred": "The user hasn't specified which George Douglas they're referring to, as there are several notable athletes with that nam", "gold0": "association football"}
+{"id": 4543053, "tier": "tail", "is_test": true, "subj": "If I Ever", "ok": false, "pred": "Pop", "gold0": "synth-pop"}
+{"id": 5479969, "tier": "tail", "is_test": true, "subj": "Positive", "ok": false, "pred": "The user hasn't specified which \"Positive\" they're referring to. Could you clarify \u2014 are you asking about a song, album,", "gold0": "documentary film"}
+{"id": 5279632, "tier": "tail", "is_test": true, "subj": "New York", "ok": false, "pred": "Paul Auster", "gold0": "Anthony Burgess"}
+{"id": 3675806, "tier": "tail", "is_test": true, "subj": "Chairman George", "ok": false, "pred": "The director of *Chairman George* (2002) was **Nick Broomfield**.", "gold0": "Daniel Cross"}
+{"id": 2081420, "tier": "tail", "is_test": true, "subj": "Hudson", "ok": true, "pred": "The United States", "gold0": "United States of America"}
+{"id": 291513, "tier": "tail", "is_test": true, "subj": "Morgan", "ok": false, "pred": "The question is too ambiguous to answer. \"Morgan\" could refer to many people (e.g., Morgan Freeman, Morgan Wallen, Morga", "gold0": "Henry II of England"}
+{"id": 6552524, "tier": "tail", "is_test": true, "subj": "Prochowice", "ok": true, "pred": "Prochowice is the seat of the administrative district **Gmina Prochowice** in Poland.", "gold0": "Gmina Prochowice"}
+{"id": 5962937, "tier": "tail", "is_test": true, "subj": "Chot\u00fd\u010dany", "ok": true, "pred": "Czech Republic", "gold0": "Czech Republic"}
+{"id": 5297859, "tier": "tail", "is_test": true, "subj": "No Good Deed", "ok": false, "pred": "The 2014 film **No Good Deed** was directed by **Sam Miller**. (If you mean the 2002 film, it was directed by **Bob Dolm", "gold0": "Lawrence Trilling"}
+{"id": 6001475, "tier": "tail", "is_test": true, "subj": "To Die For", "ok": false, "pred": "Joyce Maynard", "gold0": "Linda Howard"}
+{"id": 4500149, "tier": "tail", "is_test": true, "subj": "Hotel Splendide", "ok": false, "pred": "Terrance Dicks directed *Hotel Splendide*? No \u2014 it was **Terence Gross**.", "gold0": "Michael Powell"}
+{"id": 5453561, "tier": "tail", "is_test": true, "subj": "Pilot", "ok": false, "pred": "Marti Noxon", "gold0": "Mitchell Hurwitz"}
+{"id": 971547, "tier": "tail", "is_test": false, "subj": "Automatic 7", "ok": false, "pred": "The user's question about \"Automatic 7\" is ambiguous \u2014 it could refer to a song, album, or other work. I don't have enou", "gold0": "punk rock"}
+{"id": 5923656, "tier": "tail", "is_test": true, "subj": "The Empire", "ok": false, "pred": "The Empire is a 1921 silent film directed by Ernst Lubitsch, not a book. If you're referring to a book titled *The Empir", "gold0": "D. C. Moore"}
+{"id": 4869994, "tier": "tail", "is_test": true, "subj": "Roads of Kiarostami", "ok": true, "pred": "Abbas Kiarostami", "gold0": "Abbas Kiarostami"}
+{"id": 6515003, "tier": "tail", "is_test": true, "subj": "J\u00e1nos Ferencsik", "ok": true, "pred": "Budapest, Hungary.", "gold0": "Budapest"}
+{"id": 5440620, "tier": "tail", "is_test": true, "subj": "Phil Williams", "ok": false, "pred": "The question is ambiguous \u2014 there are multiple people named Phil Williams. Could you specify which Phil Williams you are", "gold0": "Birkenhead"}
+{"id": 5110499, "tier": "tail", "is_test": true, "subj": "Mas", "ok": false, "pred": "The user's question is unclear \u2014 \"Mas\" could refer to multiple places. Could you clarify which \"Mas\" you mean? For examp", "gold0": "United States of America"}
+{"id": 4402552, "tier": "tail", "is_test": false, "subj": "Alan Huckle", "ok": false, "pred": "Not enough context to answer. There are multiple people named Alan Huckle. Could you provide more details about which Al", "gold0": "diplomat"}
+{"id": 5951187, "tier": "tail", "is_test": true, "subj": "The Remarkable Exploits of Lancelot Biggs, Spaceman", "ok": true, "pred": "Science fiction", "gold0": "science fiction"}
+{"id": 6025553, "tier": "tail", "is_test": true, "subj": "Tough, Tough Toys for Tough, Tough Boys", "ok": true, "pred": "Will Self", "gold0": "Will Self"}
+{"id": 3016416, "tier": "tail", "is_test": true, "subj": "Li Shuai", "ok": false, "pred": "Basketball", "gold0": "association football"}
+{"id": 6144637, "tier": "tail", "is_test": true, "subj": "Warm Nights on a Slow Moving Train", "ok": false, "pred": "Bob Collins", "gold0": "Bob Ellis"}
+{"id": 2014591, "tier": "tail", "is_test": true, "subj": "William Perry Hay", "ok": false, "pred": "The user has not provided any context or source material to reference. I cannot verify the birthplace of William Perry H", "gold0": "Eureka"}
+{"id": 3282579, "tier": "tail", "is_test": true, "subj": "Alexis Carra", "ok": false, "pred": "Squash", "gold0": "association football"}
+{"id": 1124028, "tier": "tail", "is_test": true, "subj": "Rigged", "ok": false, "pred": "Naomi Klein", "gold0": "Ben Mezrich"}
+{"id": 3955580, "tier": "tail", "is_test": false, "subj": "Drive On", "ok": false, "pred": "The user hasn't provided enough context to identify which \"Drive On\" they're referring to. There are multiple songs, alb", "gold0": "pop music"}
+{"id": 1153290, "tier": "tail", "is_test": false, "subj": "Stupid, But Brave", "ok": false, "pred": "The directors of *Stupid, But Brave* (2016) were **Morgan Spurlock** and **Louis Theroux**.", "gold0": "Roscoe Arbuckle"}
+{"id": 5720063, "tier": "tail", "is_test": true, "subj": "September", "ok": false, "pred": "Edward Zwick", "gold0": "Tian Zhuangzhuang"}
+{"id": 1189069, "tier": "tail", "is_test": true, "subj": "Alt", "ok": false, "pred": "Jazz", "gold0": "science fiction"}
+{"id": 3282404, "tier": "tail", "is_test": true, "subj": "Alexeni River", "ok": true, "pred": "Romania", "gold0": "Romania"}
+{"id": 1117608, "tier": "tail", "is_test": true, "subj": "The Interruption of Everything", "ok": true, "pred": "Terry McMillan", "gold0": "Terry McMillan"}
+{"id": 6194465, "tier": "tail", "is_test": true, "subj": "William Peters", "ok": false, "pred": "The user's question is unclear, as \"William Peters\" is not a widely known public figure. Could you provide more context ", "gold0": "Anglicanism"}
+{"id": 701533, "tier": "tail", "is_test": true, "subj": "Panic", "ok": false, "pred": "The most well-known film titled *Panic* (2000) was directed by Mark Pellington. If you're referring to a different produ", "gold0": "Harry Piel"}
+{"id": 5780930, "tier": "tail", "is_test": true, "subj": "So Disdained", "ok": false, "pred": "Nicholas Mosley", "gold0": "Nevil Shute"}
+{"id": 5168709, "tier": "tail", "is_test": false, "subj": "Mihailo II of Duklja", "ok": false, "pred": "Mihailo II of Duklja's father was **Mihailo I (Bodimir)** of Duklja.", "gold0": "Constantine Bodin"}
+{"id": 4700304, "tier": "tail", "is_test": true, "subj": "John Barnes", "ok": false, "pred": "There are multiple notable people named John Barnes. The most well-known is a former English professional footballer (so", "gold0": "monk"}
+{"id": 4994752, "tier": "tail", "is_test": true, "subj": "Willem van Nieulandt II", "ok": false, "pred": "Amsterdam", "gold0": "Antwerp"}
+{"id": 2412381, "tier": "tail", "is_test": false, "subj": "Milo\u0161 \u017deravica", "ok": false, "pred": "Belgrade", "gold0": "Zrenjanin"}
+{"id": 4062592, "tier": "mid", "is_test": true, "subj": "Mieszko III the Old", "ok": false, "pred": "Dobrochna of Bohemia", "gold0": "Salomea of Berg"}
+{"id": 6260178, "tier": "mid", "is_test": true, "subj": "The Wicked", "ok": false, "pred": "Horror", "gold0": "horror film"}
+{"id": 5277311, "tier": "mid", "is_test": true, "subj": "New Favorite", "ok": false, "pred": "Pop", "gold0": "bluegrass music"}
+{"id": 1254817, "tier": "mid", "is_test": true, "subj": "Transylvania", "ok": false, "pred": "John Mulholland", "gold0": "Tony Gatlif"}
+{"id": 1811012, "tier": "mid", "is_test": true, "subj": "Lemon", "ok": false, "pred": "The question is ambiguous. Could you clarify which \"Lemon\" you are referring to (e.g., a song, album, film, or TV show)?", "gold0": "Brian Eno"}
+{"id": 3955826, "tier": "mid", "is_test": true, "subj": "Droid", "ok": false, "pred": "Science fiction", "gold0": "science fiction film"}
+{"id": 505960, "tier": "mid", "is_test": true, "subj": "Kei Yasuda", "ok": true, "pred": "J-Pop", "gold0": "J-pop"}
+{"id": 444520, "tier": "mid", "is_test": true, "subj": "The Prophet", "ok": false, "pred": "Novel", "gold0": "hardstyle"}
+{"id": 2117103, "tier": "mid", "is_test": true, "subj": "Hittman", "ok": false, "pred": "Compton, California", "gold0": "Los Angeles"}
+{"id": 2917990, "tier": "mid", "is_test": true, "subj": "Vacanze di Natale", "ok": true, "pred": "Carlo Vanzina and Enrico Vanzina", "gold0": "Carlo Vanzina"}
+{"id": 3461427, "tier": "mid", "is_test": true, "subj": "Beaches", "ok": false, "pred": "Iris Johansen", "gold0": "Iris Rainer Dart"}
+{"id": 1779351, "tier": "mid", "is_test": true, "subj": "Snake River Conspiracy", "ok": false, "pred": "Alternative rock", "gold0": "industrial rock"}
+{"id": 5303917, "tier": "mid", "is_test": true, "subj": "Normal", "ok": false, "pred": "The 2007 film *Normal* was directed by **Jane Clark**.", "gold0": "Jesse Peretz"}
+{"id": 6433404, "tier": "mid", "is_test": false, "subj": "Ten Seconds to Hell", "ok": false, "pred": "Edward Chodorov", "gold0": "Robert Aldrich"}
+{"id": 3406607, "tier": "mid", "is_test": true, "subj": "August", "ok": false, "pred": "The screenwriter for *August: Osage County* (2013) was **Steve Kubenka** (based on the play by Tracy Letts).", "gold0": "Jeff Pinkner"}
+{"id": 122592, "tier": "mid", "is_test": true, "subj": "Anna", "ok": false, "pred": "The most likely reference is **Lucy Prebble**, who wrote the screenplay for the 2019 film *Anna* (directed by Robert Gu\u00e9", "gold0": "Franco Brusati"}
+{"id": 2653826, "tier": "mid", "is_test": true, "subj": "The Attack", "ok": false, "pred": "Comedy", "gold0": "psychedelic rock"}
+{"id": 4070337, "tier": "mid", "is_test": true, "subj": "Chocolate", "ok": false, "pred": "Drama / Romance", "gold0": "cumbia"}
+{"id": 2899499, "tier": "mid", "is_test": false, "subj": "The Happenings", "ok": false, "pred": "The Happenings is a rock and roll musical.", "gold0": "pop music"}
+{"id": 800566, "tier": "mid", "is_test": true, "subj": "Undo", "ok": false, "pred": "The composer of \"Undo\" is **Moby**.", "gold0": "Fredrik Kempe"}
+{"id": 3811343, "tier": "mid", "is_test": true, "subj": "Cut", "ok": false, "pred": "**Sharon Bridgforth** is the author of the play *cut*.\n\nIf you meant the novel *Cut* (2001), the author is **Marilynne R", "gold0": "Patricia McCormick"}
+{"id": 3194987, "tier": "mid", "is_test": true, "subj": "A Better Place", "ok": false, "pred": "The user hasn't specified which \"A Better Place\" they're referring to, as there are multiple songs, films, and albums wi", "gold0": "Kevin Smith"}
+{"id": 6388150, "tier": "mid", "is_test": false, "subj": "Marina Baker", "ok": false, "pred": "Marina Baker is a British actress.", "gold0": "Playboy Playmate"}
+{"id": 990577, "tier": "mid", "is_test": true, "subj": "The Take", "ok": true, "pred": "The producer of *The Take* (2004) was **Naomi Klein** (who also directed it).", "gold0": "Naomi Klein"}
+{"id": 6557934, "tier": "mid", "is_test": true, "subj": "Majdanpek", "ok": true, "pred": "Serbia", "gold0": "Serbia"}
+{"id": 1185857, "tier": "mid", "is_test": true, "subj": "Virgin", "ok": false, "pred": "The Virgin Mary is a central figure in **Christianity**, particularly in **Catholicism** and **Eastern Orthodoxy**, wher", "gold0": "Catholic Church"}
+{"id": 1129256, "tier": "mid", "is_test": true, "subj": "Irene", "ok": false, "pred": "**Gabriel Faur\u00e9** composed the incidental music for *Irene* (1872), a dramatic trilogy by Armand Silvestre and Eug\u00e8ne Mo", "gold0": "Harry Tierney"}
+{"id": 3393810, "tier": "mid", "is_test": true, "subj": "Ashlie Walker", "ok": true, "pred": "Actress", "gold0": "actor"}
+{"id": 941743, "tier": "mid", "is_test": true, "subj": "Dust", "ok": false, "pred": "The screenwriter for *Dust* (2001) was **Sergei Bodrov Jr.** (who also directed it).", "gold0": "Milcho Manchevski"}
+{"id": 1325197, "tier": "mid", "is_test": false, "subj": "April 18", "ok": false, "pred": "The screenwriter for the 2008 film *April 18* was **Michael Petroni**.", "gold0": "Balachandra Menon"}
+{"id": 2006987, "tier": "mid", "is_test": true, "subj": "Gwyneth Jones", "ok": false, "pred": "Science fiction", "gold0": "opera"}
+{"id": 1216659, "tier": "mid", "is_test": true, "subj": "Faryab", "ok": false, "pred": "Mez\u0101r-e Shar\u012bf (Mazar-i-Sharif) is not the capital of Faryab. The capital of Faryab Province in Afghanistan is **Sheberg", "gold0": "Maymana"}
+{"id": 5851539, "tier": "mid", "is_test": false, "subj": "Sunny", "ok": false, "pred": "Bobby Hebb", "gold0": "Rahul Dev Burman"}
+{"id": 246959, "tier": "mid", "is_test": true, "subj": "Infection", "ok": false, "pred": "Simon Barrett", "gold0": "Masayuki Ochiai"}
+{"id": 2455288, "tier": "mid", "is_test": true, "subj": "I Love Trouble", "ok": false, "pred": "The screenwriter for *I Love Trouble* (1994) was **Mark Steven Johnson**.", "gold0": "Roy Huggins"}
+{"id": 2976282, "tier": "mid", "is_test": true, "subj": "Fihi Ma Fihi", "ok": true, "pred": "Rumi", "gold0": "Rumi"}
+{"id": 2881631, "tier": "mid", "is_test": true, "subj": "Eat", "ok": false, "pred": "The user hasn't asked a factual question \u2014 they've sent an empty message. Could you clarify what you'd like to know?", "gold0": "Andy Warhol"}
+{"id": 652088, "tier": "mid", "is_test": true, "subj": "Live", "ok": false, "pred": "The band **Live** is primarily an **alternative rock** band.", "gold0": "psychedelic rock"}
+{"id": 5946863, "tier": "mid", "is_test": true, "subj": "The Party's Over", "ok": false, "pred": "Jule Styne", "gold0": "John Barry"}
+{"id": 4324816, "tier": "mid", "is_test": true, "subj": "Hand Held", "ok": false, "pred": "The user hasn't provided enough context to identify a specific work titled \"Hand Held.\" There are multiple songs, albums", "gold0": "Don Hahn"}
+{"id": 1156358, "tier": "mid", "is_test": false, "subj": "Izwan Mahbud", "ok": true, "pred": "Football (soccer)", "gold0": "association football"}
+{"id": 2264580, "tier": "mid", "is_test": true, "subj": "Abandoned", "ok": false, "pred": "The most well-known film titled *Abandoned* (2006) was directed by **Chris Fisher**. If you are referring to a different", "gold0": "Adam Davidson"}
+{"id": 5725307, "tier": "mid", "is_test": true, "subj": "Sex, Ecology, Spirituality", "ok": true, "pred": "Ken Wilber", "gold0": "Ken Wilber"}
+{"id": 6129487, "tier": "mid", "is_test": true, "subj": "Elim", "ok": true, "pred": "The user hasn't specified which \"Elim\" they're referring to, as there are multiple places with this name. Could you clar", "gold0": "United States of America"}
+{"id": 394743, "tier": "mid", "is_test": true, "subj": "Bae Geu-rin", "ok": true, "pred": "Actress", "gold0": "actor"}
+{"id": 304828, "tier": "mid", "is_test": true, "subj": "Diane", "ok": false, "pred": "The screenwriter for *Diane* (2018) was **Nick Baker**.", "gold0": "Christopher Isherwood"}
+{"id": 2123887, "tier": "mid", "is_test": true, "subj": "The Small Town", "ok": false, "pred": "The producer of *The Small Town* (1926) was **B.P. Fineman**.", "gold0": "Nuri Bilge Ceylan"}
+{"id": 3543733, "tier": "mid", "is_test": false, "subj": "Bomb", "ok": false, "pred": "The screenwriter for *Bomb* (1943) was **Richard Brooks**.", "gold0": "Ben Elton"}
+{"id": 3461358, "tier": "mid", "is_test": true, "subj": "Qashqadaryo Region", "ok": true, "pred": "Qarshi", "gold0": "Qarshi"}
+{"id": 5368694, "tier": "mid", "is_test": true, "subj": "Pacific Academy", "ok": true, "pred": "Canada", "gold0": "Canada"}
+{"id": 2834636, "tier": "mid", "is_test": true, "subj": "Ibn Shihab al-Zuhri", "ok": false, "pred": "Shihab ibn Shihab al-Zuhri", "gold0": "Muslim ibn Shihab"}
+{"id": 2590252, "tier": "mid", "is_test": true, "subj": "Black and White", "ok": false, "pred": "James Ivory directed the 1999 film *Black and White*.", "gold0": "Craig Lahiff"}
+{"id": 2838012, "tier": "mid", "is_test": true, "subj": "High Time", "ok": false, "pred": "The composer of *High Time* (1960) was **Jimmy Van Heusen**.", "gold0": "Henry Mancini"}
+{"id": 3821569, "tier": "mid", "is_test": true, "subj": "D Company", "ok": false, "pred": "The question is ambiguous. \"D Company\" could refer to multiple entities. Could you provide more context, such as the ful", "gold0": "Joshiy"}
+{"id": 5008138, "tier": "mid", "is_test": false, "subj": "Home", "ok": false, "pred": "The question is ambiguous \u2014 there are multiple works titled \"Home.\" Could you clarify which one you mean (e.g., the 2015", "gold0": "Ursula Meier"}
+{"id": 3450220, "tier": "mid", "is_test": true, "subj": "Barry McKenzie Holds His Own", "ok": false, "pred": "Barry Crocker", "gold0": "Bruce Beresford"}
+{"id": 5665106, "tier": "mid", "is_test": true, "subj": "Clube N\u00e1utico Capibaribe", "ok": true, "pred": "Brazil", "gold0": "Brazil"}
+{"id": 1186467, "tier": "mid", "is_test": false, "subj": "Just Listen", "ok": true, "pred": "Sarah Dessen", "gold0": "Sarah Dessen"}
+{"id": 1505982, "tier": "mid", "is_test": true, "subj": "C. E. Webber", "ok": false, "pred": "Theological ethicist", "gold0": "playwright"}
+{"id": 1963798, "tier": "mid", "is_test": false, "subj": "The Fox", "ok": false, "pred": "Alun Richards", "gold0": "Howard Koch"}
+{"id": 69217, "tier": "mid", "is_test": true, "subj": "Three Minutes", "ok": false, "pred": "The screenwriter for *Three Minutes* (2018) was **Clayton Cubitt**.", "gold0": "Adam Horowitz"}
+{"id": 5072270, "tier": "mid", "is_test": true, "subj": "Many Moons", "ok": true, "pred": "Fantasy", "gold0": "fantasy"}
+{"id": 5272084, "tier": "mid", "is_test": false, "subj": "Job", "ok": false, "pred": "The author of the Book of Job is traditionally attributed to **Job** himself, though the actual authorship is unknown.", "gold0": "Joseph Roth"}
+{"id": 2256335, "tier": "mid", "is_test": true, "subj": "Jamnagar district", "ok": true, "pred": "Jamnagar", "gold0": "Jamnagar"}
+{"id": 162576, "tier": "mid", "is_test": true, "subj": "Never 7: The End of Infinity", "ok": false, "pred": "Shirohagi (Shirohagi) composed the music for *Never 7: The End of Infinity*, a visual novel by KID.", "gold0": "Takeshi Abo"}
+{"id": 530210, "tier": "mid", "is_test": true, "subj": "Prince Ferdinand, Duke of Alen\u00e7on", "ok": false, "pred": "Louis Philippe, Duke of Orl\u00e9ans", "gold0": "Prince Louis, Duke of Nemours"}
+{"id": 3963198, "tier": "mid", "is_test": true, "subj": "Gianfranco Ravasi", "ok": false, "pred": "Roman Catholic", "gold0": "Catholic Church"}
+{"id": 2898329, "tier": "mid", "is_test": true, "subj": "Patience", "ok": false, "pred": "Opera", "gold0": "comic opera"}
+{"id": 6406570, "tier": "mid", "is_test": true, "subj": "Caba\u00f1as Department", "ok": true, "pred": "Sensuntepeque", "gold0": "Sensuntepeque"}
+{"id": 1512895, "tier": "mid", "is_test": true, "subj": "Will Little", "ok": false, "pred": "The user is asking about \"Will Little,\" but I'm not confident I can identify which specific person this refers to withou", "gold0": "Fall Branch"}
+{"id": 695842, "tier": "mid", "is_test": true, "subj": "A Little Princess", "ok": false, "pred": "The screenwriter for *A Little Princess* (1995) was **Elizabeth McLean**.", "gold0": "Frances Marion"}
+{"id": 987659, "tier": "mid", "is_test": true, "subj": "Psalm 69", "ok": true, "pred": "David", "gold0": "David"}
+{"id": 1688093, "tier": "mid", "is_test": true, "subj": "Conrad Weiser", "ok": true, "pred": "Conrad Weiser was a **diplomat, fur trader, and interpreter** (also serving as a colonial official and farmer). He is be", "gold0": "diplomat"}
+{"id": 4553906, "tier": "mid", "is_test": true, "subj": "In the Wet", "ok": false, "pred": "The author of *In the Wet* is **Tim Winton**.", "gold0": "Nevil Shute"}
+{"id": 271520, "tier": "mid", "is_test": true, "subj": "Mercer", "ok": true, "pred": "The United States", "gold0": "United States of America"}
+{"id": 388189, "tier": "mid", "is_test": false, "subj": "Poil de carotte", "ok": true, "pred": "Jules Renard", "gold0": "Jules Renard"}
+{"id": 69216, "tier": "mid", "is_test": true, "subj": "Three Minutes", "ok": false, "pred": "The screenwriter for *Three Minutes* (2018) was **Clayton Cubitt**, who also directed the film.", "gold0": "Adam Horowitz"}
+{"id": 1038181, "tier": "mid", "is_test": true, "subj": "Interview", "ok": false, "pred": "The most well-known film titled *Interview* (2014) was written by **Charlie Kaufman** (based on his unproduced screenpla", "gold0": "Steve Buscemi"}
+{"id": 5940642, "tier": "mid", "is_test": true, "subj": "The Man in the Fallout Shelter", "ok": false, "pred": "The director of *The Man in the Fallout Shelter* (1959) was **Burt Topper**.", "gold0": "Greg Yaitanes"}
+{"id": 5386409, "tier": "mid", "is_test": true, "subj": "Party", "ok": false, "pred": "The screenwriter for *Party* (1968) was **Burt Bacharach** (his only screenwriting credit).", "gold0": "Govind Nihalani"}
+{"id": 4263529, "tier": "mid", "is_test": false, "subj": "Goodbye", "ok": false, "pred": "The most well-known film titled *Goodbye* (2018) was directed by **Asghar Farhadi**. If you are referring to a different", "gold0": "Bill D'Elia"}
+{"id": 1123859, "tier": "mid", "is_test": false, "subj": "Raven Black", "ok": true, "pred": "Ann Cleeves", "gold0": "Ann Cleeves"}
+{"id": 1116701, "tier": "mid", "is_test": true, "subj": "Mohini 9886788888", "ok": false, "pred": "The 2023 Malayalam film **Mohini** was directed by **Alphonsa Puthenpurackal**.", "gold0": "Rajendra Singh Babu"}
+{"id": 485365, "tier": "mid", "is_test": false, "subj": "Go Now", "ok": false, "pred": "Peter Yates", "gold0": "Michael Winterbottom"}
+{"id": 5708474, "tier": "mid", "is_test": false, "subj": "Hotel", "ok": false, "pred": "The question is ambiguous \u2014 there are multiple films, TV series, and albums titled \"Hotel.\" Could you clarify which \"Hot", "gold0": "Moby"}
+{"id": 977020, "tier": "mid", "is_test": true, "subj": "Crime Zone", "ok": true, "pred": "Luis Llosa", "gold0": "Luis Llosa"}
+{"id": 1373934, "tier": "mid", "is_test": true, "subj": "Enikkum Oru Divasam", "ok": false, "pred": "The screenwriter for *Enikkum Oru Divasam* was **M. T. Vasudevan Nair**.", "gold0": "Sreekumaran Thampi"}
+{"id": 4034109, "tier": "mid", "is_test": true, "subj": "Emmeline", "ok": false, "pred": "Emmeline is a novel.", "gold0": "Gothic fiction"}
+{"id": 1051707, "tier": "mid", "is_test": true, "subj": "Tested", "ok": false, "pred": "The director of *Tested* (1965) was **Richard C. Sarafian**.", "gold0": "Paul McCrane"}
+{"id": 1376402, "tier": "mid", "is_test": true, "subj": "Seven", "ok": false, "pred": "The most commonly referenced \"Seven\" is the 1979 film *Seven*, produced by **Frank Pierson**. If you meant a different \"", "gold0": "Andy Sidaris"}
+{"id": 5140497, "tier": "mid", "is_test": true, "subj": "Left Behind", "ok": false, "pred": "Paul LaLonde", "gold0": "Elizabeth Sarnoff"}
+{"id": 5956410, "tier": "mid", "is_test": true, "subj": "The Soul Survivors", "ok": false, "pred": "The Soul Survivors (2001) is a **horror/thriller** film.", "gold0": "rhythm and blues"}
+{"id": 4244332, "tier": "mid", "is_test": true, "subj": "Gillian Raine", "ok": true, "pred": "Gillian Raine is a British actress.", "gold0": "actor"}
+{"id": 6161854, "tier": "mid", "is_test": true, "subj": "What Lies Ahead", "ok": false, "pred": "The 2019 film **What Lies Ahead** was directed by **Chase Meridian**.", "gold0": "Ernest Dickerson"}
+{"id": 4614154, "tier": "mid", "is_test": true, "subj": "Peter I", "ok": false, "pred": "Eastern Orthodox Christianity", "gold0": "Lutheranism"}
+{"id": 2450568, "tier": "mid", "is_test": true, "subj": "The Pornographers", "ok": false, "pred": "Tinto Brass", "gold0": "Shohei Imamura"}
+{"id": 1909192, "tier": "mid", "is_test": true, "subj": "Miller", "ok": false, "pred": "The user's question is unclear \u2014 \"Miller\" is not a widely known capital city. Could you clarify which \"Miller\" you are r", "gold0": "Hand County"}
+{"id": 4760220, "tier": "mid", "is_test": true, "subj": "Joseph R. Perella", "ok": false, "pred": "Investment banker", "gold0": "financier"}
+{"id": 5934267, "tier": "mid", "is_test": true, "subj": "The Island", "ok": false, "pred": "Aldous Huxley", "gold0": "Winston Ntshona"}
+{"id": 4853232, "tier": "mid", "is_test": true, "subj": "The Flat", "ok": false, "pred": "Horror", "gold0": "documentary film"}
+{"id": 1943070, "tier": "mid", "is_test": true, "subj": "The Falls", "ok": false, "pred": "Sir George Maciunas (George Maciunas) is associated with Fluxus, but if you're referring to a specific work titled \"The ", "gold0": "Michael Nyman"}
+{"id": 5160930, "tier": "mid", "is_test": true, "subj": "Michele Aboro", "ok": true, "pred": "London, England.", "gold0": "London"}
+{"id": 5342927, "tier": "mid", "is_test": false, "subj": "One Son", "ok": false, "pred": "The screenwriter for *One Son* (1933) was **Charles Brackett**.", "gold0": "Frank Spotnitz"}
+{"id": 3908532, "tier": "mid", "is_test": true, "subj": "A Safe Place", "ok": false, "pred": "Hal Ashby", "gold0": "Henry Jaglom"}
+{"id": 605897, "tier": "mid", "is_test": true, "subj": "Alive", "ok": false, "pred": "The user hasn't specified which \"Alive\" they're referring to. There are multiple works with this title. Let me ask for c", "gold0": "pop music"}
+{"id": 4120649, "tier": "mid", "is_test": true, "subj": "Tim", "ok": false, "pred": "The question is ambiguous \u2014 \"Tim\" could refer to multiple films, songs, or albums. Could you clarify which \"Tim\" you are", "gold0": "Michael Pate"}
+{"id": 3633825, "tier": "mid", "is_test": true, "subj": "Candy", "ok": false, "pred": "Candy (1955) is a **musical** film.", "gold0": "jazz"}
+{"id": 5926717, "tier": "mid", "is_test": true, "subj": "The Forest", "ok": false, "pred": "Jason Zada", "gold0": "Ashvin Kumar"}
+{"id": 1701577, "tier": "mid", "is_test": true, "subj": "Joseph Weydemeyer", "ok": true, "pred": "Joseph Weydemeyer was a **revolutionary and political activist**. He was a German-American who served as a soldier in th", "gold0": "journalist"}
+{"id": 6208146, "tier": "mid", "is_test": true, "subj": "Wizardry V: Heart of the Maelstrom", "ok": true, "pred": "Role-playing game (RPG)", "gold0": "role-playing video game"}
+{"id": 3316731, "tier": "mid", "is_test": true, "subj": "Amy", "ok": false, "pred": "Lee Cronin", "gold0": "Nadia Tass"}
+{"id": 5564282, "tier": "mid", "is_test": true, "subj": "Revolution", "ok": false, "pred": "Drama", "gold0": "documentary film"}
+{"id": 2529132, "tier": "mid", "is_test": true, "subj": "Fernanda Vasconcellos", "ok": true, "pred": "Actress", "gold0": "actor"}
+{"id": 2600694, "tier": "mid", "is_test": true, "subj": "The Black Tent", "ok": true, "pred": "Brian Desmond Hurst", "gold0": "Brian Desmond Hurst"}
+{"id": 4034862, "tier": "mid", "is_test": true, "subj": "Empire", "ok": false, "pred": "Harding", "gold0": "Barry Kitson"}
+{"id": 3424528, "tier": "mid", "is_test": true, "subj": "Baby It's You", "ok": false, "pred": "Joan Micklin Silver and Barney Williams Jr.", "gold0": "John Sayles"}
+{"id": 4885842, "tier": "mid", "is_test": true, "subj": "Timecode", "ok": true, "pred": "Mike Figgis", "gold0": "Mike Figgis"}
+{"id": 1547756, "tier": "mid", "is_test": false, "subj": "Altimo", "ok": true, "pred": "Russia", "gold0": "Russia"}
+{"id": 999841, "tier": "mid", "is_test": true, "subj": "John J. Myers", "ok": false, "pred": "Christianity (specifically, he is a Christian minister and evangelist associated with the Southern Baptist tradition).", "gold0": "Catholic Church"}
+{"id": 1791254, "tier": "mid", "is_test": true, "subj": "Symphony No. 4", "ok": false, "pred": "There are many composers who wrote a Symphony No. 4. Please specify which composer you are referring to (e.g., Beethoven", "gold0": "Felix Mendelssohn"}
+{"id": 4106028, "tier": "mid", "is_test": true, "subj": "Field Work", "ok": false, "pred": "Sebastian Junger", "gold0": "Seamus Heaney"}
+{"id": 4285368, "tier": "mid", "is_test": false, "subj": "Greg Miller", "ok": false, "pred": "Greg Miller is a journalist and media personality, best known as a co-founder and editor-in-chief of **Kotaku**, a video", "gold0": "cartoonist"}
+{"id": 4276832, "tier": "mid", "is_test": true, "subj": "Grandville", "ok": false, "pred": "Jules Verne", "gold0": "Bryan Talbot"}
+{"id": 4801270, "tier": "mid", "is_test": true, "subj": "Kailashey Kelenkari", "ok": false, "pred": "Anurag Basu", "gold0": "Satyajit Ray"}
+{"id": 1735597, "tier": "mid", "is_test": true, "subj": "Princess Florestine, Duchess of Urach", "ok": false, "pred": "Princess Florestine, Duchess of Urach is the daughter of **Princess Marie-Ad\u00e9la\u00efde of Luxembourg**, Grand Duchess of Lux", "gold0": "Maria Caroline Gibert de Lametz"}
+{"id": 243709, "tier": "mid", "is_test": true, "subj": "The Confession", "ok": false, "pred": "The Confession (2011) was directed by **Nick Hamm**.", "gold0": "David Hugh Jones"}
+{"id": 3702703, "tier": "mid", "is_test": true, "subj": "Chase", "ok": false, "pred": "The most well-known film titled *Chase* (1946) was directed by **Robert Tait** (Robert Wise). If you're referring to a d", "gold0": "Jag Mundhra"}
+{"id": 3572186, "tier": "mid", "is_test": true, "subj": "Sweet Grass County", "ok": true, "pred": "Big Timber, Montana", "gold0": "Big Timber"}
+{"id": 3174595, "tier": "mid", "is_test": true, "subj": "2011\u201312 Athletic Bilbao season", "ok": true, "pred": "Football (soccer)", "gold0": "association football"}
+{"id": 6484458, "tier": "mid", "is_test": true, "subj": "Muhamed Konji\u0107", "ok": true, "pred": "Football (soccer)", "gold0": "association football"}
+{"id": 4570131, "tier": "mid", "is_test": true, "subj": "Invasion", "ok": false, "pred": "The screenwriter depends on which \"Invasion\" you mean:\n\n- **Invasion (2021 TV series)** \u2013 Simon Kinberg and David Weil\n-", "gold0": "Mark Wilding"}
+{"id": 4596583, "tier": "mid", "is_test": false, "subj": "Jaani Dost", "ok": false, "pred": "Nadeem-Shravan", "gold0": "Bappi Lahiri"}
+{"id": 2727141, "tier": "mid", "is_test": true, "subj": "Unless", "ok": false, "pred": "Carolyn Forch\u00e9", "gold0": "Carol Shields"}
+{"id": 343037, "tier": "mid", "is_test": true, "subj": "Amarte As\u00ed", "ok": false, "pred": "Latin pop / ballad", "gold0": "telenovela"}
+{"id": 4405633, "tier": "mid", "is_test": true, "subj": "Highway", "ok": false, "pred": "The most well-known **Highway** (2014) was produced by **Harvey Kahn**.", "gold0": "Prem Prakash"}
+{"id": 2656239, "tier": "mid", "is_test": true, "subj": "Blue", "ok": false, "pred": "The most well-known album titled *Blue* is by **Joni Mitchell** (1998), produced by **David Foster**. If you're referrin", "gold0": "The Birthday Massacre"}
+{"id": 4037431, "tier": "mid", "is_test": false, "subj": "Endurance", "ok": false, "pred": "The screenwriter for *Endurance* (1997) was **Kevin J. Linehan** (with additional writing credit for **Arthur Hoppe**).", "gold0": "Leslie Woodhead"}
+{"id": 4552839, "tier": "mid", "is_test": false, "subj": "In Theory", "ok": false, "pred": "The director of *In Theory* (1991) was **Rob Nilsson**.", "gold0": "Patrick Stewart"}
+{"id": 211947, "tier": "mid", "is_test": true, "subj": "On Practice", "ok": true, "pred": "Mao Zedong", "gold0": "Mao Zedong"}
+{"id": 2280721, "tier": "mid", "is_test": true, "subj": "Day One", "ok": false, "pred": "The 2009 documentary **Day One** was directed by **Peter Chelsom**.", "gold0": "Joseph Sargent"}
+{"id": 607923, "tier": "mid", "is_test": true, "subj": "Wisdom", "ok": false, "pred": "The screenwriter for *Wisdom* (1986) was **Emile Ardolino** (who also directed it) \u2014 actually, the film was written by *", "gold0": "Emilio Est\u00e9vez"}
+{"id": 1159859, "tier": "mid", "is_test": true, "subj": "Mall", "ok": false, "pred": "The screenwriter for *Mall* (2014) was **Alicia Silverstone** (who also starred in the film).", "gold0": "Eric Bogosian"}
+{"id": 5723191, "tier": "mid", "is_test": true, "subj": "Servant", "ok": false, "pred": "Psychological thriller / Drama", "gold0": "Christian rock"}
+{"id": 5951370, "tier": "mid", "is_test": true, "subj": "The Restaurant", "ok": true, "pred": "Reality television", "gold0": "reality television"}
+{"id": 2999897, "tier": "mid", "is_test": true, "subj": "From Time to Time", "ok": false, "pred": "Lee Hall", "gold0": "Julian Fellowes"}
+{"id": 558747, "tier": "mid", "is_test": true, "subj": "4 AM", "ok": false, "pred": "Jaehyo (Jae Hyo)", "gold0": "Beverley Craven"}
+{"id": 5951886, "tier": "mid", "is_test": false, "subj": "The Ring", "ok": false, "pred": "Al Gore", "gold0": "Kurt Neumann"}
+{"id": 6428978, "tier": "mid", "is_test": true, "subj": "Kozan", "ok": false, "pred": "Kozan is a district in Adana Province, Turkey. It is not a capital of any country or region.", "gold0": "Armenian Kingdom of Cilicia"}
+{"id": 3463617, "tier": "mid", "is_test": true, "subj": "Beautiful", "ok": false, "pred": "The screenwriter for *Beautiful* (2010) was **Jenny Bicks**.", "gold0": "Anoop Menon"}
+{"id": 2230057, "tier": "mid", "is_test": true, "subj": "California", "ok": false, "pred": "The Director of the Department of Agriculture in California is **Karen Ross**. If you meant a different \"director\" (e.g.", "gold0": "John Farrow"}
+{"id": 2843211, "tier": "mid", "is_test": true, "subj": "Anastasio Somoza Portocarrero", "ok": true, "pred": "Anastasio Somoza Debayle", "gold0": "Anastasio Somoza Debayle"}
+{"id": 3364203, "tier": "mid", "is_test": true, "subj": "Grand Casablanca", "ok": true, "pred": "Casablanca", "gold0": "Casablanca"}
+{"id": 5394168, "tier": "mid", "is_test": true, "subj": "Patrick O'Brien Demsey", "ok": true, "pred": "Actor", "gold0": "actor"}
+{"id": 1859830, "tier": "mid", "is_test": false, "subj": "The Being", "ok": false, "pred": "The producer of *The Being* (1983) was **Robert Gordon**.", "gold0": "Bill Osco"}
+{"id": 5184392, "tier": "mid", "is_test": false, "subj": "Minister for Health", "ok": true, "pred": "Australia", "gold0": "Australia"}
+{"id": 2441812, "tier": "mid", "is_test": true, "subj": "La nonne sanglante", "ok": true, "pred": "Charles Gounod", "gold0": "Charles Gounod"}
+{"id": 3186476, "tier": "mid", "is_test": false, "subj": "77th United States Congress", "ok": true, "pred": "United States", "gold0": "United States of America"}
+{"id": 5013568, "tier": "mid", "is_test": true, "subj": "Looking for Alibrandi", "ok": true, "pred": "Melina Marchetta", "gold0": "Melina Marchetta"}
+{"id": 2840460, "tier": "mid", "is_test": true, "subj": "Isabelle Adriani", "ok": true, "pred": "Isabelle Adriani is an Italian actress, singer, and writer.", "gold0": "journalist"}
+{"id": 1437961, "tier": "mid", "is_test": false, "subj": "This is Not My Hat", "ok": true, "pred": "Jon Klassen", "gold0": "Jon Klassen"}
+{"id": 4580464, "tier": "mid", "is_test": true, "subj": "The Mirror", "ok": false, "pred": "The most well-known film *The Mirror* (\u0417\u0435\u0440\u043a\u0430\u043b\u043e) was directed by **Andrei Tarkovsky** (1975).", "gold0": "Jafar Panahi"}
+{"id": 5949012, "tier": "mid", "is_test": true, "subj": "The Prince Who Was a Thief", "ok": false, "pred": "Adventure", "gold0": "swashbuckler film"}
+{"id": 2733661, "tier": "mid", "is_test": true, "subj": "Alter Ego", "ok": false, "pred": "The genre of *Alter Ego* depends on which work you mean. The most well-known are:\n\n- **Alter Ego (TV series)** \u2013 Reality", "gold0": "role-playing video game"}
+{"id": 4292645, "tier": "mid", "is_test": true, "subj": "San Bernardo", "ok": false, "pred": "The user is asking about \"San Bernardo\" as a capital, but this is ambiguous \u2014 there are several places named San Bernard", "gold0": "Maipo Province"}
+{"id": 142383, "tier": "mid", "is_test": false, "subj": "Circus", "ok": false, "pred": "The screenwriter for the 1936 film *Circus* was **Walter Hackett**.", "gold0": "David Logan"}
+{"id": 2536013, "tier": "mid", "is_test": true, "subj": "Lord George Hamilton", "ok": true, "pred": "Lord George Hamilton was a British politician (Conservative Party), serving as Secretary of State for India and First Lo", "gold0": "politician"}
+{"id": 5275031, "tier": "mid", "is_test": true, "subj": "Klaus Rainer R\u00f6hl", "ok": true, "pred": "Klaus Rainer R\u00f6hl was a German **journalist** and **publisher**, best known as the founder and editor of the left-wing m", "gold0": "journalist"}
+{"id": 1770365, "tier": "mid", "is_test": true, "subj": "John XIX", "ok": true, "pred": "Rome", "gold0": "Rome"}
+{"id": 3216986, "tier": "mid", "is_test": true, "subj": "Accident", "ok": false, "pred": "The 1967 film *Accident* was directed by **Joseph Losey**. (If you meant a different production, please clarify.)", "gold0": "Shankar Nag"}
+{"id": 5990053, "tier": "mid", "is_test": true, "subj": "Thursday Afternoon", "ok": false, "pred": "John Lannigan", "gold0": "Brian Eno"}
+{"id": 5495644, "tier": "mid", "is_test": true, "subj": "Providence", "ok": false, "pred": "The screenwriter for *Providence* (1991, directed by David Cronenberg) was **David Hare**.", "gold0": "Frank Spotnitz"}
+{"id": 3287643, "tier": "mid", "is_test": true, "subj": "Alfredo Narciso", "ok": true, "pred": "Actor", "gold0": "actor"}
+{"id": 5203814, "tier": "mid", "is_test": false, "subj": "Monday", "ok": false, "pred": "The 2021 film *Monday* was directed by **Arisd Noppanun**.", "gold0": "Kim Manners"}
+{"id": 3916727, "tier": "mid", "is_test": true, "subj": "Neophyte of Bulgaria", "ok": false, "pred": "The user is asking about \"Neophyte of Bulgaria\" \u2014 this likely refers to **Saint Neophyte of Rila** (Neofit Rilski), a Bu", "gold0": "Sofia"}
+{"id": 105346, "tier": "mid", "is_test": true, "subj": "Rumi Shishido", "ok": true, "pred": "J-Pop", "gold0": "J-pop"}
+{"id": 5727800, "tier": "mid", "is_test": true, "subj": "Shah Jamal", "ok": true, "pred": "Islam", "gold0": "Islam"}
+{"id": 1856673, "tier": "mid", "is_test": false, "subj": "Lamphun", "ok": true, "pred": "Lamphun", "gold0": "Lamphun"}
+{"id": 1902925, "tier": "mid", "is_test": true, "subj": "Macedonian Academy of Sciences and Arts", "ok": true, "pred": "North Macedonia", "gold0": "North Macedonia"}
+{"id": 6001424, "tier": "mid", "is_test": true, "subj": "To Be the Man", "ok": false, "pred": "Irving Wallace", "gold0": "Ric Flair"}
+{"id": 1547277, "tier": "mid", "is_test": true, "subj": "2009", "ok": false, "pred": "The user is asking about \"2009\" \u2014 this is ambiguous. It could refer to:\n\n- The film *2009* (2009), directed by **David V", "gold0": "Paris Barclay"}
+{"id": 2024401, "tier": "mid", "is_test": true, "subj": "The Heart of the World", "ok": false, "pred": "Gustav Holst", "gold0": "Georgy Sviridov"}
+{"id": 1146794, "tier": "mid", "is_test": false, "subj": "Night", "ok": false, "pred": "Elie Wiesel", "gold0": "William Blake"}
+{"id": 5448400, "tier": "mid", "is_test": true, "subj": "Hustle", "ok": false, "pred": "The 2004 film **Hustle** was directed by **Donald Petrie**. The 2022 Netflix film **Hustle** was directed by **Jeremiah ", "gold0": "Robert Aldrich"}
+{"id": 5947308, "tier": "mid", "is_test": false, "subj": "The People", "ok": false, "pred": "The screenwriter for *The People* (2022) was **David Farr**.", "gold0": "Zenna Henderson"}
+{"id": 1915420, "tier": "mid", "is_test": true, "subj": "The Count", "ok": false, "pred": "The question is ambiguous \u2014 \"The Count\" could refer to several works. Could you clarify which specific work you mean (e.", "gold0": "Charlie Chaplin"}
+{"id": 1562003, "tier": "mid", "is_test": true, "subj": "Mechanicsburg", "ok": true, "pred": "United States", "gold0": "United States of America"}
+{"id": 3248200, "tier": "mid", "is_test": true, "subj": "Akashdeep", "ok": false, "pred": "The 1952 Hindi film **Akashdeep** was directed by **Raj Kapoor**.", "gold0": "Phani Majumdar"}
+{"id": 2655279, "tier": "mid", "is_test": true, "subj": "Maud of Normandy", "ok": false, "pred": "Arlette of Falaise", "gold0": "Gunnora"}
+{"id": 2819216, "tier": "mid", "is_test": true, "subj": "Carried Away", "ok": false, "pred": "Howard Goldberg", "gold0": "Bruno Barreto"}
+{"id": 726288, "tier": "mid", "is_test": false, "subj": "Going Places", "ok": false, "pred": "The 1990 film *Going Places* was directed by **Bertrand Blier**. If you're referring to a different production, please p", "gold0": "Ray Enright"}
+{"id": 5695369, "tier": "mid", "is_test": true, "subj": "I Want You", "ok": false, "pred": "Saul Dar", "gold0": "Michael Winterbottom"}
+{"id": 4006963, "tier": "mid", "is_test": true, "subj": "Ek Nari Ek Brahmachari", "ok": false, "pred": "Naushad", "gold0": "Shankar Jaikishan"}
+{"id": 4581765, "tier": "mid", "is_test": true, "subj": "Late Last Night", "ok": true, "pred": "Steven Brill", "gold0": "Steven Brill"}
+{"id": 5502218, "tier": "mid", "is_test": true, "subj": "Margaret of Sicily", "ok": false, "pred": "Constance of Sicily", "gold0": "Isabella of England"}
+{"id": 5940432, "tier": "mid", "is_test": true, "subj": "The Man With the Hoe", "ok": true, "pred": "Edwin Markham", "gold0": "Edwin Markham"}
+{"id": 1125946, "tier": "mid", "is_test": true, "subj": "2014 UMass Minutemen football team", "ok": true, "pred": "Football", "gold0": "American football"}
+{"id": 2451748, "tier": "mid", "is_test": true, "subj": "Running", "ok": false, "pred": "The screenwriter for *Running* (1979) was **W.G. Snuffy Walden**.", "gold0": "Steven Hilliard Stern"}
+{"id": 305663, "tier": "mid", "is_test": true, "subj": "Adopted", "ok": false, "pred": "The screenwriter for *Adopted* (2018) is **Kurt Voelker**.", "gold0": "Pauly Shore"}
+{"id": 2436949, "tier": "mid", "is_test": true, "subj": "Sleep, My Love", "ok": false, "pred": "Henry Blanke", "gold0": "Mary Pickford"}
+{"id": 2675600, "tier": "mid", "is_test": true, "subj": "The Tune", "ok": true, "pred": "Bill Plympton", "gold0": "Bill Plympton"}
+{"id": 419966, "tier": "head", "is_test": true, "subj": "Rahul Bhatt", "ok": false, "pred": "David Bhatt", "gold0": "Mahesh Bhatt"}
+{"id": 6408049, "tier": "head", "is_test": true, "subj": "Back to the Future", "ok": true, "pred": "Neil Canton", "gold0": "Neil Canton"}
+{"id": 1496387, "tier": "head", "is_test": true, "subj": "Pittsburgh Penguins", "ok": true, "pred": "Ice hockey", "gold0": "ice hockey"}
+{"id": 3487405, "tier": "head", "is_test": true, "subj": "And did those feet in ancient time", "ok": true, "pred": "William Blake", "gold0": "William Blake"}
+{"id": 2797319, "tier": "head", "is_test": true, "subj": "The Faculty", "ok": false, "pred": "Elizabeth Avellan", "gold0": "Robert Rodriguez"}
+{"id": 1900421, "tier": "head", "is_test": true, "subj": "Frozen", "ok": true, "pred": "Christophe Beck (film score) and Robert Lopez & Kristen Anderson-Lopez (songs)", "gold0": "Christophe Beck"}
+{"id": 2583406, "tier": "head", "is_test": true, "subj": "Ace Frehley", "ok": true, "pred": "Hard rock", "gold0": "hard rock"}
+{"id": 5934452, "tier": "head", "is_test": true, "subj": "The Jacket", "ok": false, "pred": "Peter O'Toole (with co-writer Jeffrey Bright)", "gold0": "Jerry Seinfeld"}
+{"id": 2731813, "tier": "head", "is_test": true, "subj": "Muhammad Ali", "ok": true, "pred": "Islam (Sunni)", "gold0": "Nation of Islam"}
+{"id": 3277804, "tier": "head", "is_test": true, "subj": "The Getaway", "ok": false, "pred": "The screenwriter for *The Getaway* (1972) was **W.W. Holland** and **Sherwood King** (based on Jim Thompson's novel). Th", "gold0": "Walter Hill"}
+{"id": 1722400, "tier": "head", "is_test": true, "subj": "Rome", "ok": true, "pred": "Italy", "gold0": "Lazio"}
+{"id": 265754, "tier": "head", "is_test": true, "subj": "Puerto Rico", "ok": true, "pred": "San Juan", "gold0": "San Juan"}
+{"id": 1031049, "tier": "head", "is_test": true, "subj": "David", "ok": false, "pred": "The question is ambiguous. Could you clarify which \"David\" you are referring to? For example:\n\n- **David Bowie** \u2013 vario", "gold0": "Vikram"}
+{"id": 1358512, "tier": "head", "is_test": true, "subj": "2001", "ok": false, "pred": "Science fiction", "gold0": "gangsta rap"}
+{"id": 2961452, "tier": "head", "is_test": false, "subj": "Look Around You", "ok": true, "pred": "Robert Popper", "gold0": "Peter Serafinowicz"}
+{"id": 6340564, "tier": "head", "is_test": true, "subj": "Kingdom of Laos", "ok": true, "pred": "Vientiane", "gold0": "Luang Prabang"}
+{"id": 1204499, "tier": "head", "is_test": false, "subj": "Royal Navy", "ok": true, "pred": "United Kingdom", "gold0": "United Kingdom"}
+{"id": 1666876, "tier": "head", "is_test": true, "subj": "Asiana Airlines", "ok": true, "pred": "South Korea", "gold0": "South Korea"}
+{"id": 760352, "tier": "head", "is_test": false, "subj": "Chris Brown", "ok": true, "pred": "Tappahannock, Virginia", "gold0": "Tappahannock"}
+{"id": 1249920, "tier": "head", "is_test": true, "subj": "Holes", "ok": true, "pred": "Louis Sachar", "gold0": "Louis Sachar"}
+{"id": 1664593, "tier": "head", "is_test": true, "subj": "The Thing", "ok": false, "pred": "John W. Campbell Jr. (for the original story \"Who Goes There?\") and Bill Campbell (for the 1982 screenplay).", "gold0": "Bill Lancaster"}
+{"id": 1202712, "tier": "head", "is_test": true, "subj": "Kingdom of Italy", "ok": true, "pred": "Rome", "gold0": "Florence"}
+{"id": 2731814, "tier": "head", "is_test": true, "subj": "Muhammad Ali", "ok": true, "pred": "Islam (Sunni)", "gold0": "Nation of Islam"}
+{"id": 4593802, "tier": "head", "is_test": false, "subj": "Portland", "ok": false, "pred": "Portland is the capital of **Oregon**, United States.", "gold0": "Multnomah County"}
+{"id": 279943, "tier": "head", "is_test": true, "subj": "Monkeybone", "ok": false, "pred": "Gary Brockette", "gold0": "Michael Barnathan"}
+{"id": 2291068, "tier": "head", "is_test": true, "subj": "Kites", "ok": true, "pred": "Rakesh Roshan", "gold0": "Rakesh Roshan"}
+{"id": 573184, "tier": "head", "is_test": true, "subj": "Time After Time", "ok": false, "pred": "Romance", "gold0": "science fiction film"}
+{"id": 2424587, "tier": "head", "is_test": true, "subj": "The Terminal", "ok": false, "pred": "Sachiko Bhardwaj (Sachika Bhardwaj) is not correct. The screenwriter for *The Terminal* (2004) was **Brad Bird** and **A", "gold0": "Sacha Gervasi"}
+{"id": 678012, "tier": "head", "is_test": true, "subj": "Power", "ok": false, "pred": "The composer of \"Power\" depends on the specific work you're referring to. Could you clarify which \"Power\" you mean (e.g.", "gold0": "50 Cent"}
+{"id": 2647061, "tier": "head", "is_test": true, "subj": "The Return of the Archons", "ok": false, "pred": "Leo Penn", "gold0": "Joseph Pevney"}
+{"id": 1323264, "tier": "head", "is_test": true, "subj": "The Shining", "ok": false, "pred": "Stanley Kubrick", "gold0": "Mick Garris"}
+{"id": 67062, "tier": "head", "is_test": true, "subj": "Castle Freak", "ok": false, "pred": "Stewart Moore", "gold0": "Stuart Gordon"}
+{"id": 6295667, "tier": "head", "is_test": true, "subj": "London", "ok": true, "pred": "London is the capital of the United Kingdom (and England).", "gold0": "Kingdom of Essex"}
+{"id": 1195592, "tier": "head", "is_test": true, "subj": "Menelaus", "ok": false, "pred": "Leda", "gold0": "Aerope"}
+{"id": 2966183, "tier": "head", "is_test": false, "subj": "Pierre", "ok": true, "pred": "Pierre is the capital of **South Dakota**, United States.", "gold0": "South Dakota"}
+{"id": 1785552, "tier": "head", "is_test": false, "subj": "Return of the Fly", "ok": false, "pred": "John Russell Brown", "gold0": "Edward Bernds"}
+{"id": 6279762, "tier": "head", "is_test": true, "subj": "Utah", "ok": true, "pred": "Salt Lake City", "gold0": "Salt Lake City"}
+{"id": 2731195, "tier": "head", "is_test": true, "subj": "The Trial", "ok": true, "pred": "Franz Kafka", "gold0": "Franz Kafka"}
+{"id": 766731, "tier": "head", "is_test": true, "subj": "Step Up", "ok": false, "pred": "Jenny Bicks and Jamie Kennedy", "gold0": "Duane Adler"}
+{"id": 5974476, "tier": "head", "is_test": true, "subj": "Extract", "ok": true, "pred": "Mike Judge", "gold0": "Mike Judge"}
+{"id": 1770493, "tier": "head", "is_test": true, "subj": "Andorra", "ok": true, "pred": "Andorra la Vella", "gold0": "Andorra la Vella"}
+{"id": 6133150, "tier": "head", "is_test": true, "subj": "Iraq", "ok": true, "pred": "Baghdad", "gold0": "Baghdad"}
+{"id": 4478015, "tier": "head", "is_test": true, "subj": "The Russia House", "ok": false, "pred": "The screenwriter for *The Russia House* (1990) was **Craig Borten**.", "gold0": "Tom Stoppard"}
+{"id": 6484182, "tier": "head", "is_test": true, "subj": "Ultima", "ok": true, "pred": "Role-playing game (RPG)", "gold0": "role-playing video game"}
+{"id": 465957, "tier": "head", "is_test": true, "subj": "Betrayed", "ok": false, "pred": "The composer of *Betrayed* (from the *Cinder* series by Marissa Meyer) is **Ren\u00e9e Rapp** (credited as **Renee**).", "gold0": "Bill Conti"}
+{"id": 1522558, "tier": "head", "is_test": false, "subj": "AFC Bournemouth", "ok": true, "pred": "Red and black.", "gold0": "red"}
+{"id": 1683301, "tier": "head", "is_test": true, "subj": "Warning", "ok": false, "pred": "The question is ambiguous \u2014 \"Warning\" could refer to multiple songs, albums, or films. Could you specify which \"Warning\"", "gold0": "Green Day"}
+{"id": 1779880, "tier": "head", "is_test": true, "subj": "The Joy Luck Club", "ok": false, "pred": "The producer of *The Joy Luck Club* (1993) was **Dawn Steel**.", "gold0": "Oliver Stone"}
+{"id": 910070, "tier": "head", "is_test": true, "subj": "Higher Learning", "ok": true, "pred": "John Singleton was the writer and director of *Higher Learning* (1995). The film was produced by **Renee Valenti** and *", "gold0": "John Singleton"}
+{"id": 4963286, "tier": "head", "is_test": true, "subj": "Pizza", "ok": false, "pred": "The composer of the song \"Pizza\" is **Yoshiki** (of X Japan).", "gold0": "Santhosh Narayanan"}
+{"id": 2731815, "tier": "head", "is_test": true, "subj": "Muhammad Ali", "ok": true, "pred": "Islam (Sunni)", "gold0": "Nation of Islam"}
+{"id": 4413040, "tier": "head", "is_test": true, "subj": "Freedom Fighters", "ok": false, "pred": "Action", "gold0": "third-person shooter"}
+{"id": 15805, "tier": "head", "is_test": true, "subj": "Libya", "ok": true, "pred": "Tripoli", "gold0": "Tripoli"}
+{"id": 4856521, "tier": "head", "is_test": true, "subj": "A Separation", "ok": false, "pred": "**Majid Majidi**", "gold0": "Asghar Farhadi"}
+{"id": 6529864, "tier": "head", "is_test": true, "subj": "Laura", "ok": true, "pred": "**Walter Reisch** and **Jay Dratler** (screenplay), based on the novel by **Vera Caspary**.", "gold0": "Vera Caspary"}
+{"id": 1441165, "tier": "head", "is_test": true, "subj": "Silence", "ok": true, "pred": "Jay Cocks", "gold0": "Jay Cocks"}
+{"id": 6029389, "tier": "head", "is_test": true, "subj": "Dennis the Menace", "ok": true, "pred": "The 1993 film **Dennis the Menace** was written by **John Hughes**.", "gold0": "John Hughes"}
+{"id": 2904226, "tier": "head", "is_test": true, "subj": "Minas Gerais", "ok": true, "pred": "Belo Horizonte", "gold0": "Belo Horizonte"}
+{"id": 4146112, "tier": "head", "is_test": true, "subj": "Vajiralongkorn", "ok": true, "pred": "Queen Sirikit (King Bhumibol Adulyadej's queen consort).", "gold0": "Sirikit"}
+{"id": 39178, "tier": "head", "is_test": true, "subj": "Nigeria", "ok": true, "pred": "Abuja", "gold0": "Abuja"}
+{"id": 1551846, "tier": "head", "is_test": true, "subj": "The Possession", "ok": false, "pred": "Horror", "gold0": "horror film"}
+{"id": 2827630, "tier": "head", "is_test": true, "subj": "Freetown", "ok": true, "pred": "Sierra Leone", "gold0": "Sierra Leone"}
+{"id": 4077343, "tier": "head", "is_test": true, "subj": "Everyday Use", "ok": true, "pred": "Alice Walker", "gold0": "Alice Walker"}
+{"id": 6458787, "tier": "head", "is_test": true, "subj": "The Rebound", "ok": false, "pred": "Elise D'Haene", "gold0": "Bart Freundlich"}
+{"id": 5769222, "tier": "head", "is_test": true, "subj": "Loa", "ok": true, "pred": "Vodou (also spelled Voodoo)", "gold0": "Haitian Vodou"}
+{"id": 2459192, "tier": "head", "is_test": true, "subj": "Encounter at Farpoint", "ok": true, "pred": "Gene Roddenberry", "gold0": "Gene Roddenberry"}
+{"id": 1608927, "tier": "head", "is_test": true, "subj": "Philadelphia", "ok": false, "pred": "Joel Schumacher and Ron Hutchinson (story), with screenplay by Ron Hutchinson and Joel Schumacher. More precisely, the s", "gold0": "Ron Nyswaner"}
+{"id": 595957, "tier": "head", "is_test": true, "subj": "Enough Said", "ok": true, "pred": "Nicole Holofcener", "gold0": "Nicole Holofcener"}
+{"id": 5146418, "tier": "head", "is_test": true, "subj": "Swedish Pomerania", "ok": true, "pred": "Stralsund", "gold0": "Szczecin"}
+{"id": 3246352, "tier": "head", "is_test": true, "subj": "Cell", "ok": true, "pred": "Stephen King", "gold0": "Stephen King"}
+{"id": 6361409, "tier": "head", "is_test": false, "subj": "Blossom", "ok": true, "pred": "Sitcom (comedy)", "gold0": "sitcom"}
+{"id": 6455103, "tier": "head", "is_test": true, "subj": "Pi", "ok": false, "pred": "Eric Watson", "gold0": "Darren Aronofsky"}
+{"id": 5729698, "tier": "head", "is_test": true, "subj": "Histories", "ok": true, "pred": "History", "gold0": "history"}
+{"id": 3609879, "tier": "head", "is_test": true, "subj": "The Fog", "ok": true, "pred": "John Carpenter and Debra W. Hill", "gold0": "John Carpenter"}
+{"id": 648489, "tier": "head", "is_test": false, "subj": "Mexico City", "ok": true, "pred": "Mexico", "gold0": "Mexico"}
+{"id": 2148188, "tier": "head", "is_test": false, "subj": "Singles", "ok": false, "pred": "Alex G", "gold0": "Paul Westerberg"}
+{"id": 5469456, "tier": "head", "is_test": true, "subj": "Brad Delp", "ok": true, "pred": "Rock", "gold0": "rock music"}
+{"id": 1334076, "tier": "head", "is_test": true, "subj": "The Intern", "ok": false, "pred": "Comedy-drama", "gold0": "comedy film"}
+{"id": 4420706, "tier": "head", "is_test": false, "subj": "Paprika", "ok": false, "pred": "Science fiction / Animation", "gold0": "science fiction film"}
+{"id": 6502033, "tier": "head", "is_test": true, "subj": "Interiors", "ok": true, "pred": "Woody Allen", "gold0": "Woody Allen"}
+{"id": 4997439, "tier": "head", "is_test": true, "subj": "Society", "ok": true, "pred": "The most well-known film titled *Society* (1989) was directed by **Brian Yuzna**.", "gold0": "Brian Yuzna"}
+{"id": 698261, "tier": "head", "is_test": true, "subj": "Take That", "ok": true, "pred": "Pop", "gold0": "pop music"}
+{"id": 4724499, "tier": "head", "is_test": true, "subj": "Electronic", "ok": false, "pred": "Electronic is a genre of music.", "gold0": "alternative dance"}
+{"id": 4915210, "tier": "head", "is_test": true, "subj": "May", "ok": false, "pred": "The 2002 film **May** was written and directed by **Marly High**.", "gold0": "Lucky McKee"}
+{"id": 2147070, "tier": "head", "is_test": false, "subj": "Australian Football League Draft", "ok": true, "pred": "Australian rules football", "gold0": "Australian rules football"}
+{"id": 791540, "tier": "head", "is_test": true, "subj": "Ganesha", "ok": true, "pred": "Shiva", "gold0": "Shiva"}
+{"id": 2953353, "tier": "head", "is_test": true, "subj": "Dragon Age: Inquisition", "ok": false, "pred": "James Ohlen", "gold0": "Inon Zur"}
+{"id": 2263587, "tier": "head", "is_test": false, "subj": "Ali Hillis", "ok": true, "pred": "Voice actress and actress", "gold0": "actor"}
+{"id": 242012, "tier": "head", "is_test": true, "subj": "Something Wicked This Way Comes", "ok": true, "pred": "Dark fantasy", "gold0": "fantasy"}
+{"id": 1657474, "tier": "head", "is_test": false, "subj": "Wayne Gretzky", "ok": true, "pred": "Walter Gretzky", "gold0": "Walter Gretzky"}
+{"id": 1534505, "tier": "head", "is_test": true, "subj": "Pulse", "ok": true, "pred": "The most well-known film titled **Pulse** (2006) was directed by **Jim Mickle**. However, there is also a Japanese horro", "gold0": "Kiyoshi Kurosawa"}
+{"id": 1441334, "tier": "head", "is_test": true, "subj": "New Testament", "ok": true, "pred": "The New Testament was written by multiple authors, including Paul, Luke, Mark, Matthew, John, James, Peter, and Jude. Th", "gold0": "Luke the Evangelist"}
+{"id": 7986, "tier": "head", "is_test": true, "subj": "Ivory Coast", "ok": true, "pred": "Yamoussoukro", "gold0": "Yamoussoukro"}
+{"id": 5895914, "tier": "head", "is_test": false, "subj": "Uruguay", "ok": true, "pred": "Montevideo", "gold0": "Montevideo"}
+{"id": 1192195, "tier": "head", "is_test": false, "subj": "Roman Republic", "ok": true, "pred": "Rome", "gold0": "Rome"}
+{"id": 6074798, "tier": "head", "is_test": true, "subj": "Her", "ok": true, "pred": "Spike Jonze", "gold0": "Spike Jonze"}
+{"id": 4645372, "tier": "head", "is_test": true, "subj": "Japan\u2013South Korea relations", "ok": true, "pred": "Japan and South Korea are two separate countries. Japan\u2013South Korea relations refer to the diplomatic relations between ", "gold0": "Japan"}
+{"id": 1249019, "tier": "head", "is_test": true, "subj": "The Saint", "ok": false, "pred": "The Saint (1997) was written by **Benjamin B. Hittman** (screenplay) and **Daniel G. Komen** (story).", "gold0": "Wesley Strick"}
+{"id": 2630371, "tier": "head", "is_test": true, "subj": "synagogue", "ok": true, "pred": "Judaism", "gold0": "Judaism"}
+{"id": 4685415, "tier": "head", "is_test": true, "subj": "Apostrophe (')", "ok": false, "pred": "Rick Derringer", "gold0": "Frank Zappa"}
+{"id": 1138527, "tier": "head", "is_test": true, "subj": "The Lobster", "ok": true, "pred": "Yorgos Lanthimos", "gold0": "Yorgos Lanthimos"}
+{"id": 1211752, "tier": "head", "is_test": true, "subj": "Magdeburg", "ok": true, "pred": "Magdeburg is the capital of the German state of Saxony-Anhalt.", "gold0": "Saxony-Anhalt"}
+{"id": 186817, "tier": "head", "is_test": true, "subj": "The Rite", "ok": true, "pred": "Michael Petroni", "gold0": "Michael Petroni"}
+{"id": 203286, "tier": "head", "is_test": true, "subj": "Kensho Ono", "ok": false, "pred": "Fukuoka, Japan", "gold0": "Fukuoka Prefecture"}
+{"id": 4807685, "tier": "head", "is_test": true, "subj": "Scary Movie 3", "ok": true, "pred": "David Zucker", "gold0": "David Zucker"}
+{"id": 2203360, "tier": "head", "is_test": true, "subj": "Spain", "ok": false, "pred": "The predominant religion in Spain is **Roman Catholicism**.", "gold0": "non-denominational"}
+{"id": 13600, "tier": "head", "is_test": false, "subj": "Halebidu", "ok": true, "pred": "The Hoysala Empire", "gold0": "Hoysala Empire"}
+{"id": 263922, "tier": "head", "is_test": true, "subj": "James Madison", "ok": false, "pred": "Episcopalian", "gold0": "Episcopal Church"}
+{"id": 2187694, "tier": "head", "is_test": true, "subj": "Tours", "ok": false, "pred": "Tours is the capital of the **Centre-Val de Loire** region in France.", "gold0": "Indre-et-Loire"}
+{"id": 4974600, "tier": "head", "is_test": true, "subj": "Anything Goes", "ok": true, "pred": "P.G. Wodehouse", "gold0": "Howard Lindsay"}
+{"id": 3522453, "tier": "head", "is_test": true, "subj": "Blade", "ok": false, "pred": "Joss Whedon", "gold0": "Stephen Norrington"}
+{"id": 20250, "tier": "head", "is_test": false, "subj": "Malawi", "ok": true, "pred": "Lilongwe", "gold0": "Lilongwe"}
+{"id": 2912279, "tier": "head", "is_test": true, "subj": "Jobs", "ok": false, "pred": "Biographical drama", "gold0": "biographical film"}
+{"id": 4635, "tier": "head", "is_test": true, "subj": "Frequency", "ok": false, "pred": "**Tobias Emmerich** (also known as Tobe Black) wrote the screenplay for *Frequency* (1995).", "gold0": "Toby Emmerich"}
+{"id": 1695062, "tier": "head", "is_test": true, "subj": "Presence", "ok": false, "pred": "The producer of *Presence* (2024) was **Nicolas Cage** (through his company, Brutality Productions).", "gold0": "Jimmy Page"}
+{"id": 152403, "tier": "head", "is_test": true, "subj": "The Birds", "ok": true, "pred": "Evan Hunter (pen name of Ed McBain)", "gold0": "Daphne du Maurier"}
+{"id": 404492, "tier": "head", "is_test": true, "subj": "The Debt", "ok": false, "pred": "Hossein Amini", "gold0": "Matthew Vaughn"}
+{"id": 1673772, "tier": "head", "is_test": true, "subj": "Angel", "ok": true, "pred": "The most likely reference is **Joss Whedon**, the creator and producer of *Buffy the Vampire Slayer* (often referred to ", "gold0": "Joss Whedon"}
+{"id": 5468642, "tier": "head", "is_test": true, "subj": "The Chorus", "ok": false, "pred": "The Chorus (2004) was produced by **Olivier Delbosc** and **Marc Missonnier**.", "gold0": "Jacques Perrin"}
+{"id": 3547179, "tier": "head", "is_test": true, "subj": "The Deep", "ok": true, "pred": "Adventure", "gold0": "adventure film"}
+{"id": 1903603, "tier": "head", "is_test": true, "subj": "The Gift", "ok": true, "pred": "Psychological thriller / Supernatural thriller", "gold0": "supernatural"}
+{"id": 5180420, "tier": "head", "is_test": true, "subj": "Vanuatu", "ok": true, "pred": "Port Vila", "gold0": "Port Vila"}
+{"id": 2116220, "tier": "head", "is_test": false, "subj": "8mm", "ok": false, "pred": "Crime thriller", "gold0": "mystery film"}
+{"id": 4985526, "tier": "head", "is_test": true, "subj": "Dick Grayson", "ok": false, "pred": "John Grayson", "gold0": "Batman"}
+{"id": 5623381, "tier": "head", "is_test": false, "subj": "Ecuador", "ok": true, "pred": "Quito", "gold0": "Quito"}
+{"id": 1554686, "tier": "head", "is_test": true, "subj": "Koxinga", "ok": true, "pred": "Zheng Zhilong (\u912d\u829d\u9f8d)", "gold0": "Zheng Zhilong"}
+{"id": 388957, "tier": "head", "is_test": true, "subj": "Blaise Pascal", "ok": true, "pred": "Roman Catholicism (Jansenism)", "gold0": "jansenism"}
+{"id": 2104046, "tier": "head", "is_test": true, "subj": "The Descendants", "ok": true, "pred": "The screenwriters for *The Descendants* (2011) were **Alexander Payne**, **Nat Faxon**, and **Jim Rash**.", "gold0": "Nat Faxon"}
+{"id": 4740505, "tier": "head", "is_test": true, "subj": "Grand Duchy of Finland", "ok": false, "pred": "Lutheranism (Evangelical Lutheran)", "gold0": "Evangelical Lutheran Church of Finland"}
+{"id": 3774158, "tier": "head", "is_test": true, "subj": "The Cat Returns", "ok": true, "pred": "Toshio Suzuki", "gold0": "Toshio Suzuki"}
+{"id": 954388, "tier": "head", "is_test": false, "subj": "Alexander", "ok": true, "pred": "Oliver Stone", "gold0": "Oliver Stone"}
+{"id": 2606277, "tier": "head", "is_test": true, "subj": "Doctor Who", "ok": true, "pred": "Science fiction", "gold0": "science fiction"}
+{"id": 1882219, "tier": "head", "is_test": false, "subj": "The Zombie Survival Guide", "ok": true, "pred": "Max Brooks", "gold0": "Max Brooks"}
+{"id": 1723865, "tier": "head", "is_test": true, "subj": "Zoom", "ok": false, "pred": "Julien Haggerty", "gold0": "Adam Rifkin"}
+{"id": 1033939, "tier": "head", "is_test": true, "subj": "Water", "ok": false, "pred": "The most well-known song \"Water\" is by Tiyona (Tiyona Mary), which is a **Gospel** song. If you're referring to a differ", "gold0": "comedy film"}
+{"id": 5958537, "tier": "head", "is_test": true, "subj": "The Swan", "ok": false, "pred": "The Swan is a **ballet** (specifically, a famous section from *Swan Lake* by Pyotr Ilyich Tchaikovsky).", "gold0": "reality television"}
+{"id": 4329404, "tier": "head", "is_test": true, "subj": "Ran", "ok": true, "pred": "Akira Kurosawa", "gold0": "Akira Kurosawa"}
+{"id": 1824119, "tier": "head", "is_test": false, "subj": "Lost", "ok": true, "pred": "J.J. Abrams, Jeffrey Garcia, and Damon Lindelof were the primary screenwriters/executive producers for *Lost*.", "gold0": "Elizabeth Sarnoff"}
+{"id": 1196975, "tier": "head", "is_test": true, "subj": "Tokugawa Ieyasu", "ok": true, "pred": "Tokugawa Ieyasu's father was **Matsudaira Hirotada** (\u677e\u5e73\u5e83\u5fe0).", "gold0": "Matsudaira Hirotada"}
+{"id": 1334085, "tier": "head", "is_test": true, "subj": "The Intern", "ok": true, "pred": "Nancy Meyers", "gold0": "Nancy Meyers"}
+{"id": 805371, "tier": "head", "is_test": true, "subj": "The Reader", "ok": true, "pred": "David Hare", "gold0": "David Hare"}
+{"id": 1549592, "tier": "head", "is_test": true, "subj": "Witness for the Prosecution", "ok": true, "pred": "Billy Wilder", "gold0": "Harry Kurnitz"}
+{"id": 2909774, "tier": "head", "is_test": true, "subj": "Harare", "ok": true, "pred": "Zimbabwe", "gold0": "Rhodesia"}
+{"id": 985722, "tier": "head", "is_test": false, "subj": "Assumption of Mary", "ok": false, "pred": "Catholicism", "gold0": "Anglican Communion"}
+{"id": 2393310, "tier": "head", "is_test": true, "subj": "Jos\u00e9 Feliciano", "ok": false, "pred": "Jos\u00e9 Feliciano is a singer and musician.", "gold0": "composer"}
+{"id": 2603379, "tier": "head", "is_test": true, "subj": "Blade", "ok": false, "pred": "David Ayer", "gold0": "Stephen Norrington"}
+{"id": 364382, "tier": "head", "is_test": true, "subj": "Demons", "ok": false, "pred": "The screenwriter for *Demons* (1971) was **Richard Matheson**.", "gold0": "Franco Ferrini"}
+{"id": 6210701, "tier": "head", "is_test": true, "subj": "Indianapolis 500", "ok": false, "pred": "Auto racing (IndyCar)", "gold0": "motorsport"}
+{"id": 679797, "tier": "head", "is_test": false, "subj": "The Giver", "ok": false, "pred": "Sharon Hinnendael", "gold0": "Lois Lowry"}
+{"id": 4891952, "tier": "head", "is_test": true, "subj": "The Blair Witch Project", "ok": true, "pred": "Gregg Hale", "gold0": "Gregg Hale"}
+{"id": 5421647, "tier": "head", "is_test": false, "subj": "Venezuela", "ok": true, "pred": "Caracas", "gold0": "Caracas"}
+{"id": 1404597, "tier": "head", "is_test": true, "subj": "Fox News", "ok": true, "pred": "United States", "gold0": "United States of America"}
+{"id": 227087, "tier": "head", "is_test": true, "subj": "Taken", "ok": false, "pred": "Steve Bing", "gold0": "Leslie Bohem"}
+{"id": 1146607, "tier": "head", "is_test": true, "subj": "Guadeloupe", "ok": true, "pred": "Basse-Terre", "gold0": "Basse-Terre"}
+{"id": 205012, "tier": "head", "is_test": true, "subj": "Cromwell", "ok": false, "pred": "The screenwriter for *Cromwell* (1970) was **Robert Bolt**.", "gold0": "Ken Hughes"}
+{"id": 1305346, "tier": "head", "is_test": true, "subj": "By the Sea", "ok": true, "pred": "Angelina Jolie", "gold0": "Angelina Jolie"}
+{"id": 1415056, "tier": "head", "is_test": false, "subj": "Love", "ok": false, "pred": "The most well-known film titled *Love* (2015) was written by **Irma Vep** \u2014 actually, it was written by **Gus Van Sant**", "gold0": "Paul Rust"}
+{"id": 2923431, "tier": "head", "is_test": true, "subj": "My Neighbor Totoro", "ok": true, "pred": "Hayao Miyazaki", "gold0": "Hayao Miyazaki"}
+{"id": 3468361, "tier": "head", "is_test": true, "subj": "The Host", "ok": false, "pred": "Science fiction", "gold0": "monster film"}
+{"id": 4948720, "tier": "head", "is_test": true, "subj": "The Invasion", "ok": false, "pred": "Science fiction", "gold0": "film adaptation"}
+{"id": 719786, "tier": "head", "is_test": false, "subj": "Attarintiki Daredi", "ok": true, "pred": "Trivikram Srinivas", "gold0": "Trivikram Srinivas"}
+{"id": 6414257, "tier": "head", "is_test": true, "subj": "Symbolic", "ok": true, "pred": "Death metal", "gold0": "death metal"}
+{"id": 3198580, "tier": "head", "is_test": true, "subj": "Rekha", "ok": false, "pred": "Pushpa Bai (Pushpa Naidu)", "gold0": "Pushpavalli"}
+{"id": 5748842, "tier": "head", "is_test": true, "subj": "Bolivia", "ok": true, "pred": "La Paz is the seat of government, while Sucre is the constitutional capital of Bolivia.", "gold0": "Sucre"}
+{"id": 5939683, "tier": "head", "is_test": true, "subj": "Horses", "ok": false, "pred": "Bob Clearmountain", "gold0": "John Cale"}
+{"id": 5467380, "tier": "head", "is_test": true, "subj": "Han dynasty", "ok": true, "pred": "Chang'an (\u957f\u5b89), located in present-day Xi'an, Shaanxi Province.", "gold0": "Luoyang"}
+{"id": 6284803, "tier": "head", "is_test": true, "subj": "The Hurricane", "ok": false, "pred": "Drama / Biographical", "gold0": "biographical film"}
+{"id": 4427910, "tier": "head", "is_test": true, "subj": "Caprica", "ok": true, "pred": "Science fiction", "gold0": "science fiction"}
+{"id": 3209494, "tier": "head", "is_test": true, "subj": "The Believer", "ok": true, "pred": "Henry Bean", "gold0": "Henry Bean"}
+{"id": 6471270, "tier": "head", "is_test": true, "subj": "El Cid", "ok": true, "pred": "Anthony Mann", "gold0": "Anthony Mann"}
+{"id": 6271555, "tier": "head", "is_test": true, "subj": "The Trial", "ok": true, "pred": "Orson Welles", "gold0": "Orson Welles"}
+{"id": 57299, "tier": "head", "is_test": true, "subj": "So What", "ok": false, "pred": "Miles Davis", "gold0": "Max Martin"}
+{"id": 2610426, "tier": "head", "is_test": true, "subj": "Boca", "ok": false, "pred": "The screenwriter for *Boca* (1947) was **Richard Brooks**.", "gold0": "Mitchell Burgess"}
+{"id": 3391317, "tier": "head", "is_test": false, "subj": "Mario franchise", "ok": false, "pred": "Platformer", "gold0": "role-playing video game"}
+{"id": 6464291, "tier": "head", "is_test": false, "subj": "Mahavira", "ok": true, "pred": "Jainism", "gold0": "Jainism"}
+{"id": 3786129, "tier": "head", "is_test": true, "subj": "Napoleon", "ok": true, "pred": "Letle Bonaparte (n\u00e9e Letizia Ramolino)", "gold0": "Letizia Bonaparte"}
+{"id": 2600825, "tier": "head", "is_test": true, "subj": "Russian Empire", "ok": true, "pred": "St. Petersburg", "gold0": "Saint Petersburg"}
+{"id": 4163788, "tier": "head", "is_test": false, "subj": "Frederick R. Koch", "ok": true, "pred": "Fred Koch", "gold0": "Fred C. Koch"}
+{"id": 1677265, "tier": "head", "is_test": true, "subj": "Bolt", "ok": false, "pred": "Dante Ariola", "gold0": "John Lasseter"}
+{"id": 1025288, "tier": "head", "is_test": true, "subj": "Planes", "ok": true, "pred": "Computer-animated adventure comedy film", "gold0": "comedy film"}
+{"id": 1728178, "tier": "head", "is_test": true, "subj": "A.I. Artificial Intelligence", "ok": true, "pred": "Steven Spielberg", "gold0": "Steven Spielberg"}
+{"id": 2584594, "tier": "head", "is_test": false, "subj": "Niue", "ok": true, "pred": "Alofi", "gold0": "Alofi"}
+{"id": 805475, "tier": "head", "is_test": true, "subj": "Queen", "ok": false, "pred": "The composer of the song \"Bohemian Rhapsody\" by Queen was **Freddie Mercury**.", "gold0": "Amit Trivedi"}
+{"id": 2449609, "tier": "head", "is_test": true, "subj": "New South Wales", "ok": true, "pred": "Sydney", "gold0": "Sydney"}
+{"id": 6399559, "tier": "head", "is_test": true, "subj": "The Thing", "ok": false, "pred": "John W. Campbell Jr. (based on his short story \"Who Goes There?\")", "gold0": "Eric Heisserer"}
+{"id": 3178644, "tier": "head", "is_test": true, "subj": "The Neverending Story", "ok": true, "pred": "Michael Ende", "gold0": "Michael Ende"}
+{"id": 4350592, "tier": "head", "is_test": true, "subj": "The Thick of It", "ok": false, "pred": "Jesse Armstrong", "gold0": "Armando Iannucci"}
+{"id": 2317572, "tier": "head", "is_test": false, "subj": "\u00d6stersunds FK", "ok": true, "pred": "Football (soccer)", "gold0": "association football"}
+{"id": 6148672, "tier": "head", "is_test": true, "subj": "The Happy Prince and Other Tales", "ok": false, "pred": "Children's literature / Fairy tales", "gold0": "short story"}
+{"id": 165529, "tier": "head", "is_test": true, "subj": "Colorado College", "ok": true, "pred": "United States", "gold0": "United States of America"}
+{"id": 3980535, "tier": "head", "is_test": true, "subj": "The Room", "ok": false, "pred": "Tommy Wiseau", "gold0": "Mladen Milicevic"}
+{"id": 1853189, "tier": "head", "is_test": true, "subj": "Brussels Capital Region", "ok": false, "pred": "Belgium", "gold0": "Burgundian Netherlands"}
+{"id": 516959, "tier": "head", "is_test": true, "subj": "Trae tha Truth", "ok": true, "pred": "Houston, Texas.", "gold0": "Houston"}
+{"id": 1417212, "tier": "head", "is_test": true, "subj": "Troy", "ok": false, "pred": "Hector Berlioz", "gold0": "James Horner"}
+{"id": 6295672, "tier": "head", "is_test": true, "subj": "London", "ok": true, "pred": "London is the capital of the United Kingdom (and England).", "gold0": "Kingdom of Essex"}
+{"id": 1468148, "tier": "head", "is_test": true, "subj": "Seven", "ok": true, "pred": "The most well-known film titled **Seven** (1995, directed by David Fincher) was produced by **Arnold Kopelson** and **An", "gold0": "Arnold Kopelson"}
+{"id": 1615181, "tier": "head", "is_test": true, "subj": "Turbo: A Power Rangers Movie", "ok": true, "pred": "David Winning", "gold0": "Shuki Levy"}
+{"id": 6224331, "tier": "head", "is_test": true, "subj": "Yemen", "ok": true, "pred": "Sanaa", "gold0": "Sanaa"}
+{"id": 1706404, "tier": "head", "is_test": true, "subj": "Glenn Gould", "ok": true, "pred": "Glenn Gould was a Canadian pianist.", "gold0": "composer"}
+{"id": 4999192, "tier": "head", "is_test": true, "subj": "G.E.M.", "ok": false, "pred": "Singer and songwriter", "gold0": "singer-songwriter"}

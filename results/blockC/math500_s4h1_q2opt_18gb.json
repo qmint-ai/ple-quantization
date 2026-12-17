@@ -1,0 +1,20 @@
+{
+  "tag": "s4h1_q2opt_18gb",
+  "thinking": false,
+  "math": {
+    "n": 500,
+    "correct": 442,
+    "acc_pct": 88.4,
+    "truncated": 21,
+    "thinking": false,
+    "max_tokens": 2048,
+    "by_level": {
+      "1": "42/43",
+      "2": "87/90",
+      "3": "98/105",
+      "4": "112/128",
+      "5": "103/134"
+    },
+    "sec": 574.5
+  }
+}

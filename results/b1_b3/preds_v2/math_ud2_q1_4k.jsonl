@@ -1,0 +1,500 @@
+{"idx": 0, "level": 2, "subject": "Precalculus", "gold": "\\left( 3, \\frac{\\pi}{2} \\right)", "pred": "(3,\\frac{\\pi}{2})", "ok": true, "finish_reason": "stop", "completion_tokens": 391, "error": ""}
+{"idx": 1, "level": 5, "subject": "Intermediate Algebra", "gold": "p - q", "pred": "p - q", "ok": true, "finish_reason": "stop", "completion_tokens": 871, "error": ""}
+{"idx": 2, "level": 3, "subject": "Algebra", "gold": "\\frac{14}{3}", "pred": "\\dfrac{14}{3}", "ok": true, "finish_reason": "stop", "completion_tokens": 229, "error": ""}
+{"idx": 3, "level": 3, "subject": "Number Theory", "gold": "9", "pred": "9", "ok": true, "finish_reason": "stop", "completion_tokens": 253, "error": ""}
+{"idx": 4, "level": 2, "subject": "Algebra", "gold": "\\text{Evelyn}", "pred": "Evelyn", "ok": true, "finish_reason": "stop", "completion_tokens": 470, "error": ""}
+{"idx": 5, "level": 2, "subject": "Prealgebra", "gold": "42", "pred": "42", "ok": true, "finish_reason": "stop", "completion_tokens": 441, "error": ""}
+{"idx": 6, "level": 3, "subject": "Number Theory", "gold": "27", "pred": "27", "ok": true, "finish_reason": "stop", "completion_tokens": 578, "error": ""}
+{"idx": 7, "level": 4, "subject": "Precalculus", "gold": "90^\\circ", "pred": "90", "ok": true, "finish_reason": "stop", "completion_tokens": 714, "error": ""}
+{"idx": 8, "level": 3, "subject": "Algebra", "gold": "3\\sqrt{13}", "pred": "3\\sqrt{13}", "ok": true, "finish_reason": "stop", "completion_tokens": 367, "error": ""}
+{"idx": 9, "level": 5, "subject": "Prealgebra", "gold": "4", "pred": "10", "ok": false, "finish_reason": "stop", "completion_tokens": 786, "error": ""}
+{"idx": 10, "level": 3, "subject": "Number Theory", "gold": "2220", "pred": "2220", "ok": true, "finish_reason": "stop", "completion_tokens": 703, "error": ""}
+{"idx": 11, "level": 5, "subject": "Intermediate Algebra", "gold": "\\frac{3}{56}", "pred": "\\frac{221}{1680}", "ok": false, "finish_reason": "stop", "completion_tokens": 3294, "error": ""}
+{"idx": 12, "level": 5, "subject": "Number Theory", "gold": "284", "pred": "284", "ok": true, "finish_reason": "stop", "completion_tokens": 511, "error": ""}
+{"idx": 13, "level": 2, "subject": "Geometry", "gold": "5", "pred": "5", "ok": true, "finish_reason": "stop", "completion_tokens": 354, "error": ""}
+{"idx": 14, "level": 1, "subject": "Precalculus", "gold": "\\sqrt{51}", "pred": "10", "ok": false, "finish_reason": "stop", "completion_tokens": 399, "error": ""}
+{"idx": 15, "level": 5, "subject": "Precalculus", "gold": "6 - 5i", "pred": "6 - 5i", "ok": true, "finish_reason": "stop", "completion_tokens": 1108, "error": ""}
+{"idx": 16, "level": 1, "subject": "Intermediate Algebra", "gold": "-50", "pred": "-50", "ok": true, "finish_reason": "stop", "completion_tokens": 354, "error": ""}
+{"idx": 17, "level": 4, "subject": "Precalculus", "gold": "\\pi", "pred": "\\pi", "ok": true, "finish_reason": "stop", "completion_tokens": 619, "error": ""}
+{"idx": 18, "level": 1, "subject": "Geometry", "gold": "28", "pred": "**The problem is with the direction of the co-interior angles", "ok": false, "finish_reason": "length", "completion_tokens": 4096, "error": ""}
+{"idx": 19, "level": 3, "subject": "Intermediate Algebra", "gold": "3", "pred": "3", "ok": true, "finish_reason": "stop", "completion_tokens": 523, "error": ""}
+{"idx": 20, "level": 3, "subject": "Algebra", "gold": "6+9i", "pred": "6+9i", "ok": true, "finish_reason": "stop", "completion_tokens": 230, "error": ""}
+{"idx": 21, "level": 3, "subject": "Intermediate Algebra", "gold": "13535", "pred": "13535", "ok": true, "finish_reason": "stop", "completion_tokens": 1620, "error": ""}
+{"idx": 22, "level": 5, "subject": "Algebra", "gold": "5", "pred": "5", "ok": true, "finish_reason": "stop", "completion_tokens": 506, "error": ""}
+{"idx": 23, "level": 5, "subject": "Algebra", "gold": "x=5", "pred": "5", "ok": false, "finish_reason": "stop", "completion_tokens": 728, "error": ""}
+{"idx": 24, "level": 5, "subject": "Algebra", "gold": "10", "pred": "10", "ok": true, "finish_reason": "stop", "completion_tokens": 888, "error": ""}
+{"idx": 25, "level": 5, "subject": "Intermediate Algebra", "gold": "1,-2", "pred": "-2, 1", "ok": true, "finish_reason": "stop", "completion_tokens": 954, "error": ""}
+{"idx": 26, "level": 5, "subject": "Counting & Probability", "gold": "144", "pred": "Gap method", "ok": false, "finish_reason": "length", "completion_tokens": 4096, "error": ""}
+{"idx": 27, "level": 2, "subject": "Prealgebra", "gold": "78", "pred": "78", "ok": true, "finish_reason": "stop", "completion_tokens": 330, "error": ""}
+{"idx": 28, "level": 2, "subject": "Precalculus", "gold": "-2 + 7i", "pred": "-2 + 7i", "ok": true, "finish_reason": "stop", "completion_tokens": 423, "error": ""}
+{"idx": 29, "level": 2, "subject": "Counting & Probability", "gold": "225", "pred": "225", "ok": true, "finish_reason": "stop", "completion_tokens": 640, "error": ""}
+{"idx": 30, "level": 3, "subject": "Number Theory", "gold": "52_8", "pred": "52_8", "ok": true, "finish_reason": "stop", "completion_tokens": 186, "error": ""}
+{"idx": 31, "level": 4, "subject": "Prealgebra", "gold": "11\\sqrt2", "pred": "11\\sqrt{2}", "ok": true, "finish_reason": "stop", "completion_tokens": 333, "error": ""}
+{"idx": 32, "level": 4, "subject": "Counting & Probability", "gold": "720", "pred": "720", "ok": true, "finish_reason": "stop", "completion_tokens": 469, "error": ""}
+{"idx": 33, "level": 4, "subject": "Algebra", "gold": "\\frac{243}{625}", "pred": "\\dfrac{243}{625}", "ok": true, "finish_reason": "stop", "completion_tokens": 649, "error": ""}
+{"idx": 34, "level": 4, "subject": "Counting & Probability", "gold": "-125", "pred": "-125", "ok": true, "finish_reason": "stop", "completion_tokens": 815, "error": ""}
+{"idx": 35, "level": 2, "subject": "Number Theory", "gold": "3", "pred": "3", "ok": true, "finish_reason": "stop", "completion_tokens": 220, "error": ""}
+{"idx": 36, "level": 2, "subject": "Intermediate Algebra", "gold": "3, 5, 7", "pred": "x = 3,\\ x = 5,\\ x = 7", "ok": false, "finish_reason": "stop", "completion_tokens": 497, "error": ""}
+{"idx": 37, "level": 3, "subject": "Geometry", "gold": "72", "pred": "72", "ok": true, "finish_reason": "stop", "completion_tokens": 411, "error": ""}
+{"idx": 38, "level": 1, "subject": "Algebra", "gold": "2000", "pred": "2000", "ok": true, "finish_reason": "stop", "completion_tokens": 316, "error": ""}
+{"idx": 39, "level": 3, "subject": "Number Theory", "gold": "23", "pred": "23", "ok": true, "finish_reason": "stop", "completion_tokens": 891, "error": ""}
+{"idx": 40, "level": 2, "subject": "Prealgebra", "gold": "12", "pred": "12", "ok": true, "finish_reason": "stop", "completion_tokens": 262, "error": ""}
+{"idx": 41, "level": 4, "subject": "Geometry", "gold": "17", "pred": "17", "ok": true, "finish_reason": "stop", "completion_tokens": 1136, "error": ""}
+{"idx": 42, "level": 2, "subject": "Algebra", "gold": "4", "pred": "4", "ok": true, "finish_reason": "stop", "completion_tokens": 186, "error": ""}
+{"idx": 43, "level": 5, "subject": "Intermediate Algebra", "gold": "70 \\sqrt{2}", "pred": "This isn't constant, so the triangle inequality gives $|\\vec{a}| + |\\vec{b}| + |\\vec{c}| \\geq |\\vec{a} + \\vec{b} + \\vec{c}| = \\sqrt{(40+y)^2 + 100^2}$, which depends on $", "ok": false, "finish_reason": "length", "completion_tokens": 4096, "error": ""}
+{"idx": 44, "level": 5, "subject": "Prealgebra", "gold": "1.25", "pred": "1.25", "ok": true, "finish_reason": "stop", "completion_tokens": 460, "error": ""}
+{"idx": 45, "level": 3, "subject": "Geometry", "gold": "2", "pred": "2", "ok": true, "finish_reason": "stop", "completion_tokens": 254, "error": ""}
+{"idx": 46, "level": 2, "subject": "Precalculus", "gold": "6", "pred": "6", "ok": true, "finish_reason": "stop", "completion_tokens": 1511, "error": ""}
+{"idx": 47, "level": 5, "subject": "Algebra", "gold": "5", "pred": "5", "ok": true, "finish_reason": "stop", "completion_tokens": 252, "error": ""}
+{"idx": 48, "level": 2, "subject": "Algebra", "gold": "\\frac{3}{2}", "pred": "\\frac{3}{2}", "ok": true, "finish_reason": "stop", "completion_tokens": 299, "error": ""}
+{"idx": 49, "level": 4, "subject": "Prealgebra", "gold": "83", "pred": "83", "ok": true, "finish_reason": "stop", "completion_tokens": 475, "error": ""}
+{"idx": 50, "level": 5, "subject": "Number Theory", "gold": "203", "pred": "203", "ok": true, "finish_reason": "stop", "completion_tokens": 995, "error": ""}
+{"idx": 51, "level": 2, "subject": "Intermediate Algebra", "gold": "x^5 - x^4 + x^3 - x^2 + x - 1", "pred": "x^5 - x^4 + x^3 - x^2 + x - 1", "ok": true, "finish_reason": "stop", "completion_tokens": 809, "error": ""}
+{"idx": 52, "level": 5, "subject": "Prealgebra", "gold": "12", "pred": "12", "ok": true, "finish_reason": "stop", "completion_tokens": 252, "error": ""}
+{"idx": 53, "level": 2, "subject": "Precalculus", "gold": "-\\frac{\\pi}{6}", "pred": "-\\frac{\\pi}{6}", "ok": true, "finish_reason": "stop", "completion_tokens": 418, "error": ""}
+{"idx": 54, "level": 2, "subject": "Prealgebra", "gold": "0.15", "pred": "0.15", "ok": true, "finish_reason": "stop", "completion_tokens": 370, "error": ""}
+{"idx": 55, "level": 4, "subject": "Algebra", "gold": "3", "pred": "3", "ok": true, "finish_reason": "stop", "completion_tokens": 554, "error": ""}
+{"idx": 56, "level": 3, "subject": "Algebra", "gold": "11", "pred": "11", "ok": true, "finish_reason": "stop", "completion_tokens": 518, "error": ""}
+{"idx": 57, "level": 2, "subject": "Intermediate Algebra", "gold": "16", "pred": "16", "ok": true, "finish_reason": "stop", "completion_tokens": 617, "error": ""}
+{"idx": 58, "level": 1, "subject": "Algebra", "gold": "9901", "pred": "9901", "ok": true, "finish_reason": "stop", "completion_tokens": 780, "error": ""}
+{"idx": 59, "level": 2, "subject": "Prealgebra", "gold": "5", "pred": "5", "ok": true, "finish_reason": "stop", "completion_tokens": 411, "error": ""}
+{"idx": 60, "level": 5, "subject": "Intermediate Algebra", "gold": "(6,31,-1)", "pred": "\\left(\\dfrac{903}{53},\\;\\dfrac{869}{53},\\;-\\dfrac{29}{53}\\right)", "ok": false, "finish_reason": "stop", "completion_tokens": 1124, "error": ""}
+{"idx": 61, "level": 3, "subject": "Intermediate Algebra", "gold": "-256", "pred": "-256", "ok": true, "finish_reason": "stop", "completion_tokens": 476, "error": ""}
+{"idx": 62, "level": 5, "subject": "Precalculus", "gold": "4", "pred": "4", "ok": true, "finish_reason": "stop", "completion_tokens": 703, "error": ""}
+{"idx": 63, "level": 5, "subject": "Intermediate Algebra", "gold": "10", "pred": "10", "ok": true, "finish_reason": "stop", "completion_tokens": 664, "error": ""}
+{"idx": 64, "level": 4, "subject": "Precalculus", "gold": "\\frac{35}{64}", "pred": "\\frac{35}{64}", "ok": true, "finish_reason": "stop", "completion_tokens": 1756, "error": ""}
+{"idx": 65, "level": 1, "subject": "Prealgebra", "gold": "1", "pred": "1", "ok": true, "finish_reason": "stop", "completion_tokens": 303, "error": ""}
+{"idx": 66, "level": 3, "subject": "Algebra", "gold": "x^3+3x-6", "pred": "x^3 + 3x - 6", "ok": true, "finish_reason": "stop", "completion_tokens": 225, "error": ""}
+{"idx": 67, "level": 4, "subject": "Prealgebra", "gold": "10", "pred": "10\\%", "ok": false, "finish_reason": "stop", "completion_tokens": 266, "error": ""}
+{"idx": 68, "level": 4, "subject": "Precalculus", "gold": "46", "pred": "136", "ok": false, "finish_reason": "stop", "completion_tokens": 988, "error": ""}
+{"idx": 69, "level": 4, "subject": "Intermediate Algebra", "gold": "-1", "pred": "-1", "ok": true, "finish_reason": "stop", "completion_tokens": 646, "error": ""}
+{"idx": 70, "level": 2, "subject": "Number Theory", "gold": "40_9", "pred": "40_9", "ok": true, "finish_reason": "stop", "completion_tokens": 422, "error": ""}
+{"idx": 71, "level": 4, "subject": "Number Theory", "gold": "2516_8", "pred": "2516_8", "ok": true, "finish_reason": "stop", "completion_tokens": 432, "error": ""}
+{"idx": 72, "level": 2, "subject": "Geometry", "gold": "3", "pred": "3", "ok": true, "finish_reason": "stop", "completion_tokens": 210, "error": ""}
+{"idx": 73, "level": 4, "subject": "Algebra", "gold": "\\frac{3\\sqrt{3}}{4}", "pred": "\\dfrac{3\\sqrt{3}}{4}", "ok": true, "finish_reason": "stop", "completion_tokens": 301, "error": ""}
+{"idx": 74, "level": 2, "subject": "Precalculus", "gold": "\\cot x", "pred": "\\cot x", "ok": true, "finish_reason": "stop", "completion_tokens": 506, "error": ""}
+{"idx": 75, "level": 4, "subject": "Counting & Probability", "gold": "\\frac{11}{36}", "pred": "\\frac{11}{36}", "ok": true, "finish_reason": "stop", "completion_tokens": 616, "error": ""}
+{"idx": 76, "level": 2, "subject": "Intermediate Algebra", "gold": "0", "pred": "0", "ok": true, "finish_reason": "stop", "completion_tokens": 205, "error": ""}
+{"idx": 77, "level": 1, "subject": "Algebra", "gold": "4", "pred": "4", "ok": true, "finish_reason": "stop", "completion_tokens": 297, "error": ""}
+{"idx": 78, "level": 4, "subject": "Intermediate Algebra", "gold": "(-2,1)", "pred": "(-2, 1)", "ok": true, "finish_reason": "stop", "completion_tokens": 709, "error": ""}
+{"idx": 79, "level": 1, "subject": "Prealgebra", "gold": "2", "pred": "2", "ok": true, "finish_reason": "stop", "completion_tokens": 269, "error": ""}
+{"idx": 80, "level": 5, "subject": "Intermediate Algebra", "gold": "501", "pred": "500", "ok": false, "finish_reason": "stop", "completion_tokens": 1220, "error": ""}
+{"idx": 81, "level": 3, "subject": "Algebra", "gold": "3", "pred": "3", "ok": true, "finish_reason": "stop", "completion_tokens": 426, "error": ""}
+{"idx": 82, "level": 5, "subject": "Algebra", "gold": "\\frac{3}{2}", "pred": "\\frac{3}{2}", "ok": true, "finish_reason": "stop", "completion_tokens": 808, "error": ""}
+{"idx": 83, "level": 2, "subject": "Intermediate Algebra", "gold": "2", "pred": "x = 2", "ok": false, "finish_reason": "stop", "completion_tokens": 600, "error": ""}
+{"idx": 84, "level": 4, "subject": "Algebra", "gold": "-1", "pred": "-1", "ok": true, "finish_reason": "stop", "completion_tokens": 579, "error": ""}
+{"idx": 85, "level": 4, "subject": "Geometry", "gold": "\\sqrt{5}", "pred": "\\sqrt{5}", "ok": true, "finish_reason": "stop", "completion_tokens": 450, "error": ""}
+{"idx": 86, "level": 1, "subject": "Prealgebra", "gold": "240", "pred": "240", "ok": true, "finish_reason": "stop", "completion_tokens": 363, "error": ""}
+{"idx": 87, "level": 1, "subject": "Algebra", "gold": "1", "pred": "1", "ok": true, "finish_reason": "stop", "completion_tokens": 353, "error": ""}
+{"idx": 88, "level": 5, "subject": "Algebra", "gold": "2", "pred": "3", "ok": false, "finish_reason": "stop", "completion_tokens": 1114, "error": ""}
+{"idx": 89, "level": 4, "subject": "Number Theory", "gold": "21", "pred": "21", "ok": true, "finish_reason": "stop", "completion_tokens": 394, "error": ""}
+{"idx": 90, "level": 3, "subject": "Prealgebra", "gold": "\\frac{3}{2}", "pred": "\\frac{3}{2}", "ok": true, "finish_reason": "stop", "completion_tokens": 357, "error": ""}
+{"idx": 91, "level": 3, "subject": "Algebra", "gold": "1", "pred": "1", "ok": true, "finish_reason": "stop", "completion_tokens": 398, "error": ""}
+{"idx": 92, "level": 4, "subject": "Counting & Probability", "gold": "\\frac{448}{15625}", "pred": "\\frac{448}{15625}", "ok": true, "finish_reason": "stop", "completion_tokens": 890, "error": ""}
+{"idx": 93, "level": 4, "subject": "Algebra", "gold": "33", "pred": "33", "ok": true, "finish_reason": "stop", "completion_tokens": 568, "error": ""}
+{"idx": 94, "level": 5, "subject": "Prealgebra", "gold": "80", "pred": "80", "ok": true, "finish_reason": "stop", "completion_tokens": 579, "error": ""}
+{"idx": 95, "level": 2, "subject": "Precalculus", "gold": "-4", "pred": "-4", "ok": true, "finish_reason": "stop", "completion_tokens": 652, "error": ""}
+{"idx": 96, "level": 5, "subject": "Intermediate Algebra", "gold": "1 \\pm \\sqrt{19}", "pred": "\\text{No real roots}", "ok": false, "finish_reason": "stop", "completion_tokens": 906, "error": ""}
+{"idx": 97, "level": 1, "subject": "Prealgebra", "gold": "\\text{east}", "pred": "East", "ok": true, "finish_reason": "stop", "completion_tokens": 421, "error": ""}
+{"idx": 98, "level": 2, "subject": "Prealgebra", "gold": "2k+2", "pred": "2k + 2", "ok": true, "finish_reason": "stop", "completion_tokens": 217, "error": ""}
+{"idx": 99, "level": 3, "subject": "Precalculus", "gold": "\\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}", "pred": "\\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}", "ok": true, "finish_reason": "stop", "completion_tokens": 1174, "error": ""}
+{"idx": 100, "level": 5, "subject": "Geometry", "gold": "145^\\circ", "pred": "70", "ok": false, "finish_reason": "stop", "completion_tokens": 1318, "error": ""}
+{"idx": 101, "level": 5, "subject": "Intermediate Algebra", "gold": "850", "pred": "850", "ok": true, "finish_reason": "stop", "completion_tokens": 1007, "error": ""}
+{"idx": 102, "level": 1, "subject": "Intermediate Algebra", "gold": "(a+5)(b+2)", "pred": "(a+5)(b+2)", "ok": true, "finish_reason": "stop", "completion_tokens": 276, "error": ""}
+{"idx": 103, "level": 5, "subject": "Intermediate Algebra", "gold": "(3,4]", "pred": "\\dfrac{3}{4} < \\lambda \\le 4", "ok": false, "finish_reason": "stop", "completion_tokens": 1005, "error": ""}
+{"idx": 104, "level": 4, "subject": "Intermediate Algebra", "gold": "40", "pred": "If $a = \\sqrt{41}$: $b = 10/\\sqrt{41}$, so $(\\sqrt{41} + \\frac{10}{\\sqrt{41}})^2 = 41", "ok": false, "finish_reason": "length", "completion_tokens": 4096, "error": ""}
+{"idx": 105, "level": 3, "subject": "Prealgebra", "gold": "29", "pred": "29", "ok": true, "finish_reason": "stop", "completion_tokens": 232, "error": ""}
+{"idx": 106, "level": 2, "subject": "Intermediate Algebra", "gold": "\\frac43", "pred": "\\frac{4}{3}", "ok": true, "finish_reason": "stop", "completion_tokens": 626, "error": ""}
+{"idx": 107, "level": 2, "subject": "Number Theory", "gold": "9", "pred": "9", "ok": true, "finish_reason": "stop", "completion_tokens": 728, "error": ""}
+{"idx": 108, "level": 3, "subject": "Intermediate Algebra", "gold": "2", "pred": "2", "ok": true, "finish_reason": "stop", "completion_tokens": 719, "error": ""}
+{"idx": 109, "level": 5, "subject": "Precalculus", "gold": "120^\\circ", "pred": "120", "ok": true, "finish_reason": "stop", "completion_tokens": 705, "error": ""}
+{"idx": 110, "level": 4, "subject": "Intermediate Algebra", "gold": "504", "pred": "Let's check the sequence $x_k = c \\cdot F_{2k+2}$?", "ok": false, "finish_reason": "length", "completion_tokens": 4096, "error": ""}
+{"idx": 111, "level": 3, "subject": "Counting & Probability", "gold": "210", "pred": "210", "ok": true, "finish_reason": "stop", "completion_tokens": 613, "error": ""}
+{"idx": 112, "level": 4, "subject": "Algebra", "gold": "13", "pred": "13", "ok": true, "finish_reason": "stop", "completion_tokens": 468, "error": ""}
+{"idx": 113, "level": 2, "subject": "Algebra", "gold": "8000", "pred": "8000", "ok": true, "finish_reason": "stop", "completion_tokens": 208, "error": ""}
+{"idx": 114, "level": 3, "subject": "Intermediate Algebra", "gold": "-5", "pred": "-5", "ok": true, "finish_reason": "stop", "completion_tokens": 834, "error": ""}
+{"idx": 115, "level": 2, "subject": "Counting & Probability", "gold": "1260", "pred": "1260", "ok": true, "finish_reason": "stop", "completion_tokens": 546, "error": ""}
+{"idx": 116, "level": 2, "subject": "Algebra", "gold": "2", "pred": "x = 2", "ok": false, "finish_reason": "stop", "completion_tokens": 173, "error": ""}
+{"idx": 117, "level": 2, "subject": "Algebra", "gold": "3", "pred": "3", "ok": true, "finish_reason": "stop", "completion_tokens": 254, "error": ""}
+{"idx": 118, "level": 5, "subject": "Intermediate Algebra", "gold": "81", "pred": "81", "ok": true, "finish_reason": "stop", "completion_tokens": 1271, "error": ""}
+{"idx": 119, "level": 3, "subject": "Prealgebra", "gold": "-9", "pred": "-9", "ok": true, "finish_reason": "stop", "completion_tokens": 3150, "error": ""}
+{"idx": 120, "level": 2, "subject": "Intermediate Algebra", "gold": "\\text{even}", "pred": "even", "ok": true, "finish_reason": "stop", "completion_tokens": 887, "error": ""}
+{"idx": 121, "level": 2, "subject": "Prealgebra", "gold": "6", "pred": "6", "ok": true, "finish_reason": "stop", "completion_tokens": 357, "error": ""}
+{"idx": 122, "level": 3, "subject": "Algebra", "gold": "9", "pred": "9", "ok": true, "finish_reason": "stop", "completion_tokens": 400, "error": ""}
+{"idx": 123, "level": 4, "subject": "Geometry", "gold": "8", "pred": "8", "ok": true, "finish_reason": "stop", "completion_tokens": 579, "error": ""}
+{"idx": 124, "level": 4, "subject": "Algebra", "gold": "\\frac{11}{2}", "pred": "\\dfrac{11}{2}", "ok": true, "finish_reason": "stop", "completion_tokens": 281, "error": ""}
+{"idx": 125, "level": 4, "subject": "Algebra", "gold": "-3", "pred": "-3", "ok": true, "finish_reason": "stop", "completion_tokens": 214, "error": ""}
+{"idx": 126, "level": 4, "subject": "Intermediate Algebra", "gold": "1+274i", "pred": "\\frac{18769+2i}{18497}", "ok": false, "finish_reason": "stop", "completion_tokens": 3031, "error": ""}
+{"idx": 127, "level": 3, "subject": "Number Theory", "gold": "4210_{5}", "pred": "4210_5", "ok": false, "finish_reason": "stop", "completion_tokens": 585, "error": ""}
+{"idx": 128, "level": 3, "subject": "Algebra", "gold": "36", "pred": "36", "ok": true, "finish_reason": "stop", "completion_tokens": 714, "error": ""}
+{"idx": 129, "level": 5, "subject": "Geometry", "gold": "\\frac{3840}{289}", "pred": "\\dfrac{3840}{289}", "ok": true, "finish_reason": "stop", "completion_tokens": 566, "error": ""}
+{"idx": 130, "level": 4, "subject": "Number Theory", "gold": "13", "pred": "13", "ok": true, "finish_reason": "stop", "completion_tokens": 955, "error": ""}
+{"idx": 131, "level": 4, "subject": "Algebra", "gold": "8", "pred": "8", "ok": true, "finish_reason": "stop", "completion_tokens": 821, "error": ""}
+{"idx": 132, "level": 3, "subject": "Prealgebra", "gold": "4", "pred": "4", "ok": true, "finish_reason": "stop", "completion_tokens": 480, "error": ""}
+{"idx": 133, "level": 3, "subject": "Prealgebra", "gold": "120", "pred": "120", "ok": true, "finish_reason": "stop", "completion_tokens": 395, "error": ""}
+{"idx": 134, "level": 4, "subject": "Intermediate Algebra", "gold": "16", "pred": "16", "ok": true, "finish_reason": "stop", "completion_tokens": 345, "error": ""}
+{"idx": 135, "level": 5, "subject": "Prealgebra", "gold": "9", "pred": "9", "ok": true, "finish_reason": "stop", "completion_tokens": 666, "error": ""}
+{"idx": 136, "level": 5, "subject": "Intermediate Algebra", "gold": "64", "pred": "64", "ok": true, "finish_reason": "stop", "completion_tokens": 418, "error": ""}
+{"idx": 137, "level": 4, "subject": "Number Theory", "gold": "204_5", "pred": "204_5", "ok": true, "finish_reason": "stop", "completion_tokens": 397, "error": ""}
+{"idx": 138, "level": 4, "subject": "Counting & Probability", "gold": "\\frac{1}{3}", "pred": "\\frac{1}{6}", "ok": false, "finish_reason": "stop", "completion_tokens": 752, "error": ""}
+{"idx": 139, "level": 3, "subject": "Intermediate Algebra", "gold": "1", "pred": "1", "ok": true, "finish_reason": "stop", "completion_tokens": 918, "error": ""}
+{"idx": 140, "level": 4, "subject": "Number Theory", "gold": "13", "pred": "13", "ok": true, "finish_reason": "stop", "completion_tokens": 419, "error": ""}
+{"idx": 141, "level": 1, "subject": "Number Theory", "gold": "2", "pred": "2", "ok": true, "finish_reason": "stop", "completion_tokens": 488, "error": ""}
+{"idx": 142, "level": 5, "subject": "Counting & Probability", "gold": "28800", "pred": "28800", "ok": true, "finish_reason": "stop", "completion_tokens": 679, "error": ""}
+{"idx": 143, "level": 3, "subject": "Precalculus", "gold": "3 \\sqrt{5}", "pred": "3\\sqrt{5}", "ok": true, "finish_reason": "stop", "completion_tokens": 929, "error": ""}
+{"idx": 144, "level": 1, "subject": "Precalculus", "gold": "(15,-29)", "pred": "(15, -29)", "ok": true, "finish_reason": "stop", "completion_tokens": 334, "error": ""}
+{"idx": 145, "level": 5, "subject": "Intermediate Algebra", "gold": "-2", "pred": "-2", "ok": true, "finish_reason": "stop", "completion_tokens": 2504, "error": ""}
+{"idx": 146, "level": 3, "subject": "Algebra", "gold": "\\frac{\\sqrt{3}}{3}", "pred": "\\frac{\\sqrt{3}}{3}", "ok": true, "finish_reason": "stop", "completion_tokens": 374, "error": ""}
+{"idx": 147, "level": 5, "subject": "Intermediate Algebra", "gold": "16", "pred": "16", "ok": true, "finish_reason": "stop", "completion_tokens": 2135, "error": ""}
+{"idx": 148, "level": 1, "subject": "Algebra", "gold": "11", "pred": "11", "ok": true, "finish_reason": "stop", "completion_tokens": 338, "error": ""}
+{"idx": 149, "level": 2, "subject": "Number Theory", "gold": "49", "pred": "49", "ok": true, "finish_reason": "stop", "completion_tokens": 950, "error": ""}
+{"idx": 150, "level": 5, "subject": "Intermediate Algebra", "gold": "1", "pred": "3", "ok": false, "finish_reason": "stop", "completion_tokens": 551, "error": ""}
+{"idx": 151, "level": 5, "subject": "Precalculus", "gold": "144", "pred": "144", "ok": true, "finish_reason": "stop", "completion_tokens": 692, "error": ""}
+{"idx": 152, "level": 5, "subject": "Geometry", "gold": "8", "pred": "8", "ok": true, "finish_reason": "stop", "completion_tokens": 699, "error": ""}
+{"idx": 153, "level": 4, "subject": "Counting & Probability", "gold": "\\frac{2}{21}", "pred": "\\frac{2}{21}", "ok": true, "finish_reason": "stop", "completion_tokens": 820, "error": ""}
+{"idx": 154, "level": 5, "subject": "Geometry", "gold": "2\\sqrt{113}", "pred": "2\\sqrt{106}", "ok": false, "finish_reason": "stop", "completion_tokens": 1013, "error": ""}
+{"idx": 155, "level": 4, "subject": "Counting & Probability", "gold": "\\frac{1}{4}", "pred": "\\dfrac{1}{4}", "ok": true, "finish_reason": "stop", "completion_tokens": 410, "error": ""}
+{"idx": 156, "level": 3, "subject": "Precalculus", "gold": "30^\\circ", "pred": "30", "ok": true, "finish_reason": "stop", "completion_tokens": 692, "error": ""}
+{"idx": 157, "level": 2, "subject": "Intermediate Algebra", "gold": "\\frac65", "pred": "\\dfrac{6}{5}", "ok": true, "finish_reason": "stop", "completion_tokens": 358, "error": ""}
+{"idx": 158, "level": 4, "subject": "Algebra", "gold": "2107", "pred": "2107", "ok": true, "finish_reason": "stop", "completion_tokens": 579, "error": ""}
+{"idx": 159, "level": 4, "subject": "Algebra", "gold": "3.21", "pred": "3.21", "ok": true, "finish_reason": "stop", "completion_tokens": 279, "error": ""}
+{"idx": 160, "level": 2, "subject": "Number Theory", "gold": "18", "pred": "18", "ok": true, "finish_reason": "stop", "completion_tokens": 565, "error": ""}
+{"idx": 161, "level": 2, "subject": "Algebra", "gold": "6", "pred": "6", "ok": true, "finish_reason": "stop", "completion_tokens": 297, "error": ""}
+{"idx": 162, "level": 5, "subject": "Prealgebra", "gold": "\\dfrac{17}{50}", "pred": "\\frac{17}{50}", "ok": true, "finish_reason": "stop", "completion_tokens": 672, "error": ""}
+{"idx": 163, "level": 5, "subject": "Algebra", "gold": "-\\frac{35}{9}", "pred": "-\\dfrac{35}{9}", "ok": true, "finish_reason": "stop", "completion_tokens": 586, "error": ""}
+{"idx": 164, "level": 2, "subject": "Precalculus", "gold": "-\\sqrt{3}", "pred": "-\\sqrt{3}", "ok": true, "finish_reason": "stop", "completion_tokens": 606, "error": ""}
+{"idx": 165, "level": 4, "subject": "Prealgebra", "gold": "\\frac{4}{9}", "pred": "\\frac{4}{9}", "ok": true, "finish_reason": "stop", "completion_tokens": 328, "error": ""}
+{"idx": 166, "level": 5, "subject": "Prealgebra", "gold": "\\frac{270}7\\text{ degrees}", "pred": "$\\frac{585}{7}$ degrees", "ok": false, "finish_reason": "length", "completion_tokens": 4096, "error": ""}
+{"idx": 167, "level": 1, "subject": "Algebra", "gold": "65", "pred": "65", "ok": true, "finish_reason": "stop", "completion_tokens": 235, "error": ""}
+{"idx": 168, "level": 5, "subject": "Counting & Probability", "gold": "19", "pred": "19", "ok": true, "finish_reason": "stop", "completion_tokens": 582, "error": ""}
+{"idx": 169, "level": 2, "subject": "Geometry", "gold": "12", "pred": "12", "ok": true, "finish_reason": "stop", "completion_tokens": 482, "error": ""}
+{"idx": 170, "level": 5, "subject": "Algebra", "gold": "1736", "pred": "1736", "ok": true, "finish_reason": "stop", "completion_tokens": 1511, "error": ""}
+{"idx": 171, "level": 1, "subject": "Prealgebra", "gold": "\\frac{13}{15}", "pred": "\\frac{13}{15}", "ok": true, "finish_reason": "stop", "completion_tokens": 384, "error": ""}
+{"idx": 172, "level": 1, "subject": "Algebra", "gold": "350", "pred": "350", "ok": true, "finish_reason": "stop", "completion_tokens": 518, "error": ""}
+{"idx": 173, "level": 5, "subject": "Algebra", "gold": "4", "pred": "4", "ok": true, "finish_reason": "stop", "completion_tokens": 643, "error": ""}
+{"idx": 174, "level": 3, "subject": "Algebra", "gold": "2", "pred": "2", "ok": true, "finish_reason": "stop", "completion_tokens": 532, "error": ""}
+{"idx": 175, "level": 2, "subject": "Intermediate Algebra", "gold": "3", "pred": "3", "ok": true, "finish_reason": "stop", "completion_tokens": 809, "error": ""}
+{"idx": 176, "level": 3, "subject": "Number Theory", "gold": ".0000672", "pred": "0.00000672", "ok": false, "finish_reason": "stop", "completion_tokens": 1130, "error": ""}
+{"idx": 177, "level": 3, "subject": "Geometry", "gold": "30^\\circ", "pred": "30", "ok": true, "finish_reason": "stop", "completion_tokens": 1329, "error": ""}
+{"idx": 178, "level": 2, "subject": "Prealgebra", "gold": "60", "pred": "60", "ok": true, "finish_reason": "stop", "completion_tokens": 670, "error": ""}
+{"idx": 179, "level": 4, "subject": "Precalculus", "gold": "5x - 7y + 11z + 4 = 0", "pred": "5x - 7y + 11z + 4 = 0", "ok": true, "finish_reason": "stop", "completion_tokens": 642, "error": ""}
+{"idx": 180, "level": 3, "subject": "Prealgebra", "gold": "3", "pred": "3", "ok": true, "finish_reason": "stop", "completion_tokens": 241, "error": ""}
+{"idx": 181, "level": 3, "subject": "Algebra", "gold": "\\frac{\\sqrt{3}}{3}", "pred": "\\dfrac{\\sqrt{3}}{3}", "ok": true, "finish_reason": "stop", "completion_tokens": 425, "error": ""}
+{"idx": 182, "level": 2, "subject": "Prealgebra", "gold": "1251", "pred": "1251", "ok": true, "finish_reason": "stop", "completion_tokens": 473, "error": ""}
+{"idx": 183, "level": 4, "subject": "Algebra", "gold": "23", "pred": "23", "ok": true, "finish_reason": "stop", "completion_tokens": 394, "error": ""}
+{"idx": 184, "level": 5, "subject": "Intermediate Algebra", "gold": "(2,\\infty)", "pred": "(2, \\infty)", "ok": true, "finish_reason": "stop", "completion_tokens": 1342, "error": ""}
+{"idx": 185, "level": 1, "subject": "Algebra", "gold": "1", "pred": "1", "ok": true, "finish_reason": "stop", "completion_tokens": 200, "error": ""}
+{"idx": 186, "level": 4, "subject": "Number Theory", "gold": "7", "pred": "7", "ok": true, "finish_reason": "stop", "completion_tokens": 808, "error": ""}
+{"idx": 187, "level": 1, "subject": "Algebra", "gold": "7", "pred": "7", "ok": true, "finish_reason": "stop", "completion_tokens": 423, "error": ""}
+{"idx": 188, "level": 5, "subject": "Algebra", "gold": "6", "pred": "6", "ok": true, "finish_reason": "stop", "completion_tokens": 535, "error": ""}
+{"idx": 189, "level": 5, "subject": "Geometry", "gold": "160", "pred": "160", "ok": true, "finish_reason": "stop", "completion_tokens": 2998, "error": ""}
+{"idx": 190, "level": 5, "subject": "Counting & Probability", "gold": "\\frac{13}{18}", "pred": "\\frac{13}{18}", "ok": true, "finish_reason": "stop", "completion_tokens": 491, "error": ""}
+{"idx": 191, "level": 2, "subject": "Algebra", "gold": "0", "pred": "0", "ok": true, "finish_reason": "stop", "completion_tokens": 227, "error": ""}
+{"idx": 192, "level": 3, "subject": "Geometry", "gold": "30", "pred": "30", "ok": true, "finish_reason": "stop", "completion_tokens": 824, "error": ""}
+{"idx": 193, "level": 3, "subject": "Intermediate Algebra", "gold": "4", "pred": "4", "ok": true, "finish_reason": "stop", "completion_tokens": 631, "error": ""}
+{"idx": 194, "level": 5, "subject": "Intermediate Algebra", "gold": "\\frac{1}{4}", "pred": "\\frac{1}{4}", "ok": true, "finish_reason": "stop", "completion_tokens": 1429, "error": ""}
+{"idx": 195, "level": 4, "subject": "Intermediate Algebra", "gold": "24", "pred": "24", "ok": true, "finish_reason": "stop", "completion_tokens": 703, "error": ""}
+{"idx": 196, "level": 1, "subject": "Algebra", "gold": "1600", "pred": "1600", "ok": true, "finish_reason": "stop", "completion_tokens": 193, "error": ""}
+{"idx": 197, "level": 5, "subject": "Number Theory", "gold": "6", "pred": "12", "ok": false, "finish_reason": "stop", "completion_tokens": 1059, "error": ""}
+{"idx": 198, "level": 3, "subject": "Counting & Probability", "gold": "10,\\!080", "pred": "10080", "ok": true, "finish_reason": "stop", "completion_tokens": 474, "error": ""}
+{"idx": 199, "level": 2, "subject": "Prealgebra", "gold": "17", "pred": "17", "ok": true, "finish_reason": "stop", "completion_tokens": 358, "error": ""}
+{"idx": 200, "level": 4, "subject": "Prealgebra", "gold": "40", "pred": "40", "ok": true, "finish_reason": "stop", "completion_tokens": 780, "error": ""}
+{"idx": 201, "level": 4, "subject": "Number Theory", "gold": "66", "pred": "66", "ok": true, "finish_reason": "stop", "completion_tokens": 461, "error": ""}
+{"idx": 202, "level": 5, "subject": "Algebra", "gold": "\\frac{2}{3}", "pred": "\\frac{2}{3}", "ok": true, "finish_reason": "stop", "completion_tokens": 841, "error": ""}
+{"idx": 203, "level": 3, "subject": "Intermediate Algebra", "gold": "12", "pred": "12", "ok": true, "finish_reason": "stop", "completion_tokens": 631, "error": ""}
+{"idx": 204, "level": 5, "subject": "Intermediate Algebra", "gold": "0", "pred": "\\frac{4\\sqrt{3}}{9}", "ok": false, "finish_reason": "stop", "completion_tokens": 2849, "error": ""}
+{"idx": 205, "level": 3, "subject": "Precalculus", "gold": "\\begin{pmatrix} -2 \\\\ -14 \\\\ -7 \\end{pmatrix}", "pred": "\\begin{pmatrix} -2 \\\\ -14 \\\\ -7 \\end{pmatrix}", "ok": true, "finish_reason": "stop", "completion_tokens": 501, "error": ""}
+{"idx": 206, "level": 2, "subject": "Precalculus", "gold": "\\left( \\frac{3}{2}, -13 \\right)", "pred": "\\left(\\frac{3}{2},\\,-13\\right)", "ok": true, "finish_reason": "stop", "completion_tokens": 412, "error": ""}
+{"idx": 207, "level": 2, "subject": "Counting & Probability", "gold": "28", "pred": "28", "ok": true, "finish_reason": "stop", "completion_tokens": 461, "error": ""}
+{"idx": 208, "level": 3, "subject": "Number Theory", "gold": "1", "pred": "1", "ok": true, "finish_reason": "stop", "completion_tokens": 469, "error": ""}
+{"idx": 209, "level": 2, "subject": "Number Theory", "gold": "16", "pred": "16", "ok": true, "finish_reason": "stop", "completion_tokens": 298, "error": ""}
+{"idx": 210, "level": 4, "subject": "Prealgebra", "gold": "10", "pred": "6", "ok": false, "finish_reason": "stop", "completion_tokens": 666, "error": ""}
+{"idx": 211, "level": 2, "subject": "Prealgebra", "gold": "5", "pred": "5", "ok": true, "finish_reason": "stop", "completion_tokens": 152, "error": ""}
+{"idx": 212, "level": 3, "subject": "Algebra", "gold": "56", "pred": "56", "ok": true, "finish_reason": "stop", "completion_tokens": 241, "error": ""}
+{"idx": 213, "level": 4, "subject": "Intermediate Algebra", "gold": "2", "pred": "2", "ok": true, "finish_reason": "stop", "completion_tokens": 1269, "error": ""}
+{"idx": 214, "level": 5, "subject": "Counting & Probability", "gold": "110", "pred": "110", "ok": true, "finish_reason": "stop", "completion_tokens": 599, "error": ""}
+{"idx": 215, "level": 4, "subject": "Algebra", "gold": "2", "pred": "2", "ok": true, "finish_reason": "stop", "completion_tokens": 310, "error": ""}
+{"idx": 216, "level": 4, "subject": "Prealgebra", "gold": "6", "pred": "6", "ok": true, "finish_reason": "stop", "completion_tokens": 532, "error": ""}
+{"idx": 217, "level": 4, "subject": "Number Theory", "gold": "11,\\! 111,\\! 111,\\! 100", "pred": "11111111100", "ok": false, "finish_reason": "stop", "completion_tokens": 905, "error": ""}
+{"idx": 218, "level": 2, "subject": "Algebra", "gold": "(-1,6)", "pred": "(-1, 6)", "ok": true, "finish_reason": "stop", "completion_tokens": 287, "error": ""}
+{"idx": 219, "level": 4, "subject": "Counting & Probability", "gold": "\\frac{1}{2}", "pred": "\\dfrac{5}{9}", "ok": false, "finish_reason": "stop", "completion_tokens": 1148, "error": ""}
+{"idx": 220, "level": 5, "subject": "Prealgebra", "gold": "\\frac{16}{27}", "pred": "\\frac{16}{27}", "ok": true, "finish_reason": "stop", "completion_tokens": 601, "error": ""}
+{"idx": 221, "level": 3, "subject": "Number Theory", "gold": "900", "pred": "900", "ok": true, "finish_reason": "stop", "completion_tokens": 277, "error": ""}
+{"idx": 222, "level": 4, "subject": "Geometry", "gold": "54", "pred": "18", "ok": false, "finish_reason": "stop", "completion_tokens": 769, "error": ""}
+{"idx": 223, "level": 3, "subject": "Number Theory", "gold": "14", "pred": "14", "ok": true, "finish_reason": "stop", "completion_tokens": 647, "error": ""}
+{"idx": 224, "level": 4, "subject": "Precalculus", "gold": "\\frac{9}{256}", "pred": "\\frac{9}{256}", "ok": true, "finish_reason": "stop", "completion_tokens": 2309, "error": ""}
+{"idx": 225, "level": 3, "subject": "Algebra", "gold": "11", "pred": "11", "ok": true, "finish_reason": "stop", "completion_tokens": 379, "error": ""}
+{"idx": 226, "level": 3, "subject": "Counting & Probability", "gold": "3", "pred": "3", "ok": true, "finish_reason": "stop", "completion_tokens": 625, "error": ""}
+{"idx": 227, "level": 3, "subject": "Precalculus", "gold": "\\text{(C)}", "pred": "C", "ok": true, "finish_reason": "stop", "completion_tokens": 587, "error": ""}
+{"idx": 228, "level": 4, "subject": "Precalculus", "gold": "288 \\pi", "pred": "288\\pi", "ok": true, "finish_reason": "stop", "completion_tokens": 1232, "error": ""}
+{"idx": 229, "level": 4, "subject": "Prealgebra", "gold": "90", "pred": "90", "ok": true, "finish_reason": "stop", "completion_tokens": 327, "error": ""}
+{"idx": 230, "level": 4, "subject": "Intermediate Algebra", "gold": "\\frac{16}{5}", "pred": "\\frac{4}{5}", "ok": false, "finish_reason": "stop", "completion_tokens": 674, "error": ""}
+{"idx": 231, "level": 4, "subject": "Algebra", "gold": "10", "pred": "10", "ok": true, "finish_reason": "stop", "completion_tokens": 523, "error": ""}
+{"idx": 232, "level": 5, "subject": "Intermediate Algebra", "gold": "\\frac{1997}{2}", "pred": "999", "ok": false, "finish_reason": "stop", "completion_tokens": 1717, "error": ""}
+{"idx": 233, "level": 2, "subject": "Precalculus", "gold": "30^\\circ", "pred": "30", "ok": true, "finish_reason": "stop", "completion_tokens": 721, "error": ""}
+{"idx": 234, "level": 3, "subject": "Intermediate Algebra", "gold": "34", "pred": "34", "ok": true, "finish_reason": "stop", "completion_tokens": 372, "error": ""}
+{"idx": 235, "level": 4, "subject": "Prealgebra", "gold": "\\frac 59", "pred": "\\dfrac{5}{9}", "ok": true, "finish_reason": "stop", "completion_tokens": 209, "error": ""}
+{"idx": 236, "level": 4, "subject": "Precalculus", "gold": "12", "pred": "\\frac{3}{\\sin^4 20^\\circ}", "ok": false, "finish_reason": "stop", "completion_tokens": 2328, "error": ""}
+{"idx": 237, "level": 1, "subject": "Intermediate Algebra", "gold": "22", "pred": "22", "ok": true, "finish_reason": "stop", "completion_tokens": 388, "error": ""}
+{"idx": 238, "level": 5, "subject": "Algebra", "gold": "-4", "pred": "-4", "ok": true, "finish_reason": "stop", "completion_tokens": 342, "error": ""}
+{"idx": 239, "level": 5, "subject": "Geometry", "gold": "16", "pred": "16", "ok": true, "finish_reason": "stop", "completion_tokens": 799, "error": ""}
+{"idx": 240, "level": 4, "subject": "Prealgebra", "gold": "116", "pred": "128", "ok": false, "finish_reason": "stop", "completion_tokens": 561, "error": ""}
+{"idx": 241, "level": 5, "subject": "Algebra", "gold": "17", "pred": "17", "ok": true, "finish_reason": "stop", "completion_tokens": 801, "error": ""}
+{"idx": 242, "level": 5, "subject": "Algebra", "gold": "\\$32,\\!348", "pred": "32348", "ok": true, "finish_reason": "stop", "completion_tokens": 435, "error": ""}
+{"idx": 243, "level": 2, "subject": "Geometry", "gold": "3", "pred": "3", "ok": true, "finish_reason": "stop", "completion_tokens": 319, "error": ""}
+{"idx": 244, "level": 5, "subject": "Prealgebra", "gold": "8", "pred": "8", "ok": true, "finish_reason": "stop", "completion_tokens": 401, "error": ""}
+{"idx": 245, "level": 4, "subject": "Intermediate Algebra", "gold": "-13x+3", "pred": "-11x+5", "ok": false, "finish_reason": "stop", "completion_tokens": 1183, "error": ""}
+{"idx": 246, "level": 2, "subject": "Algebra", "gold": "8", "pred": "8", "ok": true, "finish_reason": "stop", "completion_tokens": 388, "error": ""}
+{"idx": 247, "level": 3, "subject": "Intermediate Algebra", "gold": "\\frac{10}{11}", "pred": "\\dfrac{10}{11}", "ok": true, "finish_reason": "stop", "completion_tokens": 356, "error": ""}
+{"idx": 248, "level": 4, "subject": "Precalculus", "gold": "\\begin{pmatrix} -1 & 0 \\\\ 0 & -1 \\end{pmatrix}", "pred": "- $a_{14} = -15679 - 5(-3024) = -15679 + 15120 = -55", "ok": false, "finish_reason": "length", "completion_tokens": 4096, "error": ""}
+{"idx": 249, "level": 4, "subject": "Number Theory", "gold": "17", "pred": "17", "ok": true, "finish_reason": "stop", "completion_tokens": 843, "error": ""}
+{"idx": 250, "level": 4, "subject": "Algebra", "gold": "13", "pred": "13", "ok": true, "finish_reason": "stop", "completion_tokens": 314, "error": ""}
+{"idx": 251, "level": 5, "subject": "Counting & Probability", "gold": "540", "pred": "540", "ok": true, "finish_reason": "stop", "completion_tokens": 609, "error": ""}
+{"idx": 252, "level": 5, "subject": "Algebra", "gold": "81", "pred": "81", "ok": true, "finish_reason": "stop", "completion_tokens": 826, "error": ""}
+{"idx": 253, "level": 3, "subject": "Prealgebra", "gold": "\\frac{1}{8}", "pred": "\\frac{1}{8}", "ok": true, "finish_reason": "stop", "completion_tokens": 380, "error": ""}
+{"idx": 254, "level": 5, "subject": "Counting & Probability", "gold": "28", "pred": "28", "ok": true, "finish_reason": "stop", "completion_tokens": 450, "error": ""}
+{"idx": 255, "level": 2, "subject": "Precalculus", "gold": "\\text{(E)}", "pred": "E", "ok": true, "finish_reason": "stop", "completion_tokens": 523, "error": ""}
+{"idx": 256, "level": 3, "subject": "Prealgebra", "gold": "\\frac{8}{21}", "pred": "\\dfrac{8}{21}", "ok": true, "finish_reason": "stop", "completion_tokens": 311, "error": ""}
+{"idx": 257, "level": 4, "subject": "Geometry", "gold": "864 \\mbox{ inches}^2", "pred": "864", "ok": false, "finish_reason": "stop", "completion_tokens": 646, "error": ""}
+{"idx": 258, "level": 3, "subject": "Algebra", "gold": "16", "pred": "16", "ok": true, "finish_reason": "stop", "completion_tokens": 725, "error": ""}
+{"idx": 259, "level": 1, "subject": "Intermediate Algebra", "gold": "22", "pred": "22", "ok": true, "finish_reason": "stop", "completion_tokens": 320, "error": ""}
+{"idx": 260, "level": 3, "subject": "Precalculus", "gold": "120^\\circ", "pred": "120", "ok": true, "finish_reason": "stop", "completion_tokens": 423, "error": ""}
+{"idx": 261, "level": 3, "subject": "Geometry", "gold": "76^\\circ", "pred": "76", "ok": true, "finish_reason": "stop", "completion_tokens": 439, "error": ""}
+{"idx": 262, "level": 1, "subject": "Prealgebra", "gold": "4", "pred": "4", "ok": true, "finish_reason": "stop", "completion_tokens": 129, "error": ""}
+{"idx": 263, "level": 4, "subject": "Geometry", "gold": "15", "pred": "15", "ok": true, "finish_reason": "stop", "completion_tokens": 416, "error": ""}
+{"idx": 264, "level": 5, "subject": "Geometry", "gold": "1\\frac{4}{5}", "pred": "not an integer", "ok": false, "finish_reason": "length", "completion_tokens": 4096, "error": ""}
+{"idx": 265, "level": 2, "subject": "Algebra", "gold": "4005", "pred": "4005", "ok": true, "finish_reason": "stop", "completion_tokens": 455, "error": ""}
+{"idx": 266, "level": 3, "subject": "Prealgebra", "gold": "\\dfrac{33}{100}", "pred": "\\frac{33}{100}", "ok": true, "finish_reason": "stop", "completion_tokens": 515, "error": ""}
+{"idx": 267, "level": 1, "subject": "Geometry", "gold": "180^\\circ", "pred": "180", "ok": true, "finish_reason": "stop", "completion_tokens": 612, "error": ""}
+{"idx": 268, "level": 1, "subject": "Number Theory", "gold": "1", "pred": "1", "ok": true, "finish_reason": "stop", "completion_tokens": 419, "error": ""}
+{"idx": 269, "level": 3, "subject": "Counting & Probability", "gold": "6", "pred": "6", "ok": true, "finish_reason": "stop", "completion_tokens": 655, "error": ""}
+{"idx": 270, "level": 1, "subject": "Algebra", "gold": "10", "pred": "10", "ok": true, "finish_reason": "stop", "completion_tokens": 382, "error": ""}
+{"idx": 271, "level": 4, "subject": "Number Theory", "gold": "333", "pred": "333", "ok": true, "finish_reason": "stop", "completion_tokens": 795, "error": ""}
+{"idx": 272, "level": 4, "subject": "Number Theory", "gold": "1030", "pred": "1030", "ok": true, "finish_reason": "stop", "completion_tokens": 679, "error": ""}
+{"idx": 273, "level": 4, "subject": "Prealgebra", "gold": "1250", "pred": "1250", "ok": true, "finish_reason": "stop", "completion_tokens": 672, "error": ""}
+{"idx": 274, "level": 5, "subject": "Geometry", "gold": "18+2\\pi", "pred": "18 + 2\\pi", "ok": true, "finish_reason": "stop", "completion_tokens": 586, "error": ""}
+{"idx": 275, "level": 2, "subject": "Algebra", "gold": "7", "pred": "7", "ok": true, "finish_reason": "stop", "completion_tokens": 108, "error": ""}
+{"idx": 276, "level": 5, "subject": "Algebra", "gold": "11", "pred": "11", "ok": true, "finish_reason": "stop", "completion_tokens": 620, "error": ""}
+{"idx": 277, "level": 4, "subject": "Prealgebra", "gold": "\\sqrt{53}", "pred": "\\sqrt{53}", "ok": true, "finish_reason": "stop", "completion_tokens": 342, "error": ""}
+{"idx": 278, "level": 3, "subject": "Number Theory", "gold": "255", "pred": "255", "ok": true, "finish_reason": "stop", "completion_tokens": 650, "error": ""}
+{"idx": 279, "level": 5, "subject": "Prealgebra", "gold": "7\\pi", "pred": "7\\pi", "ok": true, "finish_reason": "stop", "completion_tokens": 307, "error": ""}
+{"idx": 280, "level": 4, "subject": "Number Theory", "gold": "8", "pred": "8", "ok": true, "finish_reason": "stop", "completion_tokens": 553, "error": ""}
+{"idx": 281, "level": 4, "subject": "Prealgebra", "gold": "36^\\circ", "pred": "36", "ok": true, "finish_reason": "stop", "completion_tokens": 438, "error": ""}
+{"idx": 282, "level": 4, "subject": "Algebra", "gold": "129", "pred": "129", "ok": true, "finish_reason": "stop", "completion_tokens": 348, "error": ""}
+{"idx": 283, "level": 3, "subject": "Prealgebra", "gold": "1", "pred": "1", "ok": true, "finish_reason": "stop", "completion_tokens": 227, "error": ""}
+{"idx": 284, "level": 5, "subject": "Precalculus", "gold": "3 \\pm 2 \\sqrt{2}", "pred": "3+2\\sqrt{2},\\; 3-2\\sqrt{2},\\; -3+2\\sqrt{2},\\; -3-2\\sqrt{2}", "ok": false, "finish_reason": "stop", "completion_tokens": 1089, "error": ""}
+{"idx": 285, "level": 4, "subject": "Intermediate Algebra", "gold": "440", "pred": "264", "ok": false, "finish_reason": "stop", "completion_tokens": 832, "error": ""}
+{"idx": 286, "level": 5, "subject": "Intermediate Algebra", "gold": "\\frac{17}{21}", "pred": "\\frac{6}{7}", "ok": false, "finish_reason": "stop", "completion_tokens": 2209, "error": ""}
+{"idx": 287, "level": 5, "subject": "Number Theory", "gold": "36", "pred": "36", "ok": true, "finish_reason": "stop", "completion_tokens": 843, "error": ""}
+{"idx": 288, "level": 5, "subject": "Precalculus", "gold": "7", "pred": "Since \\( \\mathbf{n} \\) is perpendicular to the plane spanned by \\( \\mathbf{v} \\) and \\( \\mathbf{w} \\), if \\( \\mathbf{w} \\) is perpendicular to \\( \\mathbf{n} \\), then \\( \\", "ok": false, "finish_reason": "length", "completion_tokens": 4096, "error": ""}
+{"idx": 289, "level": 3, "subject": "Intermediate Algebra", "gold": "16", "pred": "16", "ok": true, "finish_reason": "stop", "completion_tokens": 962, "error": ""}
+{"idx": 290, "level": 3, "subject": "Algebra", "gold": "4", "pred": "4", "ok": true, "finish_reason": "stop", "completion_tokens": 900, "error": ""}
+{"idx": 291, "level": 4, "subject": "Counting & Probability", "gold": "63", "pred": "63", "ok": true, "finish_reason": "stop", "completion_tokens": 614, "error": ""}
+{"idx": 292, "level": 4, "subject": "Intermediate Algebra", "gold": "898", "pred": "1207", "ok": false, "finish_reason": "stop", "completion_tokens": 611, "error": ""}
+{"idx": 293, "level": 5, "subject": "Algebra", "gold": "\\left(\\frac{3}{5},\\frac{8}{3}\\right]", "pred": "\\left(\\frac{3}{5},\\,\\frac{8}{3}\\right]", "ok": true, "finish_reason": "stop", "completion_tokens": 360, "error": ""}
+{"idx": 294, "level": 4, "subject": "Number Theory", "gold": "58", "pred": "58", "ok": true, "finish_reason": "stop", "completion_tokens": 995, "error": ""}
+{"idx": 295, "level": 3, "subject": "Precalculus", "gold": "11", "pred": "11", "ok": true, "finish_reason": "stop", "completion_tokens": 604, "error": ""}
+{"idx": 296, "level": 2, "subject": "Intermediate Algebra", "gold": "\\text{(B)}", "pred": "B", "ok": true, "finish_reason": "stop", "completion_tokens": 948, "error": ""}
+{"idx": 297, "level": 4, "subject": "Number Theory", "gold": "103", "pred": "103", "ok": true, "finish_reason": "stop", "completion_tokens": 695, "error": ""}
+{"idx": 298, "level": 4, "subject": "Precalculus", "gold": "\\begin{pmatrix} -18 \\\\ -49 \\\\ 96 \\end{pmatrix}", "pred": "\\begin{pmatrix} -18 \\\\ -49 \\\\ 96 \\end{pmatrix}", "ok": true, "finish_reason": "stop", "completion_tokens": 862, "error": ""}
+{"idx": 299, "level": 4, "subject": "Geometry", "gold": "63", "pred": "63", "ok": true, "finish_reason": "stop", "completion_tokens": 297, "error": ""}
+{"idx": 300, "level": 4, "subject": "Counting & Probability", "gold": "12", "pred": "12", "ok": true, "finish_reason": "stop", "completion_tokens": 402, "error": ""}
+{"idx": 301, "level": 5, "subject": "Prealgebra", "gold": "5.4 \\text{ cents}", "pred": "5.4", "ok": true, "finish_reason": "stop", "completion_tokens": 306, "error": ""}
+{"idx": 302, "level": 4, "subject": "Prealgebra", "gold": "5", "pred": "66", "ok": false, "finish_reason": "stop", "completion_tokens": 1394, "error": ""}
+{"idx": 303, "level": 5, "subject": "Geometry", "gold": "28", "pred": "28", "ok": true, "finish_reason": "stop", "completion_tokens": 1174, "error": ""}
+{"idx": 304, "level": 3, "subject": "Intermediate Algebra", "gold": "9", "pred": "9", "ok": true, "finish_reason": "stop", "completion_tokens": 956, "error": ""}
+{"idx": 305, "level": 4, "subject": "Algebra", "gold": "\\frac9{19}", "pred": "\\frac{9}{19}", "ok": true, "finish_reason": "stop", "completion_tokens": 756, "error": ""}
+{"idx": 306, "level": 5, "subject": "Intermediate Algebra", "gold": "6", "pred": "4", "ok": false, "finish_reason": "stop", "completion_tokens": 1612, "error": ""}
+{"idx": 307, "level": 2, "subject": "Precalculus", "gold": "(-\\infty, 0]", "pred": "(-\\infty, 0]", "ok": true, "finish_reason": "stop", "completion_tokens": 619, "error": ""}
+{"idx": 308, "level": 5, "subject": "Geometry", "gold": "1+2\\sqrt{3}", "pred": "1 + 3\\sqrt{3}", "ok": false, "finish_reason": "stop", "completion_tokens": 2200, "error": ""}
+{"idx": 309, "level": 3, "subject": "Number Theory", "gold": "14", "pred": "14", "ok": true, "finish_reason": "stop", "completion_tokens": 1625, "error": ""}
+{"idx": 310, "level": 2, "subject": "Algebra", "gold": "49", "pred": "49", "ok": true, "finish_reason": "stop", "completion_tokens": 457, "error": ""}
+{"idx": 311, "level": 4, "subject": "Number Theory", "gold": "3", "pred": "3", "ok": true, "finish_reason": "stop", "completion_tokens": 580, "error": ""}
+{"idx": 312, "level": 1, "subject": "Intermediate Algebra", "gold": "(5,\\infty)", "pred": "(5, \\infty)", "ok": true, "finish_reason": "stop", "completion_tokens": 218, "error": ""}
+{"idx": 313, "level": 5, "subject": "Prealgebra", "gold": "12\\pi", "pred": "12\\pi", "ok": true, "finish_reason": "stop", "completion_tokens": 298, "error": ""}
+{"idx": 314, "level": 2, "subject": "Geometry", "gold": "(2,4)", "pred": "(2, 4)", "ok": true, "finish_reason": "stop", "completion_tokens": 255, "error": ""}
+{"idx": 315, "level": 4, "subject": "Algebra", "gold": "41", "pred": "41", "ok": true, "finish_reason": "stop", "completion_tokens": 493, "error": ""}
+{"idx": 316, "level": 2, "subject": "Algebra", "gold": "12", "pred": "12", "ok": true, "finish_reason": "stop", "completion_tokens": 492, "error": ""}
+{"idx": 317, "level": 5, "subject": "Intermediate Algebra", "gold": "0", "pred": "0", "ok": true, "finish_reason": "stop", "completion_tokens": 745, "error": ""}
+{"idx": 318, "level": 2, "subject": "Algebra", "gold": "\\frac{11+9a}{20}", "pred": "\\frac{11+9a}{20}", "ok": true, "finish_reason": "stop", "completion_tokens": 536, "error": ""}
+{"idx": 319, "level": 3, "subject": "Algebra", "gold": "-128", "pred": "-128", "ok": true, "finish_reason": "stop", "completion_tokens": 153, "error": ""}
+{"idx": 320, "level": 5, "subject": "Geometry", "gold": "-\\frac{24}{25}", "pred": "-\\dfrac{24}{25}", "ok": true, "finish_reason": "stop", "completion_tokens": 408, "error": ""}
+{"idx": 321, "level": 5, "subject": "Prealgebra", "gold": "10", "pred": "10", "ok": true, "finish_reason": "stop", "completion_tokens": 474, "error": ""}
+{"idx": 322, "level": 3, "subject": "Algebra", "gold": "-1", "pred": "-1", "ok": true, "finish_reason": "stop", "completion_tokens": 335, "error": ""}
+{"idx": 323, "level": 5, "subject": "Counting & Probability", "gold": "\\frac{1}{3}", "pred": "\\frac{1}{3}", "ok": true, "finish_reason": "stop", "completion_tokens": 1396, "error": ""}
+{"idx": 324, "level": 4, "subject": "Geometry", "gold": "120", "pred": "The path goes: inner arc CCW from a/2 to c/2, then line from c/2", "ok": false, "finish_reason": "length", "completion_tokens": 4096, "error": ""}
+{"idx": 325, "level": 2, "subject": "Geometry", "gold": "4", "pred": "4", "ok": true, "finish_reason": "stop", "completion_tokens": 458, "error": ""}
+{"idx": 326, "level": 2, "subject": "Precalculus", "gold": "\\frac{9}{100}", "pred": "\\frac{9}{100}", "ok": true, "finish_reason": "stop", "completion_tokens": 715, "error": ""}
+{"idx": 327, "level": 5, "subject": "Intermediate Algebra", "gold": "15", "pred": "15", "ok": true, "finish_reason": "stop", "completion_tokens": 3315, "error": ""}
+{"idx": 328, "level": 5, "subject": "Algebra", "gold": "3", "pred": "3", "ok": true, "finish_reason": "stop", "completion_tokens": 1207, "error": ""}
+{"idx": 329, "level": 4, "subject": "Prealgebra", "gold": "4", "pred": "4", "ok": true, "finish_reason": "stop", "completion_tokens": 426, "error": ""}
+{"idx": 330, "level": 5, "subject": "Counting & Probability", "gold": "1940", "pred": "1940", "ok": true, "finish_reason": "stop", "completion_tokens": 729, "error": ""}
+{"idx": 331, "level": 5, "subject": "Algebra", "gold": "\\frac{13}{6}", "pred": "\\dfrac{13}{6}", "ok": true, "finish_reason": "stop", "completion_tokens": 674, "error": ""}
+{"idx": 332, "level": 4, "subject": "Intermediate Algebra", "gold": "2", "pred": "2", "ok": true, "finish_reason": "stop", "completion_tokens": 1013, "error": ""}
+{"idx": 333, "level": 4, "subject": "Intermediate Algebra", "gold": "3", "pred": "3", "ok": true, "finish_reason": "stop", "completion_tokens": 560, "error": ""}
+{"idx": 334, "level": 3, "subject": "Algebra", "gold": "-120", "pred": "-120", "ok": true, "finish_reason": "stop", "completion_tokens": 506, "error": ""}
+{"idx": 335, "level": 4, "subject": "Number Theory", "gold": "3", "pred": "3", "ok": true, "finish_reason": "stop", "completion_tokens": 854, "error": ""}
+{"idx": 336, "level": 1, "subject": "Algebra", "gold": "26000", "pred": "26000", "ok": true, "finish_reason": "stop", "completion_tokens": 252, "error": ""}
+{"idx": 337, "level": 3, "subject": "Prealgebra", "gold": "6", "pred": "6", "ok": true, "finish_reason": "stop", "completion_tokens": 376, "error": ""}
+{"idx": 338, "level": 3, "subject": "Number Theory", "gold": "4343_6", "pred": "4343_6", "ok": true, "finish_reason": "stop", "completion_tokens": 691, "error": ""}
+{"idx": 339, "level": 3, "subject": "Intermediate Algebra", "gold": "2k", "pred": "$4k$", "ok": false, "finish_reason": "length", "completion_tokens": 4096, "error": ""}
+{"idx": 340, "level": 3, "subject": "Precalculus", "gold": "55^\\circ", "pred": "55", "ok": true, "finish_reason": "stop", "completion_tokens": 903, "error": ""}
+{"idx": 341, "level": 4, "subject": "Algebra", "gold": "-2", "pred": "-2", "ok": true, "finish_reason": "stop", "completion_tokens": 224, "error": ""}
+{"idx": 342, "level": 3, "subject": "Prealgebra", "gold": "2", "pred": "2", "ok": true, "finish_reason": "stop", "completion_tokens": 375, "error": ""}
+{"idx": 343, "level": 2, "subject": "Counting & Probability", "gold": "58,500", "pred": "58500", "ok": true, "finish_reason": "stop", "completion_tokens": 417, "error": ""}
+{"idx": 344, "level": 2, "subject": "Intermediate Algebra", "gold": "5", "pred": "5", "ok": true, "finish_reason": "stop", "completion_tokens": 502, "error": ""}
+{"idx": 345, "level": 3, "subject": "Algebra", "gold": "1", "pred": "1", "ok": true, "finish_reason": "stop", "completion_tokens": 326, "error": ""}
+{"idx": 346, "level": 4, "subject": "Algebra", "gold": "66", "pred": "66", "ok": true, "finish_reason": "stop", "completion_tokens": 326, "error": ""}
+{"idx": 347, "level": 3, "subject": "Algebra", "gold": "6r^2-4r-24", "pred": "6r^2 - 4r - 24", "ok": true, "finish_reason": "stop", "completion_tokens": 323, "error": ""}
+{"idx": 348, "level": 2, "subject": "Counting & Probability", "gold": "4495", "pred": "4495", "ok": true, "finish_reason": "stop", "completion_tokens": 728, "error": ""}
+{"idx": 349, "level": 4, "subject": "Counting & Probability", "gold": "10080", "pred": "5040", "ok": false, "finish_reason": "stop", "completion_tokens": 618, "error": ""}
+{"idx": 350, "level": 2, "subject": "Number Theory", "gold": "4", "pred": "4", "ok": true, "finish_reason": "stop", "completion_tokens": 369, "error": ""}
+{"idx": 351, "level": 3, "subject": "Precalculus", "gold": "\\frac{1}{16}", "pred": "\\frac{1}{16}", "ok": true, "finish_reason": "stop", "completion_tokens": 821, "error": ""}
+{"idx": 352, "level": 4, "subject": "Precalculus", "gold": "11 \\sqrt{5} + 11", "pred": "11 + 11\\sqrt{5}", "ok": true, "finish_reason": "stop", "completion_tokens": 846, "error": ""}
+{"idx": 353, "level": 4, "subject": "Counting & Probability", "gold": "480", "pred": "480", "ok": true, "finish_reason": "stop", "completion_tokens": 465, "error": ""}
+{"idx": 354, "level": 4, "subject": "Algebra", "gold": "81", "pred": "81", "ok": true, "finish_reason": "stop", "completion_tokens": 379, "error": ""}
+{"idx": 355, "level": 5, "subject": "Intermediate Algebra", "gold": "100", "pred": "100", "ok": true, "finish_reason": "stop", "completion_tokens": 1321, "error": ""}
+{"idx": 356, "level": 5, "subject": "Algebra", "gold": "(-\\sqrt{3}, \\sqrt{3})", "pred": "(-\\sqrt{3}, \\sqrt{3})", "ok": true, "finish_reason": "stop", "completion_tokens": 680, "error": ""}
+{"idx": 357, "level": 5, "subject": "Prealgebra", "gold": "4", "pred": "4", "ok": true, "finish_reason": "stop", "completion_tokens": 780, "error": ""}
+{"idx": 358, "level": 2, "subject": "Intermediate Algebra", "gold": "\\text{ellipse}", "pred": "ellipse", "ok": true, "finish_reason": "stop", "completion_tokens": 508, "error": ""}
+{"idx": 359, "level": 4, "subject": "Intermediate Algebra", "gold": "6", "pred": "6", "ok": true, "finish_reason": "stop", "completion_tokens": 717, "error": ""}
+{"idx": 360, "level": 3, "subject": "Precalculus", "gold": "\\frac{7}{4}", "pred": "\\frac{7}{4}", "ok": true, "finish_reason": "stop", "completion_tokens": 542, "error": ""}
+{"idx": 361, "level": 4, "subject": "Intermediate Algebra", "gold": "16 \\sqrt{3}", "pred": "16\\sqrt{3}", "ok": true, "finish_reason": "stop", "completion_tokens": 974, "error": ""}
+{"idx": 362, "level": 1, "subject": "Counting & Probability", "gold": "\\frac14", "pred": "\\frac{1}{4}", "ok": true, "finish_reason": "stop", "completion_tokens": 314, "error": ""}
+{"idx": 363, "level": 2, "subject": "Algebra", "gold": "2", "pred": "2", "ok": true, "finish_reason": "stop", "completion_tokens": 218, "error": ""}
+{"idx": 364, "level": 4, "subject": "Intermediate Algebra", "gold": "(1,-16,-4,43)", "pred": "(1, -16, -4, 43)", "ok": true, "finish_reason": "stop", "completion_tokens": 811, "error": ""}
+{"idx": 365, "level": 5, "subject": "Number Theory", "gold": "8", "pred": "8", "ok": true, "finish_reason": "stop", "completion_tokens": 727, "error": ""}
+{"idx": 366, "level": 4, "subject": "Number Theory", "gold": "4", "pred": "4", "ok": true, "finish_reason": "stop", "completion_tokens": 350, "error": ""}
+{"idx": 367, "level": 4, "subject": "Algebra", "gold": "1", "pred": "1", "ok": true, "finish_reason": "stop", "completion_tokens": 361, "error": ""}
+{"idx": 368, "level": 2, "subject": "Geometry", "gold": "31", "pred": "31", "ok": true, "finish_reason": "stop", "completion_tokens": 350, "error": ""}
+{"idx": 369, "level": 2, "subject": "Prealgebra", "gold": "21", "pred": "21", "ok": true, "finish_reason": "stop", "completion_tokens": 418, "error": ""}
+{"idx": 370, "level": 1, "subject": "Precalculus", "gold": "-41", "pred": "-41", "ok": true, "finish_reason": "stop", "completion_tokens": 357, "error": ""}
+{"idx": 371, "level": 5, "subject": "Intermediate Algebra", "gold": "17", "pred": "17", "ok": true, "finish_reason": "stop", "completion_tokens": 1619, "error": ""}
+{"idx": 372, "level": 2, "subject": "Geometry", "gold": "90^\\circ", "pred": "90^\\circ", "ok": true, "finish_reason": "stop", "completion_tokens": 655, "error": ""}
+{"idx": 373, "level": 5, "subject": "Algebra", "gold": "1+2i", "pred": "1+2i", "ok": true, "finish_reason": "stop", "completion_tokens": 888, "error": ""}
+{"idx": 374, "level": 1, "subject": "Algebra", "gold": "4", "pred": "4", "ok": true, "finish_reason": "stop", "completion_tokens": 275, "error": ""}
+{"idx": 375, "level": 5, "subject": "Number Theory", "gold": "25", "pred": "25", "ok": true, "finish_reason": "stop", "completion_tokens": 256, "error": ""}
+{"idx": 376, "level": 4, "subject": "Geometry", "gold": "(8,-2)", "pred": "(8,-2)", "ok": true, "finish_reason": "stop", "completion_tokens": 780, "error": ""}
+{"idx": 377, "level": 3, "subject": "Number Theory", "gold": "6", "pred": "6", "ok": true, "finish_reason": "stop", "completion_tokens": 854, "error": ""}
+{"idx": 378, "level": 3, "subject": "Prealgebra", "gold": "3", "pred": "3", "ok": true, "finish_reason": "stop", "completion_tokens": 780, "error": ""}
+{"idx": 379, "level": 4, "subject": "Prealgebra", "gold": "12", "pred": "12^{\\mathrm{th}} \\text{ grade}", "ok": false, "finish_reason": "stop", "completion_tokens": 908, "error": ""}
+{"idx": 380, "level": 4, "subject": "Intermediate Algebra", "gold": "(0,9) \\cup (9,36)", "pred": "(0, 9) \\cup (9, 36)", "ok": true, "finish_reason": "stop", "completion_tokens": 430, "error": ""}
+{"idx": 381, "level": 5, "subject": "Counting & Probability", "gold": "\\frac{1}{2}", "pred": "Follow $L_1$ ($y = x", "ok": false, "finish_reason": "length", "completion_tokens": 4096, "error": ""}
+{"idx": 382, "level": 5, "subject": "Intermediate Algebra", "gold": "\\frac{20000}{\\pi}", "pred": "\\dfrac{20000}{\\pi}", "ok": true, "finish_reason": "stop", "completion_tokens": 438, "error": ""}
+{"idx": 383, "level": 4, "subject": "Algebra", "gold": "x \\in [-2,7]", "pred": "[-2, 7]", "ok": false, "finish_reason": "stop", "completion_tokens": 580, "error": ""}
+{"idx": 384, "level": 2, "subject": "Prealgebra", "gold": "15x - 80", "pred": "15x - 80", "ok": true, "finish_reason": "stop", "completion_tokens": 120, "error": ""}
+{"idx": 385, "level": 5, "subject": "Prealgebra", "gold": "22", "pred": "22", "ok": true, "finish_reason": "stop", "completion_tokens": 450, "error": ""}
+{"idx": 386, "level": 3, "subject": "Algebra", "gold": "11", "pred": "11", "ok": true, "finish_reason": "stop", "completion_tokens": 266, "error": ""}
+{"idx": 387, "level": 1, "subject": "Algebra", "gold": "18", "pred": "18", "ok": true, "finish_reason": "stop", "completion_tokens": 261, "error": ""}
+{"idx": 388, "level": 5, "subject": "Algebra", "gold": "\\frac{11}{2}", "pred": "\\frac{11}{2}", "ok": true, "finish_reason": "stop", "completion_tokens": 506, "error": ""}
+{"idx": 389, "level": 3, "subject": "Geometry", "gold": "\\frac{\\sqrt{21}}{5}", "pred": "\\dfrac{\\sqrt{21}}{5}", "ok": true, "finish_reason": "stop", "completion_tokens": 279, "error": ""}
+{"idx": 390, "level": 5, "subject": "Algebra", "gold": "12", "pred": "12", "ok": true, "finish_reason": "stop", "completion_tokens": 703, "error": ""}
+{"idx": 391, "level": 5, "subject": "Algebra", "gold": "0", "pred": "0", "ok": true, "finish_reason": "stop", "completion_tokens": 664, "error": ""}
+{"idx": 392, "level": 5, "subject": "Precalculus", "gold": "\\sqrt{66}", "pred": "\\sqrt{66}", "ok": true, "finish_reason": "stop", "completion_tokens": 1196, "error": ""}
+{"idx": 393, "level": 3, "subject": "Algebra", "gold": "\\frac 34", "pred": "\\dfrac{3}{4}", "ok": true, "finish_reason": "stop", "completion_tokens": 305, "error": ""}
+{"idx": 394, "level": 5, "subject": "Intermediate Algebra", "gold": "-\\frac{3}{8}", "pred": "-\\dfrac{3}{8}", "ok": true, "finish_reason": "stop", "completion_tokens": 1987, "error": ""}
+{"idx": 395, "level": 1, "subject": "Algebra", "gold": "4", "pred": "4", "ok": true, "finish_reason": "stop", "completion_tokens": 377, "error": ""}
+{"idx": 396, "level": 3, "subject": "Prealgebra", "gold": "2", "pred": "2", "ok": true, "finish_reason": "stop", "completion_tokens": 457, "error": ""}
+{"idx": 397, "level": 2, "subject": "Prealgebra", "gold": "23", "pred": "23", "ok": true, "finish_reason": "stop", "completion_tokens": 371, "error": ""}
+{"idx": 398, "level": 4, "subject": "Prealgebra", "gold": "\\text{Navin}", "pred": "Navin", "ok": true, "finish_reason": "stop", "completion_tokens": 528, "error": ""}
+{"idx": 399, "level": 2, "subject": "Prealgebra", "gold": "326.5", "pred": "326.5", "ok": true, "finish_reason": "stop", "completion_tokens": 583, "error": ""}
+{"idx": 400, "level": 5, "subject": "Geometry", "gold": "\\frac{14}{3}", "pred": "7", "ok": false, "finish_reason": "stop", "completion_tokens": 857, "error": ""}
+{"idx": 401, "level": 5, "subject": "Intermediate Algebra", "gold": "\\frac{13}{4}", "pred": "\\frac{13}{4}", "ok": true, "finish_reason": "stop", "completion_tokens": 1583, "error": ""}
+{"idx": 402, "level": 3, "subject": "Precalculus", "gold": "1 - 12i", "pred": "1 - 12i", "ok": true, "finish_reason": "stop", "completion_tokens": 561, "error": ""}
+{"idx": 403, "level": 4, "subject": "Number Theory", "gold": "3", "pred": "3", "ok": true, "finish_reason": "stop", "completion_tokens": 343, "error": ""}
+{"idx": 404, "level": 1, "subject": "Counting & Probability", "gold": "3", "pred": "3", "ok": true, "finish_reason": "stop", "completion_tokens": 337, "error": ""}
+{"idx": 405, "level": 4, "subject": "Prealgebra", "gold": "60", "pred": "60", "ok": true, "finish_reason": "stop", "completion_tokens": 466, "error": ""}
+{"idx": 406, "level": 1, "subject": "Number Theory", "gold": "0", "pred": "0", "ok": true, "finish_reason": "stop", "completion_tokens": 537, "error": ""}
+{"idx": 407, "level": 4, "subject": "Algebra", "gold": "9", "pred": "9", "ok": true, "finish_reason": "stop", "completion_tokens": 320, "error": ""}
+{"idx": 408, "level": 5, "subject": "Precalculus", "gold": "\\begin{pmatrix} 1/5 \\\\ -18/5 \\end{pmatrix}", "pred": "\\begin{pmatrix} 1/5 \\\\ -18/5 \\end{pmatrix}", "ok": true, "finish_reason": "stop", "completion_tokens": 1016, "error": ""}
+{"idx": 409, "level": 4, "subject": "Intermediate Algebra", "gold": "2 \\sqrt{5}", "pred": "2\\sqrt{5}", "ok": true, "finish_reason": "stop", "completion_tokens": 373, "error": ""}
+{"idx": 410, "level": 2, "subject": "Prealgebra", "gold": "6", "pred": "6", "ok": true, "finish_reason": "stop", "completion_tokens": 537, "error": ""}
+{"idx": 411, "level": 3, "subject": "Prealgebra", "gold": "60", "pred": "60", "ok": true, "finish_reason": "stop", "completion_tokens": 285, "error": ""}
+{"idx": 412, "level": 4, "subject": "Intermediate Algebra", "gold": "406", "pred": "406", "ok": true, "finish_reason": "stop", "completion_tokens": 1352, "error": ""}
+{"idx": 413, "level": 2, "subject": "Algebra", "gold": "5r^5", "pred": "5r^5", "ok": true, "finish_reason": "stop", "completion_tokens": 305, "error": ""}
+{"idx": 414, "level": 4, "subject": "Algebra", "gold": "10", "pred": "10", "ok": true, "finish_reason": "stop", "completion_tokens": 397, "error": ""}
+{"idx": 415, "level": 5, "subject": "Number Theory", "gold": "9", "pred": "9", "ok": true, "finish_reason": "stop", "completion_tokens": 916, "error": ""}
+{"idx": 416, "level": 3, "subject": "Precalculus", "gold": "\\frac{1}{8}", "pred": "\\frac{1}{8}", "ok": true, "finish_reason": "stop", "completion_tokens": 824, "error": ""}
+{"idx": 417, "level": 5, "subject": "Algebra", "gold": "-2", "pred": "-2", "ok": true, "finish_reason": "stop", "completion_tokens": 530, "error": ""}
+{"idx": 418, "level": 5, "subject": "Algebra", "gold": "2\\sqrt{5}", "pred": "2\\sqrt{5}", "ok": true, "finish_reason": "stop", "completion_tokens": 304, "error": ""}
+{"idx": 419, "level": 4, "subject": "Precalculus", "gold": "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}", "pred": "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}", "ok": true, "finish_reason": "stop", "completion_tokens": 1180, "error": ""}
+{"idx": 420, "level": 3, "subject": "Precalculus", "gold": "\\begin{pmatrix} 16/49 \\\\ 48/49 \\\\ 24/49 \\end{pmatrix}", "pred": "\\begin{pmatrix} \\frac{16}{49} \\\\ \\frac{48}{49} \\\\ \\frac{24}{49} \\end{pmatrix}", "ok": false, "finish_reason": "stop", "completion_tokens": 593, "error": ""}
+{"idx": 421, "level": 5, "subject": "Precalculus", "gold": "27", "pred": "27", "ok": true, "finish_reason": "stop", "completion_tokens": 765, "error": ""}
+{"idx": 422, "level": 5, "subject": "Intermediate Algebra", "gold": "\\{1\\pm\\sqrt{5},-2\\}", "pred": "\\{0\\}", "ok": false, "finish_reason": "stop", "completion_tokens": 889, "error": ""}
+{"idx": 423, "level": 5, "subject": "Number Theory", "gold": "1440", "pred": "1440", "ok": true, "finish_reason": "stop", "completion_tokens": 615, "error": ""}
+{"idx": 424, "level": 5, "subject": "Algebra", "gold": "600", "pred": "600", "ok": true, "finish_reason": "stop", "completion_tokens": 218, "error": ""}
+{"idx": 425, "level": 5, "subject": "Precalculus", "gold": "3R^2", "pred": "\\frac{3a^2b^2c^2}{4b^2c^2 - (a^2 - b^2 - c^2)^2}", "ok": false, "finish_reason": "stop", "completion_tokens": 1533, "error": ""}
+{"idx": 426, "level": 3, "subject": "Geometry", "gold": "6\\sqrt{2}", "pred": "6\\sqrt{2}", "ok": true, "finish_reason": "stop", "completion_tokens": 513, "error": ""}
+{"idx": 427, "level": 2, "subject": "Algebra", "gold": "29", "pred": "29", "ok": true, "finish_reason": "stop", "completion_tokens": 257, "error": ""}
+{"idx": 428, "level": 4, "subject": "Intermediate Algebra", "gold": "64", "pred": "64", "ok": true, "finish_reason": "stop", "completion_tokens": 1234, "error": ""}
+{"idx": 429, "level": 3, "subject": "Intermediate Algebra", "gold": "50", "pred": "50", "ok": true, "finish_reason": "stop", "completion_tokens": 739, "error": ""}
+{"idx": 430, "level": 2, "subject": "Prealgebra", "gold": "4.5", "pred": "4.5", "ok": true, "finish_reason": "stop", "completion_tokens": 451, "error": ""}
+{"idx": 431, "level": 4, "subject": "Precalculus", "gold": "\\left[ \\frac{\\pi^2}{8}, \\frac{5 \\pi^2}{4} \\right]", "pred": "\\left[ \\frac{\\pi^2}{8}, \\frac{5\\pi^2}{4} \\right]", "ok": true, "finish_reason": "stop", "completion_tokens": 1406, "error": ""}
+{"idx": 432, "level": 5, "subject": "Intermediate Algebra", "gold": "331", "pred": "331", "ok": true, "finish_reason": "stop", "completion_tokens": 578, "error": ""}
+{"idx": 433, "level": 2, "subject": "Number Theory", "gold": ".35625", "pred": "0.35625", "ok": true, "finish_reason": "stop", "completion_tokens": 965, "error": ""}
+{"idx": 434, "level": 5, "subject": "Prealgebra", "gold": "32", "pred": "32", "ok": true, "finish_reason": "stop", "completion_tokens": 481, "error": ""}
+{"idx": 435, "level": 5, "subject": "Algebra", "gold": "(-\\infty, 2) \\cup (3, \\infty)", "pred": "(-\\infty, 2) \\cup (3, \\infty)", "ok": true, "finish_reason": "stop", "completion_tokens": 704, "error": ""}
+{"idx": 436, "level": 4, "subject": "Counting & Probability", "gold": "4", "pred": "4", "ok": true, "finish_reason": "stop", "completion_tokens": 955, "error": ""}
+{"idx": 437, "level": 3, "subject": "Algebra", "gold": "3", "pred": "3", "ok": true, "finish_reason": "stop", "completion_tokens": 349, "error": ""}
+{"idx": 438, "level": 2, "subject": "Number Theory", "gold": "4", "pred": "4", "ok": true, "finish_reason": "stop", "completion_tokens": 340, "error": ""}
+{"idx": 439, "level": 3, "subject": "Intermediate Algebra", "gold": "x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1", "pred": "Multiply $x^5$ by $(x-", "ok": false, "finish_reason": "length", "completion_tokens": 4096, "error": ""}
+{"idx": 440, "level": 3, "subject": "Algebra", "gold": "14", "pred": "14", "ok": true, "finish_reason": "stop", "completion_tokens": 267, "error": ""}
+{"idx": 441, "level": 4, "subject": "Prealgebra", "gold": "550", "pred": "550", "ok": true, "finish_reason": "stop", "completion_tokens": 421, "error": ""}
+{"idx": 442, "level": 4, "subject": "Algebra", "gold": "256", "pred": "256", "ok": true, "finish_reason": "stop", "completion_tokens": 225, "error": ""}
+{"idx": 443, "level": 4, "subject": "Algebra", "gold": "45", "pred": "45", "ok": true, "finish_reason": "stop", "completion_tokens": 377, "error": ""}
+{"idx": 444, "level": 5, "subject": "Counting & Probability", "gold": "\\frac{1}{2}", "pred": "\\dfrac{2\\sqrt{k}}{3k}\\left[(2k+1)\\sqrt{k^2+2k}-2k^2-2k-2\\sqrt{2}\\right]-\\dfrac{2}{3k}\\left[k^2+2k-(k^2+2k)\\sqrt{k^2+2k}\\right]-\\dfrac{4(k^2+2k)}{3k}-\\dfrac{4\\sqrt{2k}}{3k}", "ok": false, "finish_reason": "stop", "completion_tokens": 1205, "error": ""}
+{"idx": 445, "level": 4, "subject": "Intermediate Algebra", "gold": "15", "pred": "15", "ok": true, "finish_reason": "stop", "completion_tokens": 743, "error": ""}
+{"idx": 446, "level": 4, "subject": "Algebra", "gold": "8", "pred": "8", "ok": true, "finish_reason": "stop", "completion_tokens": 479, "error": ""}
+{"idx": 447, "level": 1, "subject": "Prealgebra", "gold": "9", "pred": "9", "ok": true, "finish_reason": "stop", "completion_tokens": 557, "error": ""}
+{"idx": 448, "level": 5, "subject": "Number Theory", "gold": "44", "pred": "44", "ok": true, "finish_reason": "stop", "completion_tokens": 1071, "error": ""}
+{"idx": 449, "level": 1, "subject": "Algebra", "gold": "47", "pred": "47", "ok": true, "finish_reason": "stop", "completion_tokens": 399, "error": ""}
+{"idx": 450, "level": 5, "subject": "Number Theory", "gold": "64", "pred": "64", "ok": true, "finish_reason": "stop", "completion_tokens": 544, "error": ""}
+{"idx": 451, "level": 3, "subject": "Number Theory", "gold": "\\frac{639}{40}", "pred": "\\frac{639}{40}", "ok": true, "finish_reason": "stop", "completion_tokens": 710, "error": ""}
+{"idx": 452, "level": 2, "subject": "Algebra", "gold": "143", "pred": "143", "ok": true, "finish_reason": "stop", "completion_tokens": 253, "error": ""}
+{"idx": 453, "level": 2, "subject": "Algebra", "gold": "10", "pred": "10", "ok": true, "finish_reason": "stop", "completion_tokens": 515, "error": ""}
+{"idx": 454, "level": 5, "subject": "Precalculus", "gold": "y = 2x + 3", "pred": "y = 2x + 3", "ok": true, "finish_reason": "stop", "completion_tokens": 1086, "error": ""}
+{"idx": 455, "level": 2, "subject": "Counting & Probability", "gold": "6", "pred": "6", "ok": true, "finish_reason": "stop", "completion_tokens": 351, "error": ""}
+{"idx": 456, "level": 1, "subject": "Intermediate Algebra", "gold": "-2,1", "pred": "1, -2", "ok": true, "finish_reason": "stop", "completion_tokens": 545, "error": ""}
+{"idx": 457, "level": 1, "subject": "Number Theory", "gold": "0", "pred": "0", "ok": true, "finish_reason": "stop", "completion_tokens": 175, "error": ""}
+{"idx": 458, "level": 3, "subject": "Prealgebra", "gold": "41", "pred": "41", "ok": true, "finish_reason": "stop", "completion_tokens": 361, "error": ""}
+{"idx": 459, "level": 5, "subject": "Algebra", "gold": "\\$18.90", "pred": "18.90", "ok": true, "finish_reason": "stop", "completion_tokens": 928, "error": ""}
+{"idx": 460, "level": 4, "subject": "Prealgebra", "gold": "75^\\circ", "pred": "75", "ok": true, "finish_reason": "stop", "completion_tokens": 550, "error": ""}
+{"idx": 461, "level": 4, "subject": "Algebra", "gold": "12", "pred": "12", "ok": true, "finish_reason": "stop", "completion_tokens": 337, "error": ""}
+{"idx": 462, "level": 2, "subject": "Number Theory", "gold": "59", "pred": "59", "ok": true, "finish_reason": "stop", "completion_tokens": 664, "error": ""}
+{"idx": 463, "level": 2, "subject": "Algebra", "gold": "2", "pred": "2", "ok": true, "finish_reason": "stop", "completion_tokens": 118, "error": ""}
+{"idx": 464, "level": 3, "subject": "Intermediate Algebra", "gold": "9", "pred": "9", "ok": true, "finish_reason": "stop", "completion_tokens": 438, "error": ""}
+{"idx": 465, "level": 4, "subject": "Number Theory", "gold": "121", "pred": "121", "ok": true, "finish_reason": "stop", "completion_tokens": 674, "error": ""}
+{"idx": 466, "level": 5, "subject": "Precalculus", "gold": "8 \\pi", "pred": "8\\pi", "ok": true, "finish_reason": "stop", "completion_tokens": 720, "error": ""}
+{"idx": 467, "level": 2, "subject": "Prealgebra", "gold": "15\\mbox{ cm}^2", "pred": "15 \\text{ cm}^2", "ok": false, "finish_reason": "stop", "completion_tokens": 477, "error": ""}
+{"idx": 468, "level": 4, "subject": "Algebra", "gold": "8", "pred": "8", "ok": true, "finish_reason": "stop", "completion_tokens": 157, "error": ""}
+{"idx": 469, "level": 3, "subject": "Algebra", "gold": "25", "pred": "25", "ok": true, "finish_reason": "stop", "completion_tokens": 177, "error": ""}
+{"idx": 470, "level": 5, "subject": "Intermediate Algebra", "gold": "27648", "pred": "27648", "ok": true, "finish_reason": "stop", "completion_tokens": 1094, "error": ""}
+{"idx": 471, "level": 3, "subject": "Prealgebra", "gold": "84", "pred": "84", "ok": true, "finish_reason": "stop", "completion_tokens": 310, "error": ""}
+{"idx": 472, "level": 1, "subject": "Algebra", "gold": "137 \\frac{1}{2}", "pred": "137\\frac{1}{2}", "ok": true, "finish_reason": "stop", "completion_tokens": 452, "error": ""}
+{"idx": 473, "level": 5, "subject": "Prealgebra", "gold": "7", "pred": "7", "ok": true, "finish_reason": "stop", "completion_tokens": 565, "error": ""}
+{"idx": 474, "level": 1, "subject": "Intermediate Algebra", "gold": "3", "pred": "3", "ok": true, "finish_reason": "stop", "completion_tokens": 738, "error": ""}
+{"idx": 475, "level": 5, "subject": "Counting & Probability", "gold": "29", "pred": "29", "ok": true, "finish_reason": "stop", "completion_tokens": 1670, "error": ""}
+{"idx": 476, "level": 2, "subject": "Prealgebra", "gold": "200", "pred": "200", "ok": true, "finish_reason": "stop", "completion_tokens": 367, "error": ""}
+{"idx": 477, "level": 3, "subject": "Number Theory", "gold": "2", "pred": "2", "ok": true, "finish_reason": "stop", "completion_tokens": 482, "error": ""}
+{"idx": 478, "level": 5, "subject": "Intermediate Algebra", "gold": "\\frac{2}{1005}", "pred": "\\dfrac{2}{1005}", "ok": true, "finish_reason": "stop", "completion_tokens": 1448, "error": ""}
+{"idx": 479, "level": 5, "subject": "Number Theory", "gold": "2", "pred": "2", "ok": true, "finish_reason": "stop", "completion_tokens": 571, "error": ""}
+{"idx": 480, "level": 2, "subject": "Precalculus", "gold": "1", "pred": "1", "ok": true, "finish_reason": "stop", "completion_tokens": 2191, "error": ""}
+{"idx": 481, "level": 5, "subject": "Intermediate Algebra", "gold": "8n^2 + 4n + 1", "pred": "8n^2 + 4n + 1", "ok": true, "finish_reason": "stop", "completion_tokens": 896, "error": ""}
+{"idx": 482, "level": 5, "subject": "Number Theory", "gold": "202", "pred": "202", "ok": true, "finish_reason": "stop", "completion_tokens": 833, "error": ""}
+{"idx": 483, "level": 3, "subject": "Precalculus", "gold": "\\frac{8}{15}", "pred": "\\dfrac{8}{15}", "ok": true, "finish_reason": "stop", "completion_tokens": 679, "error": ""}
+{"idx": 484, "level": 3, "subject": "Intermediate Algebra", "gold": "10", "pred": "10", "ok": true, "finish_reason": "stop", "completion_tokens": 1348, "error": ""}
+{"idx": 485, "level": 2, "subject": "Counting & Probability", "gold": "13", "pred": "13", "ok": true, "finish_reason": "stop", "completion_tokens": 653, "error": ""}
+{"idx": 486, "level": 3, "subject": "Geometry", "gold": "216", "pred": "216", "ok": true, "finish_reason": "stop", "completion_tokens": 457, "error": ""}
+{"idx": 487, "level": 1, "subject": "Number Theory", "gold": "2", "pred": "2", "ok": true, "finish_reason": "stop", "completion_tokens": 668, "error": ""}
+{"idx": 488, "level": 5, "subject": "Prealgebra", "gold": "\\$36", "pred": "36", "ok": true, "finish_reason": "stop", "completion_tokens": 423, "error": ""}
+{"idx": 489, "level": 3, "subject": "Intermediate Algebra", "gold": "15", "pred": "15", "ok": true, "finish_reason": "stop", "completion_tokens": 464, "error": ""}
+{"idx": 490, "level": 5, "subject": "Intermediate Algebra", "gold": "14", "pred": "28", "ok": false, "finish_reason": "stop", "completion_tokens": 849, "error": ""}
+{"idx": 491, "level": 5, "subject": "Prealgebra", "gold": "64", "pred": "64", "ok": true, "finish_reason": "stop", "completion_tokens": 538, "error": ""}
+{"idx": 492, "level": 3, "subject": "Precalculus", "gold": "y = -2x", "pred": "y = -2x", "ok": true, "finish_reason": "stop", "completion_tokens": 455, "error": ""}
+{"idx": 493, "level": 5, "subject": "Algebra", "gold": "20", "pred": "20", "ok": true, "finish_reason": "stop", "completion_tokens": 367, "error": ""}
+{"idx": 494, "level": 5, "subject": "Intermediate Algebra", "gold": "\\frac{1}{4}", "pred": "\\dfrac{1}{2}", "ok": false, "finish_reason": "stop", "completion_tokens": 1036, "error": ""}
+{"idx": 495, "level": 4, "subject": "Intermediate Algebra", "gold": "(2,12) \\cup (12,102)", "pred": "(2, 12) \\cup (12, 102)", "ok": false, "finish_reason": "stop", "completion_tokens": 595, "error": ""}
+{"idx": 496, "level": 3, "subject": "Intermediate Algebra", "gold": "\\frac{5}{13}", "pred": "\\dfrac{5}{13}", "ok": true, "finish_reason": "stop", "completion_tokens": 477, "error": ""}
+{"idx": 497, "level": 5, "subject": "Geometry", "gold": "\\frac{7}{2}", "pred": "\\dfrac{7}{2}", "ok": true, "finish_reason": "stop", "completion_tokens": 1258, "error": ""}
+{"idx": 498, "level": 5, "subject": "Intermediate Algebra", "gold": "-1", "pred": "-1", "ok": true, "finish_reason": "stop", "completion_tokens": 613, "error": ""}
+{"idx": 499, "level": 4, "subject": "Geometry", "gold": "106^\\circ", "pred": "106^\\circ", "ok": true, "finish_reason": "stop", "completion_tokens": 727, "error": ""}
