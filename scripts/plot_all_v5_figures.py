@@ -231,7 +231,7 @@ def make_fig2() -> None:
     ax1.set_xticks(xa)
     ax1.set_xticklabels(methods, fontsize=7.8)
     ax1.set_ylim(0, 35.0)
-    ax1.set_ylabel("WikiText-2 PPL Increase vs. IQ4_NL (%)")
+    ax1.set_ylabel("FineWeb-Edu PPL Increase vs. IQ4_NL (%)")
     ax1.set_title("(a) Iso-Size 2.88 GB Pilot (Qwen4-35B)", pad=8)
     ax1.grid(True, axis="y", linestyle=":", alpha=0.4, zorder=0)
 
@@ -363,19 +363,19 @@ def make_fig3() -> None:
     w = 0.36
     ax2.bar(x - w / 2, before, w, label="Zero-Train Base", color=C_LIGHT_SLATE, edgecolor=C_INK, lw=0.65, zorder=3)
     b_aft = ax2.bar(x + w / 2, after, w, label="After +0 B Recovery", color=C_BLUE, edgecolor=C_INK, lw=0.65, zorder=3)
-    for b, v0, v1 in zip(b_aft, before, after):
+    for idx_b, (b, v0, v1) in enumerate(zip(b_aft, before, after)):
         pct = (v1 / v0 - 1.0) * 100.0
+        top_y = max(v0, v1) + 0.016
         ax2.text(
-            b.get_x() + b.get_width() * 0.72, v1 + 0.017, f"{pct:+.1f}%",
+            x[idx_b], top_y, f"{pct:+.1f}%",
             ha="center", va="bottom", fontsize=7.1, fontweight="bold", color=C_DARK_BLUE,
-            bbox=dict(boxstyle="round,pad=0.07", facecolor="white", edgecolor="none", alpha=0.88),
             zorder=5,
         )
     ax2.set_xticks(x)
     ax2.set_xticklabels(comp_labels, fontsize=7.0)
     ax2.set_ylabel("Real llama.cpp CUDA Wiki KLD")
     ax2.set_title("(b) Real CUDA Wiki KLD Before vs. After Recovery", pad=8)
-    ax2.set_ylim(0, max(before) * 1.18)
+    ax2.set_ylim(0, max(before) * 1.22)
     ax2.legend(loc="upper left", fontsize=7.5)
     ax2.grid(True, axis="y", linestyle=":", alpha=0.4, zorder=0)
 
