@@ -98,14 +98,14 @@ def make_fig1() -> None:
     )
 
     tok_box = patches.FancyBboxPatch(
-        (43.8, 0.605), 5.6, 0.240,
+        (43.2, 0.605), 6.8, 0.240,
         boxstyle="round,pad=0.01,rounding_size=0.015",
         facecolor="#FFEBEE", edgecolor=C_RED, linewidth=0.9, linestyle="--", alpha=0.80, zorder=1,
     )
     ax1.add_patch(tok_box)
     ax1.text(
         46.6, 0.612, "Anisotropic\nToken Emb.",
-        fontsize=7.1, color=C_DARK_RED, fontweight="bold", va="bottom", ha="center", zorder=2,
+        fontsize=7.0, color=C_DARK_RED, fontweight="bold", va="bottom", ha="center", zorder=2,
     )
 
     pts = [
@@ -179,7 +179,7 @@ def make_fig1() -> None:
     )
     ax2.text(
         0.04, 0.94, inset_txt, transform=ax2.transAxes,
-        fontsize=7.0, va="top", ha="left",
+        fontsize=6.6, fontfamily="DejaVu Sans Mono", va="top", ha="left",
         bbox=dict(boxstyle="round,pad=0.32", facecolor="#F8FAFC", edgecolor="#B0BEC5", linewidth=0.75),
         zorder=6,
     )
@@ -207,7 +207,7 @@ def make_fig2() -> None:
     )
     fig.subplots_adjust(wspace=0.28, left=0.07, right=0.985, top=0.87, bottom=0.18)
 
-    methods = ["1-Bit Q1_0\n(unrotated)", "Hadamard\n1-Bit", "Low-Rank\nSVD (r=32)", "Hash Fold\n(4-way)"]
+    methods = ["1-Bit Q1_0\n(unrotated)", "Hadamard\n1-Bit", "Low-Rank\nSVD (r=32)", "Modulo 4$\\times$\nTruncation"]
     dppl = [
         pilot["1bit_row"]["delta_ppl_pct"],
         pilot["had_1bit"]["delta_ppl_pct"],
@@ -224,7 +224,7 @@ def make_fig2() -> None:
         )
     ax1.text(
         0.04, 0.93,
-        "4.0$\\times$ compression (2.88 GB PLE)\nQ1_0 vs. SVD: 2.4$\\times$ less PPL loss\nQ1_0 vs. Fold: 10.7$\\times$ less PPL loss",
+        "4.0$\\times$ compression (2.88 GB PLE)\nQ1_0 vs. SVD: 2.4$\\times$ less PPL loss\nQ1_0 vs. Mod-4$\\times$: 10.7$\\times$ less PPL loss",
         transform=ax1.transAxes, fontsize=7.1, va="top", ha="left", color=C_INK,
         bbox=dict(boxstyle="round,pad=0.30", facecolor="#F8FAFC", edgecolor="#B0BEC5", lw=0.75),
     )
@@ -609,14 +609,14 @@ def make_fig5() -> None:
         23.40: (0, 6),
         17.42: (0, 6),
         14.54: (6, 6),
-        12.21: (14, 3),
+        12.21: (10, 7),    # Cleanly ABOVE the 75.2% teal dotted baseline!
         11.52: (11, 5),
     }
     mmlu_offsets = {
         23.40: (0, -12),
         18.49: (0, 7),     # Clearly ABOVE the 18.49 peak (76.8%)!
         17.42: (0, -12),   # Clearly BELOW the 17.42 dip (74.4%)!
-        14.54: (-9, -14),  # Clean open space below-left of 14.54 (75.2%), clear of drop to 12.21!
+        15.61: (0, 7),     # Explicitly labels 15.61 GB peak (76.8%) above its square!
         11.52: (0, -12),   # Clearly below 11.52 (68.0%)!
     }
     for i in order:
@@ -627,6 +627,13 @@ def make_fig5() -> None:
         if sz_r in mmlu_offsets:
             dx, dy = mmlu_offsets[sz_r]
             ax2.annotate(f"{mmlus[i]:.1f}%", (szs[i], mmlus[i]), xytext=(dx, dy), textcoords="offset points", ha="center", fontsize=6.6, color=C_DARK_TEAL)
+    # Explicit leader-line callout for 14.54 GB MMLU-Pro (75.2%) so it cannot be misread under 15.61 GB!
+    ax2.annotate(
+        "75.2%", xy=(14.54, 75.2), xytext=(15.4, 67.2),
+        ha="center", va="center", fontsize=6.6, color=C_DARK_TEAL,
+        arrowprops=dict(arrowstyle="-", color=C_TEAL, lw=0.75, shrinkA=1, shrinkB=3),
+        zorder=6,
+    )
 
     ax2.set_xlabel("Model Size (GB)")
     ax2.set_ylabel("Accuracy (%)")

@@ -10,7 +10,7 @@ Official reproducibility package, 48 per-item benchmark JSONLs, unified figure s
 - **Variance-Preserving `Q2_0-VP`:** Fixes un-normalized 35-layer AltUp multiplicative gating on `Gemma-3n-E4B` (`3.85–3.89×` lower Wiki/Code KLD vs. non-VP `Q2_0-opt`, `0.2938 → 0.0763`).
 - **Native Scalar vs. Custom Codebooks:** From an identical `Q8_0` source, native 1-bit `Q1_0` (`2.88 GB`) stays within `0.0017–0.0037` WikiText-2 KLD of 1-bit Product Quantization and Hot-1% Zipf tiering (`0.0065` for 2-bit `Q2_0-opt` vs. 2-bit PQ).
 - **Functional Dissociation & Causal Verification:** Reasoning/code (`MATH-500`, `GSM8K`, `HumanEval`) show no statistically significant drop under 1-bit `Q1_0` PLE (`p ≥ 0.34`), whereas closed-book factual recall (`PopQA`, `TriviaQA`) degrades selectively (`6/8` DiD contrasts survive Holm–Bonferroni, `p_Holm ≤ 0.021`). Restoring only `0.0248%` entity-linked rows (`39,700` rows) recovers `77.3%` of the PopQA Test-500 gap to `Q8_0` (`27.0% → 33.8%`, **`+6.80 pp`**, `p = 5.4e-6`).
-- **Serving & Memory:** On M5 Pro (24 GB) and RTX 5090, `Q1_0`/`Q2_0-opt` cut single-start CPU `mmap` load `6.7×` and CPU-`mmap` macOS swap `6.1–8.9×` (`2.3–2.4×` with Metal-resident `Q1_0`), while GPU-resident `Q1_0` (`2.68 GiB`) cuts RTX 5090 cold TTFT by `11.7%`.
+- **Serving & Memory:** On M5 Pro (24 GB) and RTX 5090, 1-bit `Q1_0` (`2.68 GiB`) drops below `llama.cpp`'s `4 GiB` `--lazy-mode auto` threshold, enabling GPU/Metal residency via `-ot` (cutting M5 Pro compressed memory `1.6–1.7 GiB` and raising raw step speed `5.7–7.0%`, while `Q2_0-opt` achieves peak 16K warm MTP throughput at `80.8 tok/s`) and lowering RTX 5090 cold TTFT `6.1–11.7%` (`176.0 ms`).
 
 ---
 
@@ -50,14 +50,14 @@ To keep the main paper free of internal experiment shorthand, the paper uses cle
 
 | Paper Label | Internal Code / Log Identifier | Definition |
 |---|---|---|
-| `Hessian-2B` | `S4-H1` / `s4h1` | Early MoE blocks upgraded to `IQ2_S`/`IQ3_XXS` (`12.73 GB` Shard 1) |
-| `Hessian-2B` (`η=0.60`) | `S4-H1-g060` | Checkpoint interpolation `θ(0.60) = θ_0 + 0.60(θ_rec - θ_0)` |
+| `Hessian-2B` | `S4-H1` / `s4h1` | 27 `down_proj` (`IQ3_S`) + 80 `hc_*_up` (`Q6_K`) + Stage-2 recovery (`12.73 GB` Shard 1) |
+| `Hessian-2B` (`η=0.60`) | `S4-H1-g060` | Interpolation `θ(0.60) = θ_0 + 0.60(θ_rec - θ_0)` between Stage 1 and Stage 2 |
 | `MTP-2B` | `Fast2B` / `fast2b` | `UD-IQ2_XXS` experts with 2-bit quantized MTP draft head (`11.66 GB`) |
 | `+Rec` | `Rec` / `joint_*` | 62-step `+0 B` Forward-KL recovery on 369 lossless/`Q8_0` non-expert tensors |
 | `Q1_0` (from `IQ4_NL`) | `fromIQ4` / `q1_fromIQ4` | Direct re-quantization of public `IQ4_NL` PLE shard to `Q1_0` |
 | `UD-IQ2_XXS` | `ud2` | Public Unsloth dynamic 2-bit MoE backbone (`11.88 GB` Shard 1) |
 | AdamW (FP32 master) | `FP32MasterAdamW` | AdamW optimizer with FP32 master copies for `BF16`/`F16`/`Q8_0` tensors |
-| `--load-mode none` | `iq4nl_cpu_nommap_n0` | Eager CPU PLE loading without lazy `mmap` in `llama-server` |
+| `--load-mode none` | `iq4nl_cpu_nommap_n0` | Sequential `--load-mode none` run (without `--lazy-mode off`; warm OS cache) |
 
 ---
 
