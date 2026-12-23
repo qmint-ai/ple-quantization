@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Minimal standalone reproducer for Paper 4 (DOI: 10.5281/zenodo.25284115):
 1. Reproduces upstream llama.cpp `quantize_row_q2_0_ref` bug (q=3 occurs 0.00%, q=1 collapses 79.57%).
-2. Verifies Proposition 2: Signed Q2_0-opt achieves MSE 0.1231 (4.18x lower than stock, +4.76% vs 2-bit Lloyd-Max).
+2. Verifies Proposition 1 (Proposition 2 in v3): Signed Q2_0-opt achieves MSE 0.1231 (4.18x lower than stock, +4.76% vs 2-bit Lloyd-Max).
 3. Verifies Variance-Preserving Q2_0-VP (exact block L2 norm preservation for un-normalized AltUp gates).
 """
 from __future__ import annotations
@@ -20,7 +20,7 @@ def quantize_q2_0_stock(G: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
 
 
 def quantize_q2_0_signed_opt(G: np.ndarray, vp: bool = False) -> tuple[np.ndarray, np.ndarray]:
-    """Signed Q2_0-opt (Proposition 2) or Variance-Preserving Q2_0-VP (0 runtime/ABI changes)."""
+    """Signed Q2_0-opt (Proposition 1; Proposition 2 in v3) or Variance-Preserving Q2_0-VP (0 runtime/ABI changes)."""
     std = np.sqrt(np.mean(G**2, axis=1, keepdims=True)).clip(min=1e-8)
     best_err = np.full((len(G), 1), np.inf, dtype=np.float32)
     d_best = np.zeros((len(G), 1), dtype=np.float32)
@@ -72,7 +72,7 @@ def main() -> None:
     print(f"  Stock Q2_0-stk MSE = {mse_stk:.5f}  ({mse_stk / mse_lm:.2f}x asymptotic 2-bit Lloyd-Max)")
     print(f"  Stock norm ratio   = {np.mean(np.linalg.norm(rec_stk, axis=1) / np.linalg.norm(G, axis=1)):.4f}")
 
-    print("\n=== Proposition 2: Signed Q2_0-opt (0 extra bits, 0 runtime changes) ===")
+    print("\n=== Proposition 1 (v3: Prop. 2): Signed Q2_0-opt (0 extra bits, 0 runtime changes) ===")
     for lvl in range(4):
         print(f"  P(q = {lvl}) = {np.mean(q_opt == lvl) * 100:6.2f}%")
     print(f"  Signed Q2_0-opt MSE = {mse_opt:.5f}  (+{(mse_opt / mse_lm - 1) * 100:.2f}% vs 2b LM; {mse_stk / mse_opt:.2f}x lower than stock!)")

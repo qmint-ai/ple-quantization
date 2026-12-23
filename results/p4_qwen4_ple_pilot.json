@@ -1,0 +1,192 @@
+{
+  "model": "Qwen4-35B-A3B (UD-IQ2_XXS, 11.88 GB shard1 + 11.52 GB PLE shard2)",
+  "anatomy": {
+    "n_rows_total": 160003584,
+    "dim": 128,
+    "orig_gb": 11.52,
+    "row_norm_p10_p50_p90": [
+      2.5121,
+      2.7725,
+      3.054
+    ],
+    "svd_cumvar_r16_r32_r64_r96": {
+      "r16": 14.35,
+      "r32": 27.43,
+      "r64": 52.58,
+      "r96": 76.77
+    },
+    "peak_to_rms_raw_vs_hadamard": [
+      2.831,
+      2.834
+    ],
+    "kurtosis_raw_vs_hadamard": [
+      2.963,
+      2.955
+    ]
+  },
+  "exact_iq4nl": {
+    "size_gb": 11.52,
+    "ppl": 7.0696,
+    "arc": 93.33,
+    "mmlu": 80.0
+  },
+  "regimes": {
+    "zero": {
+      "size_gb": 0.0,
+      "saved_gb": 11.52,
+      "ppl": 41.9737,
+      "delta_ppl_pct": 493.72,
+      "top1_match_pct": 39.9,
+      "kl_vs_exact": 1.86131,
+      "ple_cos": null,
+      "ple_rel_mse_pct": null,
+      "arc": 22.0,
+      "mmlu": 20.67
+    },
+    "2bit_g32": {
+      "size_gb": 5.76,
+      "saved_gb": 5.76,
+      "ppl": 7.1012,
+      "delta_ppl_pct": 0.45,
+      "top1_match_pct": 92.51,
+      "kl_vs_exact": 0.02796,
+      "ple_cos": 0.9422,
+      "ple_rel_mse_pct": 11.34,
+      "arc": 94.67,
+      "mmlu": 79.33
+    },
+    "2bit_row": {
+      "size_gb": 4.48,
+      "saved_gb": 7.04,
+      "ppl": 7.1126,
+      "delta_ppl_pct": 0.61,
+      "top1_match_pct": 91.84,
+      "kl_vs_exact": 0.03013,
+      "ple_cos": 0.9398,
+      "ple_rel_mse_pct": 11.77,
+      "arc": null,
+      "mmlu": null
+    },
+    "had_2bit": {
+      "size_gb": 4.48,
+      "saved_gb": 7.04,
+      "ppl": 7.1039,
+      "delta_ppl_pct": 0.49,
+      "top1_match_pct": 91.95,
+      "kl_vs_exact": 0.02877,
+      "ple_cos": 0.9407,
+      "ple_rel_mse_pct": 11.58,
+      "arc": 96.0,
+      "mmlu": 79.33
+    },
+    "ternary_row": {
+      "size_gb": 3.52,
+      "saved_gb": 8.0,
+      "ppl": 7.14,
+      "delta_ppl_pct": 1.0,
+      "top1_match_pct": 91.25,
+      "kl_vs_exact": 0.03615,
+      "ple_cos": 0.9014,
+      "ple_rel_mse_pct": 18.73,
+      "arc": null,
+      "mmlu": null
+    },
+    "had_ternary": {
+      "size_gb": 3.52,
+      "saved_gb": 8.0,
+      "ppl": 7.1587,
+      "delta_ppl_pct": 1.26,
+      "top1_match_pct": 90.96,
+      "kl_vs_exact": 0.03804,
+      "ple_cos": 0.9016,
+      "ple_rel_mse_pct": 18.71,
+      "arc": 94.67,
+      "mmlu": 77.33
+    },
+    "1bit_g32": {
+      "size_gb": 3.84,
+      "saved_gb": 7.68,
+      "ppl": 7.2508,
+      "delta_ppl_pct": 2.56,
+      "top1_match_pct": 88.7,
+      "kl_vs_exact": 0.06136,
+      "ple_cos": 0.8025,
+      "ple_rel_mse_pct": 35.55,
+      "arc": 92.0,
+      "mmlu": 79.33
+    },
+    "1bit_row": {
+      "size_gb": 2.88,
+      "saved_gb": 8.64,
+      "ppl": 7.2678,
+      "delta_ppl_pct": 2.8,
+      "top1_match_pct": 89.05,
+      "kl_vs_exact": 0.06242,
+      "ple_cos": 0.7972,
+      "ple_rel_mse_pct": 36.42,
+      "arc": null,
+      "mmlu": null
+    },
+    "had_1bit": {
+      "size_gb": 2.88,
+      "saved_gb": 8.64,
+      "ppl": 7.2568,
+      "delta_ppl_pct": 2.65,
+      "top1_match_pct": 89.14,
+      "kl_vs_exact": 0.06025,
+      "ple_cos": 0.7996,
+      "ple_rel_mse_pct": 36.04,
+      "arc": 94.0,
+      "mmlu": 78.67
+    },
+    "svd_r64": {
+      "size_gb": 5.76,
+      "saved_gb": 5.76,
+      "ppl": 7.3013,
+      "delta_ppl_pct": 3.28,
+      "top1_match_pct": 87.45,
+      "kl_vs_exact": 0.08024,
+      "ple_cos": 0.7283,
+      "ple_rel_mse_pct": 46.41,
+      "arc": null,
+      "mmlu": null
+    },
+    "svd_r32": {
+      "size_gb": 2.88,
+      "saved_gb": 8.64,
+      "ppl": 7.5502,
+      "delta_ppl_pct": 6.8,
+      "top1_match_pct": 83.79,
+      "kl_vs_exact": 0.13329,
+      "ple_cos": 0.5338,
+      "ple_rel_mse_pct": 70.85,
+      "arc": 91.33,
+      "mmlu": 77.33
+    },
+    "svd_r32_2bit": {
+      "size_gb": 1.6,
+      "saved_gb": 9.92,
+      "ppl": 7.5273,
+      "delta_ppl_pct": 6.47,
+      "top1_match_pct": 84.66,
+      "kl_vs_exact": 0.13081,
+      "ple_cos": 0.5042,
+      "ple_rel_mse_pct": 74.07,
+      "arc": 92.0,
+      "mmlu": 77.33
+    },
+    "fold_4x": {
+      "size_gb": 2.88,
+      "saved_gb": 8.64,
+      "ppl": 9.1846,
+      "delta_ppl_pct": 29.92,
+      "top1_match_pct": 74.55,
+      "kl_vs_exact": 0.3679,
+      "ple_cos": null,
+      "ple_rel_mse_pct": null,
+      "arc": 89.33,
+      "mmlu": 72.67
+    }
+  },
+  "elapsed_s": 1219.8
+}

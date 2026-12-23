@@ -1,0 +1,437 @@
+{
+  "models": {
+    "stock_unsloth_iq2_iq4ple_23gb": {
+      "tag": "stock_unsloth_iq2_iq4ple_23gb",
+      "model": "Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf",
+      "size_gb": 11.877,
+      "ple_cpu_offload": true,
+      "load_s": 6.02,
+      "cuda_model_mb": 0,
+      "cpu_model_mb": 0,
+      "vram_32kx4_mb": 17662,
+      "hard_bench": {
+        "tag": "stock_unsloth_iq2_iq4ple_23gb",
+        "thinking": false,
+        "math": {
+          "n": 100,
+          "correct": 84,
+          "acc_pct": 84.0,
+          "truncated": 6,
+          "thinking": false,
+          "max_tokens": 2048,
+          "by_level": {
+            "1": "5/5",
+            "2": "21/21",
+            "3": "14/17",
+            "4": "24/30",
+            "5": "20/27"
+          },
+          "sec": 134.5
+        },
+        "mmlu_pro": {
+          "n": 250,
+          "correct": 188,
+          "acc_pct": 75.2,
+          "sec": 124.1
+        },
+        "niah": {
+          "16K": {
+            "passed": 5,
+            "total": 5
+          },
+          "28K": {
+            "passed": 5,
+            "total": 5
+          },
+          "sec": 25.1
+        }
+      },
+      "vram_32kx4_peak_mb": 17830,
+      "speed": {
+        "n0": {
+          "decode_tps": 183.44,
+          "prefill_tps": 631.2,
+          "total_gen_tok": 4038,
+          "vram_mb": 14586,
+          "wall_s": 23.1
+        },
+        "n2": {
+          "decode_tps": 269.2,
+          "prefill_tps": 598.1,
+          "total_gen_tok": 4057,
+          "vram_mb": 15294,
+          "wall_s": 16.2
+        },
+        "n4": {
+          "decode_tps": 230.47,
+          "prefill_tps": 583.9,
+          "total_gen_tok": 4017,
+          "vram_mb": 15296,
+          "wall_s": 18.6
+        }
+      }
+    },
+    "s4h1_q2opt_17gb": {
+      "tag": "s4h1_q2opt_17gb",
+      "model": "Qwen4-35B-SingleShard-17.8GB-S4H1-Q2optPLE.gguf",
+      "size_gb": 18.489,
+      "ple_cpu_offload": false,
+      "load_s": 4.51,
+      "cuda_model_mb": 0,
+      "cpu_model_mb": 0,
+      "vram_32kx4_mb": 18476,
+      "hard_bench": {
+        "tag": "s4h1_q2opt_17gb",
+        "thinking": false,
+        "math": {
+          "n": 100,
+          "correct": 86,
+          "acc_pct": 86.0,
+          "truncated": 2,
+          "thinking": false,
+          "max_tokens": 2048,
+          "by_level": {
+            "1": "5/5",
+            "2": "21/21",
+            "3": "13/17",
+            "4": "26/30",
+            "5": "21/27"
+          },
+          "sec": 103.4
+        },
+        "mmlu_pro": {
+          "n": 250,
+          "correct": 192,
+          "acc_pct": 76.8,
+          "sec": 103.6
+        },
+        "niah": {
+          "16K": {
+            "passed": 5,
+            "total": 5
+          },
+          "28K": {
+            "passed": 5,
+            "total": 5
+          },
+          "sec": 25.2
+        }
+      },
+      "vram_32kx4_peak_mb": 18630,
+      "speed": {
+        "n0": {
+          "decode_tps": 177.91,
+          "prefill_tps": 609.0,
+          "total_gen_tok": 4035,
+          "vram_mb": 15400,
+          "wall_s": 23.8
+        },
+        "n2": {
+          "decode_tps": 264.39,
+          "prefill_tps": 580.3,
+          "total_gen_tok": 4034,
+          "vram_mb": 16108,
+          "wall_s": 16.4
+        },
+        "n4": {
+          "decode_tps": 239.59,
+          "prefill_tps": 577.6,
+          "total_gen_tok": 4062,
+          "vram_mb": 16110,
+          "wall_s": 18.1
+        }
+      }
+    },
+    "s4h1_q1_15gb": {
+      "tag": "s4h1_q1_15gb",
+      "model": "Qwen4-35B-SingleShard-15.0GB-S4H1-Q1PLE.gguf",
+      "size_gb": 15.609,
+      "ple_cpu_offload": false,
+      "load_s": 4.51,
+      "cuda_model_mb": 0,
+      "cpu_model_mb": 0,
+      "vram_32kx4_mb": 18476,
+      "hard_bench": {
+        "tag": "s4h1_q1_15gb",
+        "thinking": false,
+        "math": {
+          "n": 100,
+          "correct": 86,
+          "acc_pct": 86.0,
+          "truncated": 3,
+          "thinking": false,
+          "max_tokens": 2048,
+          "by_level": {
+            "1": "5/5",
+            "2": "20/21",
+            "3": "14/17",
+            "4": "23/30",
+            "5": "24/27"
+          },
+          "sec": 112.6
+        },
+        "mmlu_pro": {
+          "n": 250,
+          "correct": 192,
+          "acc_pct": 76.8,
+          "sec": 116.8
+        },
+        "niah": {
+          "16K": {
+            "passed": 5,
+            "total": 5
+          },
+          "28K": {
+            "passed": 5,
+            "total": 5
+          },
+          "sec": 25.0
+        }
+      },
+      "vram_32kx4_peak_mb": 18644,
+      "speed": {
+        "n0": {
+          "decode_tps": 198.61,
+          "prefill_tps": 649.5,
+          "total_gen_tok": 4064,
+          "vram_mb": 15400,
+          "wall_s": 21.5
+        },
+        "n2": {
+          "decode_tps": 285.64,
+          "prefill_tps": 601.8,
+          "total_gen_tok": 4053,
+          "vram_mb": 16108,
+          "wall_s": 15.3
+        },
+        "n4": {
+          "decode_tps": 244.73,
+          "prefill_tps": 588.5,
+          "total_gen_tok": 4048,
+          "vram_mb": 16110,
+          "wall_s": 17.7
+        }
+      }
+    },
+    "base_fast2b_q1ple_14gb_0train": {
+      "tag": "base_fast2b_q1ple_14gb_0train",
+      "model": "Qwen4-35B-SingleShard-14.5GB-Fast2B-Q1PLE.gguf",
+      "size_gb": 14.536,
+      "ple_cpu_offload": false,
+      "load_s": 7.01,
+      "cuda_model_mb": 0,
+      "cpu_model_mb": 0,
+      "vram_32kx4_mb": 17452,
+      "hard_bench": {
+        "tag": "base_fast2b_q1ple_14gb_0train",
+        "thinking": false,
+        "math": {
+          "n": 100,
+          "correct": 84,
+          "acc_pct": 84.0,
+          "truncated": 5,
+          "thinking": false,
+          "max_tokens": 2048,
+          "by_level": {
+            "1": "5/5",
+            "2": "21/21",
+            "3": "14/17",
+            "4": "24/30",
+            "5": "20/27"
+          },
+          "sec": 115.5
+        },
+        "mmlu_pro": {
+          "n": 250,
+          "correct": 192,
+          "acc_pct": 76.8,
+          "sec": 120.7
+        },
+        "niah": {
+          "16K": {
+            "passed": 5,
+            "total": 5
+          },
+          "28K": {
+            "passed": 5,
+            "total": 5
+          },
+          "sec": 24.5
+        }
+      },
+      "vram_32kx4_peak_mb": 17618
+    },
+    "rec_joint_q1_14gb": {
+      "tag": "rec_joint_q1_14gb",
+      "model": "Qwen4-joint_q1_14gb-g100.gguf",
+      "size_gb": 14.536,
+      "ple_cpu_offload": false,
+      "load_s": 6.51,
+      "cuda_model_mb": 0,
+      "cpu_model_mb": 0,
+      "vram_32kx4_mb": 17452,
+      "hard_bench": {
+        "tag": "rec_joint_q1_14gb",
+        "thinking": false,
+        "math": {
+          "n": 100,
+          "correct": 86,
+          "acc_pct": 86.0,
+          "truncated": 7,
+          "thinking": false,
+          "max_tokens": 2048,
+          "by_level": {
+            "1": "5/5",
+            "2": "20/21",
+            "3": "16/17",
+            "4": "25/30",
+            "5": "20/27"
+          },
+          "sec": 113.9
+        },
+        "mmlu_pro": {
+          "n": 250,
+          "correct": 188,
+          "acc_pct": 75.2,
+          "sec": 119.0
+        },
+        "niah": {
+          "16K": {
+            "passed": 5,
+            "total": 5
+          },
+          "28K": {
+            "passed": 5,
+            "total": 5
+          },
+          "sec": 24.8
+        }
+      },
+      "vram_32kx4_peak_mb": 17620,
+      "speed": {
+        "n0": {
+          "decode_tps": 204.83,
+          "prefill_tps": 638.5,
+          "total_gen_tok": 4041,
+          "vram_mb": 14586,
+          "wall_s": 20.8
+        },
+        "n2": {
+          "decode_tps": 296.94,
+          "prefill_tps": 589.6,
+          "total_gen_tok": 4025,
+          "vram_mb": 15084,
+          "wall_s": 14.7
+        },
+        "n4": {
+          "decode_tps": 275.0,
+          "prefill_tps": 573.2,
+          "total_gen_tok": 4025,
+          "vram_mb": 15086,
+          "wall_s": 15.8
+        }
+      }
+    },
+    "rec_joint_q2_17gb": {
+      "tag": "rec_joint_q2_17gb",
+      "model": "Qwen4-joint_q2_17gb-g100.gguf",
+      "size_gb": 17.416,
+      "ple_cpu_offload": false,
+      "load_s": 5.06,
+      "cuda_model_mb": 0,
+      "cpu_model_mb": 0,
+      "vram_32kx4_mb": 17452,
+      "hard_bench": {
+        "tag": "rec_joint_q2_17gb",
+        "thinking": false,
+        "math": {
+          "n": 100,
+          "correct": 88,
+          "acc_pct": 88.0,
+          "truncated": 3,
+          "thinking": false,
+          "max_tokens": 2048,
+          "by_level": {
+            "1": "5/5",
+            "2": "21/21",
+            "3": "16/17",
+            "4": "25/30",
+            "5": "21/27"
+          },
+          "sec": 119.3
+        },
+        "mmlu_pro": {
+          "n": 250,
+          "correct": 186,
+          "acc_pct": 74.4,
+          "sec": 113.0
+        },
+        "niah": {
+          "16K": {
+            "passed": 5,
+            "total": 5
+          },
+          "28K": {
+            "passed": 5,
+            "total": 5
+          },
+          "sec": 24.7
+        }
+      },
+      "vram_32kx4_peak_mb": 17618,
+      "speed": {
+        "n0": {
+          "decode_tps": 199.07,
+          "prefill_tps": 634.4,
+          "total_gen_tok": 4044,
+          "vram_mb": 14586,
+          "wall_s": 21.4
+        },
+        "n2": {
+          "decode_tps": 288.05,
+          "prefill_tps": 567.7,
+          "total_gen_tok": 4017,
+          "vram_mb": 15084,
+          "wall_s": 15.1
+        },
+        "n4": {
+          "decode_tps": 275.27,
+          "prefill_tps": 579.4,
+          "total_gen_tok": 4017,
+          "vram_mb": 15086,
+          "wall_s": 15.7
+        }
+      }
+    }
+  },
+  "s4h1_kld": {
+    "s4h1_q2opt_17gb": {
+      "gguf": "Qwen4-35B-SingleShard-17.8GB-S4H1-Q2optPLE.gguf",
+      "size_gb": 18.489,
+      "wiki": {
+        "kld": 0.19663,
+        "ppl": 5.7256,
+        "same_top_p": 82.959
+      },
+      "code": {
+        "kld": 0.09725,
+        "ppl": 1.8159,
+        "same_top_p": 93.858
+      }
+    },
+    "s4h1_q1_15gb": {
+      "gguf": "Qwen4-35B-SingleShard-15.0GB-S4H1-Q1PLE.gguf",
+      "size_gb": 15.609,
+      "wiki": {
+        "kld": 0.22912,
+        "ppl": 5.827,
+        "same_top_p": 81.9
+      },
+      "code": {
+        "kld": 0.10817,
+        "ppl": 1.8343,
+        "same_top_p": 93.939
+      }
+    }
+  }
+}
