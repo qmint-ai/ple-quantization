@@ -53,10 +53,10 @@ To keep the main paper free of internal experiment shorthand, the paper uses cle
 | `Hessian-2B` | `S4-H1` / `s4h1` | Early MoE blocks upgraded to `IQ2_S`/`IQ3_XXS` (`12.73 GB` Shard 1) |
 | `Hessian-2B` (`η=0.60`) | `S4-H1-g060` | Checkpoint interpolation `θ(0.60) = θ_0 + 0.60(θ_rec - θ_0)` |
 | `MTP-2B` | `Fast2B` / `fast2b` | `UD-IQ2_XXS` experts with 2-bit quantized MTP draft head (`11.66 GB`) |
-| `+Rec` | `Rec` / `joint_*` | 62-step `+0 B` Forward-KL recovery on 369 lossless non-expert tensors |
+| `+Rec` | `Rec` / `joint_*` | 62-step `+0 B` Forward-KL recovery on 369 lossless/`Q8_0` non-expert tensors |
 | `Q1_0` (from `IQ4_NL`) | `fromIQ4` / `q1_fromIQ4` | Direct re-quantization of public `IQ4_NL` PLE shard to `Q1_0` |
 | `UD-IQ2_XXS` | `ud2` | Public Unsloth dynamic 2-bit MoE backbone (`11.88 GB` Shard 1) |
-| AdamW (FP32 master) | `FP32MasterAdamW` | AdamW optimizer maintaining FP32 master copies for BF16/F16 tensors |
+| AdamW (FP32 master) | `FP32MasterAdamW` | AdamW optimizer with FP32 master copies for `BF16`/`F16`/`Q8_0` tensors |
 | `--load-mode none` | `iq4nl_cpu_nommap_n0` | Eager CPU PLE loading without lazy `mmap` in `llama-server` |
 
 ---

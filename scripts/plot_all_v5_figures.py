@@ -641,7 +641,7 @@ def make_fig5() -> None:
     # Panel (c): Dual-Hardware n=2 Throughput (Table 9 RTX 5090 + Controlled N=10 Table 10 M5 Pro!)
     sp_labels = [
         "RTX 5090\nStock\n23.4 GB",
-        "RTX 5090\nMTP-2B+Q1_0\n14.5 GB",
+        "RTX 5090\nMTP-2B+Q1_0\n+Rec (14.5 GB)",
         "M5 Pro\nIQ4_NL\n24.2 GB",
         "M5 Pro\nQ2_0-opt\n18.5 GB",
         "M5 Pro\nQ1_0 MTL0\n15.6 GB*",
