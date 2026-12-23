@@ -616,7 +616,7 @@ def make_fig5() -> None:
         23.40: (0, -12),
         18.49: (0, 7),     # Clearly ABOVE the 18.49 peak (76.8%)!
         17.42: (0, -12),   # Clearly BELOW the 17.42 dip (74.4%)!
-        14.54: (2, -13),   # Clean open space BELOW 14.54 (75.2%), clear of both 15.61 and blue line!
+        14.54: (-9, -14),  # Clean open space below-left of 14.54 (75.2%), clear of drop to 12.21!
         11.52: (0, -12),   # Clearly below 11.52 (68.0%)!
     }
     for i in order:
@@ -631,7 +631,8 @@ def make_fig5() -> None:
     ax2.set_xlabel("Model Size (GB)")
     ax2.set_ylabel("Accuracy (%)")
     ax2.set_title("(b) Downstream Reasoning", pad=8)
-    ax2.set_xlim(10.0, 25.0)
+    ax2.set_xlim(9.8, 25.0)
+    ax2.set_xticks([24, 22, 20, 18, 16, 14, 12, 10])
     ax2.set_ylim(58, 95)
     ax2.invert_xaxis()
     ax2.legend(loc="lower left", fontsize=7.0)
@@ -641,9 +642,9 @@ def make_fig5() -> None:
     sp_labels = [
         "RTX 5090\nStock\n23.4 GB",
         "RTX 5090\nMTP-2B+Q1_0\n14.5 GB",
-        "M5 Pro\nIQ4_NL\n23.4 GB",
-        "M5 Pro\nQ2_0-opt\n17.6 GB",
-        "M5 Pro\nQ1_0 MTL0\n(-fit off)",
+        "M5 Pro\nIQ4_NL\n24.2 GB",
+        "M5 Pro\nQ2_0-opt\n18.5 GB",
+        "M5 Pro\nQ1_0 MTL0\n15.6 GB*",
     ]
     sp_vals = [
         p3["models"]["stock_unsloth_iq2_iq4ple_23gb"]["speed"]["n2"]["decode_tps"],
@@ -661,7 +662,7 @@ def make_fig5() -> None:
         ax3.text(b.get_x() + b.get_width() / 2.0, v + 5.5, f"{v:.1f}", ha="center", va="bottom", fontsize=7.1, fontweight="bold", color=C_INK)
 
     ax3.text(0.5, 336, "8K (Table 9)", ha="center", va="top", fontsize=6.6, color=C_SLATE, fontweight="bold")
-    ax3.text(3.0, 336, "16K N=10 Public Trunk\n(Table 10)", ha="center", va="top", fontsize=6.5, color=C_SLATE, fontweight="bold")
+    ax3.text(3.0, 336, "16K N=10 Hessian-2B\n(Table 10)", ha="center", va="top", fontsize=6.5, color=C_SLATE, fontweight="bold")
 
     ax3.set_xticks(x3)
     ax3.set_xticklabels(sp_labels, fontsize=6.3)
