@@ -138,7 +138,7 @@ def make_fig1() -> None:
     ax1.set_ylim(0.585, 1.028)
     ax1.set_xlabel("Top-25% Singular Value Energy (%)  $\\leftarrow$ flatter spectrum")
     ax1.set_ylabel("Normalized Effective Rank ($r_{\\mathrm{eff}} / d$)")
-    ax1.set_title("(a) 3-Family Embedding Phase Diagram ($\\gamma \\leq 0.041$)", pad=8)
+    ax1.set_title("(a) 3-Family Embedding Phase Diagram ($\\gamma \\leq 0.0411$)", pad=8)
     ax1.grid(True, linestyle=":", alpha=0.4, zorder=0)
 
     # Panel (b)
@@ -175,7 +175,7 @@ def make_fig1() -> None:
         "Qwen4 Linear/Attn MSE Reduction:\n"
         f"ffn_down_shexp: {lin['blk.10.ffn_down_shexp.weight']['stock_vs_signed_x']:.2f}$\\times$\n"
         f"ffn_gate_shexp: {lin['blk.20.ffn_gate_shexp.weight']['stock_vs_signed_x']:.2f}$\\times$\n"
-        f"attn_q.weight:  {lin['blk.3.attn_q.weight']['stock_vs_signed_x']:.2f}$\\times$"
+        f"attn_q:         {lin['blk.3.attn_q.weight']['stock_vs_signed_x']:.2f}$\\times$"
     )
     ax2.text(
         0.04, 0.94, inset_txt, transform=ax2.transAxes,
@@ -493,12 +493,12 @@ def make_fig4() -> None:
     ax2.axvline(3.5, color=C_SLATE, linestyle="--", linewidth=0.95, zorder=2)
 
     ax2.text(
-        1.5, 4.7, "Reasoning & Code\n(all p $\\geq$ 0.34, n.s.)",
+        1.5, 5.55, "Reasoning & Code\n(all p $\\geq$ 0.34, n.s.)",
         ha="center", va="top", fontsize=7.2, fontweight="bold", color=C_DARK_GREEN,
         bbox=dict(boxstyle="round,pad=0.22", facecolor="#E8F5E9", edgecolor="#81C784", lw=0.7),
     )
     ax2.text(
-        5.5, 4.7, "Closed-Book Entity Recall\n(Q1_0 drops, all p $\\leq$ .0015)",
+        5.5, 5.55, "Closed-Book Entity Recall\n(Q1_0 drops, all p $\\leq$ .0015)",
         ha="center", va="top", fontsize=7.2, fontweight="bold", color=C_DARK_RED,
         bbox=dict(boxstyle="round,pad=0.22", facecolor="#FFEBEE", edgecolor="#E57373", lw=0.7),
     )
@@ -509,7 +509,7 @@ def make_fig4() -> None:
 
     ax2.set_xticks(xb)
     ax2.set_xticklabels(cats, fontsize=6.5)
-    ax2.set_ylim(-13.2, 5.4)
+    ax2.set_ylim(-13.2, 6.2)
     ax2.set_ylabel("Accuracy Change vs. IQ4_NL (pp)")
     ax2.set_title("(b) Cross-Family Functional Dissociation (Qwen4 & Gemma-4)", pad=8)
     ax2.legend(loc="lower left", fontsize=7.1)
@@ -616,7 +616,7 @@ def make_fig5() -> None:
         23.40: (0, -12),
         18.49: (0, 7),     # Clearly ABOVE the 18.49 peak (76.8%)!
         17.42: (0, -12),   # Clearly BELOW the 17.42 dip (74.4%)!
-        14.54: (3, 7),     # Clean open space ABOVE 14.54 (75.2%), far from 74.4%!
+        14.54: (2, -13),   # Clean open space BELOW 14.54 (75.2%), clear of both 15.61 and blue line!
         11.52: (0, -12),   # Clearly below 11.52 (68.0%)!
     }
     for i in order:
@@ -643,7 +643,7 @@ def make_fig5() -> None:
         "RTX 5090\nMTP-2B+Q1_0\n14.5 GB",
         "M5 Pro\nIQ4_NL\n23.4 GB",
         "M5 Pro\nQ2_0-opt\n17.6 GB",
-        "M5 Pro\nQ1_0 MTL0\n14.8 GB",
+        "M5 Pro\nQ1_0 MTL0\n(-fit off)",
     ]
     sp_vals = [
         p3["models"]["stock_unsloth_iq2_iq4ple_23gb"]["speed"]["n2"]["decode_tps"],
