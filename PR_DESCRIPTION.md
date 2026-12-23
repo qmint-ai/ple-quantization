@@ -1,7 +1,7 @@
 # PR Draft for `ggml-org/llama.cpp`: Fix `quantize_row_q2_0_ref` (4.18× Lower MSE, Zero ABI/Dequantizer Changes)
 
 - **Patch file:** `upstream_llamacpp_q2_0_opt.patch`
-- **Base commit:** `e3d45162e5dbb80442fcf2f6e4c5e51a3526c33e` (`ggml/src/ggml-quants.c`)
+- **Base commit:** `2ed8d0971bdc7b488dd58d21fd6ce1a0dc2b5737` (`ggml/src/ggml-quants.c`)
 
 ## Problem
 In `ggml/src/ggml-quants.c`, `quantize_row_q2_0_ref` sets `d = max_j |x_j|` and encodes `q = clip(round(x_j / d) + 1, 0, 3)` for the asymmetric 2-bit grid `{-d, 0, +d, +2d}`:

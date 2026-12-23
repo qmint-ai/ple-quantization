@@ -55,7 +55,7 @@ def quantize_q2_0_signed_opt(G: np.ndarray, vp: bool = False) -> tuple[np.ndarra
 
 def main() -> None:
     rng = np.random.default_rng(42)
-    G = rng.standard_normal((50_000, 64)).astype(np.float32)
+    G = rng.standard_normal((250_000, 64)).astype(np.float32)
 
     q_stk, rec_stk = quantize_q2_0_stock(G)
     q_opt, rec_opt = quantize_q2_0_signed_opt(G, vp=False)
@@ -66,7 +66,7 @@ def main() -> None:
     mse_vp = float(np.mean((G - rec_vp) ** 2))
     mse_lm = 0.11748
 
-    print("=== Upstream llama.cpp Q2_0 Stock Bug (50K Gaussian B=64 blocks) ===")
+    print("=== Upstream llama.cpp Q2_0 Stock Bug (250K Gaussian B=64 blocks) ===")
     for lvl in range(4):
         print(f"  P(q = {lvl}) = {np.mean(q_stk == lvl) * 100:6.2f}%")
     print(f"  Stock Q2_0-stk MSE = {mse_stk:.5f}  ({mse_stk / mse_lm:.2f}x asymptotic 2-bit Lloyd-Max)")

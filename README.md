@@ -37,7 +37,7 @@ python3 scripts/plot_all_v5_figures.py
 |---|---|
 | `repro_q2_0_and_proposition2.py` | Standalone Proposition 1 (Proposition 2 in v3), reference `Q2_0` distortion, Signed `Q2_0-opt`, and `Q2_0-VP` reproducer (`numpy`) |
 | `repro_did_and_causal_stats.py` | Full per-item verifier for all 8 DiD contrasts and Tables 6, 7, 8 directly from 48 bundled JSONLs |
-| `upstream_llamacpp_q2_0_opt.patch` | Drop-in C99 patch for `ggml/src/ggml-quants.c` (`e3d45162`); 0 warnings/errors under ASan+UBSan (see [`PR_DESCRIPTION.md`](PR_DESCRIPTION.md)) |
+| `upstream_llamacpp_q2_0_opt.patch` | Drop-in C99 patch for `ggml/src/ggml-quants.c` (`2ed8d097`); 0 warnings/errors under ASan+UBSan (see [`PR_DESCRIPTION.md`](PR_DESCRIPTION.md)) |
 | `results/` | Verified JSON logs (including Table 1–13 sources) + **48** per-item JSONL prediction files (`blockC/`: Qwen4 PopQA/TriviaQA/HumanEval + MATH@2K summaries; `b1_b3/`: Gemma-4/3n + `preds_v2/` MATH@4K; `b7_causal/`: PopQA-600 causal restoration) |
 | `scripts/` | Unified publication figure generator (`plot_all_v5_figures.py`), archival v3 plotters (`plot_*.py`), and reference GPU/Metal runners (`run_v2_*.py`, `run_metal_*.py`) documenting exact experiment logic *(runners require local checkpoints/`gguf-py`/harness helpers; all outputs are in `results/`)* |
 | `paper/` | Latest publication PDF (`Nguyen2026_Quantizing_PerLayer_Embeddings_1_2_Bits.pdf`, matching Zenodo v4) |
@@ -64,8 +64,7 @@ To keep the main paper free of internal experiment shorthand, the paper uses cle
 ## Provenance
 
 - **Runtime (zero patches to `ggml-quants.c`, `llama-server`, or `llama-perplexity`):**
-  - Apple Metal: upstream `llama.cpp` commit `e3d45162e5dbb80442fcf2f6e4c5e51a3526c33e`.
-  - RTX 5090 CUDA: `llama.cpp` from upstream commit `2ed8d0971bdc7b488dd58d21fd6ce1a0dc2b5737` (Dec. 6, 2026; built from a detached `git archive`, so `--version` reports `build 0, commit unknown`; GNU 13.3.0 Linux `x86_64`, `GGML_CUDA=ON`, `GGML_CUDA_FA=ON`, `GGML_CUDA_GRAPHS=ON`, `sm_120a`), with five unrelated local grouped-expert/tooling changes inactive on all standard GGUF checkpoints evaluated.
+  - Both Apple Metal (`GGML_METAL=ON`) and RTX 5090 CUDA (GNU 13.3.0 Linux `x86_64`, `GGML_CUDA=ON`, `GGML_CUDA_FA=ON`, `GGML_CUDA_GRAPHS=ON`, `sm_120a`) runs are built from the same upstream `llama.cpp` commit `2ed8d0971bdc7b488dd58d21fd6ce1a0dc2b5737` (Dec. 6, 2026; unpacked without a standalone `.git` directory, so `--version` reports `build 0, commit unknown` on Linux), with five unrelated local grouped-expert/tooling changes inactive on all standard GGUF checkpoints evaluated.
 - **Checkpoints:** `Qwen/Qwen4-35B-A3B` (Unsloth `UD-IQ2_XXS` `23.40 GB` & `Q8_0` `56 GB`), `unsloth/gemma-4-E4B-it-GGUF` (`Q8_0`, `8.19 GB`), `unsloth/gemma-3n-E4B-it-GGUF` (`Q8_0`, `7.35 GB`).
 - **Eval Protocol:** KLD & PPL on `6 × 2,048`-token splits of both WikiText-2 and upstream `llama.cpp` C/C++ source files (`-c 2048 --chunks 6 -fa 1`); greedy (`T=0.0`, `enable_thinking=false`) on PopQA-600 (200 H/M/T), TriviaQA-300 (`rc.nocontext`), MATH-500 (`2K`/`4K`), HumanEval-164, and GSM8K-300.
 
