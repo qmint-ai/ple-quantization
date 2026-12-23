@@ -3,7 +3,7 @@
 Official reproducibility package, 48 per-item benchmark JSONLs, unified figure scripts, and UBSan/ASan-verified upstream `llama.cpp` `Q2_0-opt` patch for:
 
 > **Thuat Nguyen (2026).** *Quantizing Per-Layer Embeddings to 1 and 2 Bits: Geometry, Signed Scaling, and Factual Recall.*  
-> **Preprint (Zenodo Concept DOI):** [`10.5281/zenodo.25284115`](https://doi.org/10.5281/zenodo.25284115) · **PDF:** [`paper/Nguyen2026_Quantizing_PerLayer_Embeddings_1_2_Bits_v10.pdf`](paper/Nguyen2026_Quantizing_PerLayer_Embeddings_1_2_Bits_v10.pdf)
+> **Preprint (Zenodo Concept DOI):** [`10.5281/zenodo.25284115`](https://doi.org/10.5281/zenodo.25284115) · **PDF:** [`paper/Nguyen2026_Quantizing_PerLayer_Embeddings_1_2_Bits.pdf`](paper/Nguyen2026_Quantizing_PerLayer_Embeddings_1_2_Bits.pdf)
 
 ### Key Findings
 - **Reference `llama.cpp` `Q2_0` Distortion & Signed `Q2_0-opt` (Proposition 1):** Reference `δ = max|x|` (`ggml` scale field `d`) leaves `q = 3` at `0.00%` and collapses `79.54%` of Gaussian coordinates to zero. Using an 8-start signed `fp16` scale (`0` extra bits, `0` runtime/ABI changes) cuts block MSE **`4.18×`** (`0.5148 → 0.1231`, within `+4.76%` of asymptotic 2-bit Lloyd–Max), reducing added Wiki KLD **`3.74×`** on `Qwen4-35B-A3B` and total Wiki/Code KLD **`4.73–5.60×`** on `Gemma-4-E4B`.
@@ -39,8 +39,8 @@ python3 scripts/plot_all_v5_figures.py
 | `repro_did_and_causal_stats.py` | Full per-item verifier for all 8 DiD contrasts and Tables 6, 7, 8 directly from 48 bundled JSONLs |
 | `upstream_llamacpp_q2_0_opt.patch` | Drop-in C99 patch for `ggml/src/ggml-quants.c` (`e3d45162`); 0 warnings/errors under ASan+UBSan (see [`PR_DESCRIPTION.md`](PR_DESCRIPTION.md)) |
 | `results/` | Verified JSON logs (including Table 1–13 sources) + **48** per-item JSONL prediction files (`blockC/`: Qwen4 PopQA/TriviaQA/HumanEval + MATH@2K summaries; `b1_b3/`: Gemma-4/3n + `preds_v2/` MATH@4K; `b7_causal/`: PopQA-600 causal restoration) |
-| `scripts/` | Unified v10 figure generator (`plot_all_v5_figures.py`), archival v3 plotters (`plot_*.py`), and reference GPU/Metal runners (`run_v2_*.py`, `run_metal_*.py`) documenting exact experiment logic *(runners require local checkpoints/`gguf-py`/harness helpers; all outputs are in `results/`)* |
-| `paper/` | Current publication PDF (`Nguyen2026_Quantizing_PerLayer_Embeddings_1_2_Bits_v10.pdf`) |
+| `scripts/` | Unified publication figure generator (`plot_all_v5_figures.py`), archival v3 plotters (`plot_*.py`), and reference GPU/Metal runners (`run_v2_*.py`, `run_metal_*.py`) documenting exact experiment logic *(runners require local checkpoints/`gguf-py`/harness helpers; all outputs are in `results/`)* |
+| `paper/` | Latest publication PDF (`Nguyen2026_Quantizing_PerLayer_Embeddings_1_2_Bits.pdf`, matching Zenodo v4) |
 
 ---
 
